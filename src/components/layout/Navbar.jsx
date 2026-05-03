@@ -57,22 +57,12 @@ export default function Navbar() {
 
           {/* ── Logo ── */}
           <Link to="/" className="flex-shrink-0 flex items-center">
-            {transparent ? (
-              /* Dark bg: use transparent logo + invert to white */
-              <img
-                src="/logo-black.png"
-                alt="EConnect"
-                className="h-8 w-auto object-contain"
-                style={{ filter: 'invert(1)' }}
-              />
-            ) : (
-              /* Light bg: use white-bg logo as-is */
-              <img
-                src="/logo-white.png"
-                alt="EConnect"
-                className="h-8 w-auto object-contain"
-              />
-            )}
+            <img
+              src="/logo-black.png"
+              alt="EConnect"
+              className="h-8 w-auto object-contain transition-all duration-300"
+              style={{ filter: transparent ? 'invert(1)' : 'none' }}
+            />
           </Link>
 
           {/* ── Desktop links ── */}

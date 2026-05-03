@@ -19,36 +19,6 @@
   }
 }
 
-@layer components {
-  .glass-nav {
-    @apply bg-white/90 backdrop-blur-xl border-b border-gray-100 shadow-soft sticky top-0 z-50;
-  }
-
-  .gradient-text {
-    @apply bg-gradient-to-r from-indigo-500 to-emerald-500 bg-clip-text text-transparent;
-  }
-
-  .card-hover {
-    @apply transition-all duration-300 hover:shadow-soft-lg hover:-translate-y-1;
-  }
-
-  .btn-primary {
-    @apply bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-full
-           transition-all duration-300 focus:outline-none
-           focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2;
-  }
-
-  .btn-outline {
-    @apply border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-white font-bold
-           px-6 py-3 transition-all duration-300 focus:outline-none
-           focus:ring-2 focus:ring-gray-900 focus:ring-offset-2;
-  }
-
-  .section-padding {
-    @apply py-20 lg:py-28;
-  }
-}
-
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

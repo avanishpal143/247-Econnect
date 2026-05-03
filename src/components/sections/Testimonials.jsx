@@ -81,7 +81,7 @@ export default function Testimonials() {
               variants={item}
               className={`group text-center bg-white border border-gray-100 border-t-4 ${t.topColor} hover:shadow-md transition-all duration-300 p-6`}
             >
-              <div className="w-18 h-18 rounded-full overflow-hidden mx-auto mb-4 ring-2 ring-gray-100 group-hover:ring-indigo-100 transition-all"
+              <div className="rounded-full overflow-hidden mx-auto mb-4 ring-2 ring-gray-100 group-hover:ring-indigo-100 transition-all"
                 style={{ width: 72, height: 72 }}>
                 <img src={t.img} alt={t.name} className="w-full h-full object-cover" />
               </div>

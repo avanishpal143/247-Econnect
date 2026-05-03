@@ -1,12 +1,14 @@
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../../lib/utils';
 
-// Process steps — 4 circles like Hygge
+// Process steps — 6 steps matching the actual onboarding flow
 const steps = [
-  { num: '1', label: 'ENVISIONING',   bg: 'bg-[#7ec8d8]' }, // soft teal
-  { num: '2', label: 'PLANNING',      bg: 'bg-[#e8857a]' }, // soft coral
-  { num: '3', label: 'DEVELOPMENT',   bg: 'bg-[#7ecfb0]' }, // soft mint
-  { num: '4', label: 'STABILIZATION', bg: 'bg-[#f0c96e]' }, // soft gold
+  { num: '1', label: 'SIGN UP',      bg: 'bg-[#7ec8d8]' },
+  { num: '2', label: 'INTEGRATE',    bg: 'bg-[#e8857a]' },
+  { num: '3', label: 'CONFIGURE',    bg: 'bg-[#7ecfb0]' },
+  { num: '4', label: 'TEST',         bg: 'bg-[#f0c96e]' },
+  { num: '5', label: 'LAUNCH',       bg: 'bg-[#b39ddb]' },
+  { num: '6', label: 'SCALE',        bg: 'bg-[#f48fb1]' },
 ];
 
 const skills = [
@@ -54,11 +56,11 @@ export default function Features() {
                   className="w-full h-40 object-cover rounded-lg mt-3"
                 />
               </div>
-              {/* Floating stat badge */}
+              {/* Floating stat badge — inside container, no overflow */}
               <motion.div
                 animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-                className="absolute -bottom-3 -right-3 bg-indigo-600 text-white px-5 py-3 shadow-lg"
+                className="absolute bottom-4 right-4 bg-indigo-600 text-white px-5 py-3 shadow-lg"
               >
                 <div className="text-2xl font-black leading-none">99.99%</div>
                 <div className="text-[10px] text-indigo-200 font-semibold tracking-widest uppercase mt-0.5">Uptime SLA</div>
@@ -151,32 +153,25 @@ export default function Features() {
                   initial={{ opacity: 0, scale: 0.7 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
-                  // Negative margin creates the overlap
-                  className={`relative w-44 h-44 rounded-full ${s.bg} flex flex-col items-center justify-center text-white select-none cursor-default
-                    ${i > 0 ? '-ml-8' : ''}`}
+                  transition={{ duration: 0.5, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] }}
+                  className={`relative w-36 h-36 rounded-full ${s.bg} flex flex-col items-center justify-center text-white select-none cursor-default ${i > 0 ? '-ml-6' : ''}`}
                   style={{ zIndex: i + 1 }}
-                  whileHover={{ scale: 1.06, zIndex: 10 }}
+                  whileHover={{ scale: 1.08, zIndex: 10 }}
                 >
-                  <span className="text-3xl font-black leading-none opacity-90">{s.num}.</span>
-                  <span className="text-[11px] font-black tracking-[0.12em] uppercase mt-1 text-center px-4 leading-tight opacity-90">
+                  <span className="text-2xl font-black leading-none opacity-90">{s.num}.</span>
+                  <span className="text-[10px] font-black tracking-[0.1em] uppercase mt-1 text-center px-3 leading-tight opacity-90">
                     {s.label}
                   </span>
                 </motion.div>
               ))}
             </div>
 
-            {/* Mobile: 2×2 grid */}
-            <div className="sm:hidden grid grid-cols-2 gap-4">
+            {/* Mobile: 2×3 grid */}
+            <div className="sm:hidden grid grid-cols-3 gap-3">
               {steps.map((s) => (
-                <div
-                  key={s.label}
-                  className={`w-36 h-36 rounded-full ${s.bg} flex flex-col items-center justify-center text-white mx-auto`}
-                >
-                  <span className="text-2xl font-black leading-none opacity-90">{s.num}.</span>
-                  <span className="text-[10px] font-black tracking-wider uppercase mt-1 text-center px-3 leading-tight opacity-90">
-                    {s.label}
-                  </span>
+                <div key={s.label} className={`w-24 h-24 rounded-full ${s.bg} flex flex-col items-center justify-center text-white mx-auto`}>
+                  <span className="text-xl font-black leading-none opacity-90">{s.num}.</span>
+                  <span className="text-[9px] font-black tracking-wider uppercase mt-1 text-center px-2 leading-tight opacity-90">{s.label}</span>
                 </div>
               ))}
             </div>

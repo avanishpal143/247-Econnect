@@ -6,31 +6,37 @@ const features = [
     Icon: Zap,
     title: 'Lightning Fast Delivery',
     description: 'OTP and transactional messages delivered in under 5 seconds with our optimized routing engine.',
+    color: 'text-amber-500',
   },
   {
     Icon: Shield,
     title: 'ISO 27001 Certified',
     description: 'Enterprise-grade security with end-to-end encryption, TRAI compliance, and data residency in India.',
+    color: 'text-indigo-500',
   },
   {
     Icon: HeadphonesIcon,
     title: '24/7 Dedicated Support',
     description: 'Round-the-clock expert support via phone, email, and WhatsApp — no bots, real humans.',
+    color: 'text-emerald-500',
   },
   {
     Icon: Globe,
     title: '190+ Country Reach',
     description: 'Send messages globally with local number support and carrier-grade infrastructure worldwide.',
+    color: 'text-sky-500',
   },
   {
     Icon: TrendingUp,
     title: 'Real-time Analytics',
     description: 'Comprehensive dashboards with delivery reports, click tracking, and campaign performance insights.',
+    color: 'text-violet-500',
   },
   {
     Icon: Lock,
     title: 'No Lock-in Contracts',
     description: 'Flexible pay-as-you-go pricing with no hidden fees, no setup costs, and cancel anytime.',
+    color: 'text-rose-500',
   },
 ];
 
@@ -82,17 +88,16 @@ export default function WhyChooseUs() {
           viewport={{ once: true }}
           className="grid grid-cols-1 sm:grid-cols-3 gap-x-10 gap-y-12"
         >
-          {features.map(({ Icon, title, description }) => (
+          {features.map(({ Icon, title, description, color }) => (
             <motion.div
               key={title}
               variants={item}
               className="text-center group"
             >
-              {/* Plain icon — no background box, just the icon itself like Hygge */}
               <div className="flex justify-center mb-4">
                 <Icon
-                  className="w-12 h-12 text-gray-400 group-hover:text-indigo-500 transition-colors duration-300"
-                  strokeWidth={1.25}
+                  className={`w-12 h-12 ${color} group-hover:scale-110 transition-transform duration-300`}
+                  strokeWidth={1.5}
                 />
               </div>
               <h3 className="text-xs font-black tracking-[0.18em] text-gray-800 uppercase mb-2">
