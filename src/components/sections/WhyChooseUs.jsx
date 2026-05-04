@@ -17,7 +17,7 @@ const features = [
   {
     Icon: HeadphonesIcon,
     title: '24/7 Dedicated Support',
-    description: 'Round-the-clock expert support via phone, email, and WhatsApp — no bots, real humans.',
+    description: 'Round-the-clock expert support via phone, email, and WhatsApp. No bots, real humans.',
     color: 'text-emerald-500',
   },
   {

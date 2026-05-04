@@ -27,7 +27,7 @@ export default function Services() {
             Comprehensive Communication Solutions
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            One platform. Six powerful channels. Everything you need to reach your customers wherever they are — at enterprise scale.
+            One platform. Six powerful channels. Everything you need to reach your customers wherever they are, at enterprise scale.
           </motion.p>
         </div>
       </section>

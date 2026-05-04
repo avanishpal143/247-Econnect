@@ -2,51 +2,46 @@ import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, Share2, Users, Globe, Camera } from 'lucide-react';
 
 const footerLinks = {
-  Product: [
-    { name: 'WhatsApp API', href: '/solutions/whatsapp-business' },
-    { name: 'Bulk SMS', href: '/solutions/bulk-sms' },
-    { name: 'Google RCS', href: '/solutions/google-rcs' },
-    { name: 'Voice & IVR', href: '/solutions/voice-ivr' },
-    { name: 'Email Marketing', href: '/solutions/email-marketing' },
+  Products: [
+    { name: 'WhatsApp API',     href: '/solutions/whatsapp-business' },
+    { name: 'Bulk SMS',         href: '/solutions/bulk-sms' },
+    { name: 'Google RCS',       href: '/solutions/google-rcs' },
+    { name: 'Voice and IVR',    href: '/solutions/voice-ivr' },
+    { name: 'Email Marketing',  href: '/solutions/email-marketing' },
     { name: 'DLT Registration', href: '/solutions/dlt-registration' },
   ],
   Company: [
+    { name: 'Home',     href: '/' },
     { name: 'About Us', href: '/about' },
-    { name: 'Blog', href: '#' },
-    { name: 'Partners', href: '#' },
-    { name: 'Contact', href: '/contact' },
+    { name: 'Services', href: '/services' },
+    { name: 'Pricing',  href: '/pricing' },
+    { name: 'Contact',  href: '/contact' },
   ],
-  Resources: [
-    { name: 'Documentation', href: '#' },
-    { name: 'API Reference', href: '#' },
-    { name: 'Status Page', href: '#' },
-    { name: 'Compliance', href: '#' },
-  ],
-  Legal: [
-    { name: 'Privacy Policy', href: '#' },
-    { name: 'Terms of Service', href: '#' },
-    { name: 'Cookie Policy', href: '#' },
-    { name: 'GDPR', href: '#' },
+  Solutions: [
+    { name: 'WhatsApp Business', href: '/solutions/whatsapp-business' },
+    { name: 'Bulk SMS and OTP',  href: '/solutions/bulk-sms' },
+    { name: 'RCS Messaging',     href: '/solutions/google-rcs' },
+    { name: 'Voice and IVR',     href: '/solutions/voice-ivr' },
+    { name: 'Email Marketing',   href: '/solutions/email-marketing' },
   ],
 };
 
 const socialLinks = [
-  { icon: Share2, href: '#', label: 'X (Twitter)' },
-  { icon: Users, href: '#', label: 'LinkedIn' },
-  { icon: Globe, href: '#', label: 'Facebook' },
-  { icon: Camera, href: '#', label: 'Instagram' },
+  { icon: Share2,  href: '#', label: 'X (Twitter)' },
+  { icon: Users,   href: '#', label: 'LinkedIn' },
+  { icon: Globe,   href: '#', label: 'Facebook' },
+  { icon: Camera,  href: '#', label: 'Instagram' },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-[#111111] text-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-8">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 lg:gap-10 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-10 mb-12">
 
           {/* Brand column */}
           <div className="col-span-2 lg:col-span-2">
             <Link to="/" className="inline-block mb-6">
-              {/* Dark footer: transparent logo inverted to white */}
               <img
                 src="/logo-black.png"
                 alt="EConnect"
@@ -55,12 +50,12 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-white/50 leading-relaxed mb-6 max-w-xs">
-              India's leading communication platform helping businesses connect with customers through SMS, WhatsApp, Email & Voice.
+              India's leading communication platform helping businesses connect with customers through SMS, WhatsApp, Email and Voice.
             </p>
             <div className="space-y-2.5">
               <a href="tel:+917428464014" className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors">
                 <Phone className="w-4 h-4 flex-shrink-0 text-indigo-400" />
-                +91-7428464014
+                +91 7428464014
               </a>
               <a href="mailto:support@24x7econnect.com" className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors">
                 <Mail className="w-4 h-4 flex-shrink-0 text-indigo-400" />
@@ -68,7 +63,7 @@ export default function Footer() {
               </a>
               <div className="flex items-start gap-3 text-sm text-white/50">
                 <MapPin className="w-4 h-4 flex-shrink-0 text-indigo-400 mt-0.5" />
-                Majlis Park, New Delhi - 110033
+                Majlis Park, New Delhi 110033
               </div>
             </div>
           </div>
@@ -96,7 +91,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-white/30">
-            © {new Date().getFullYear()} EConnect · 24x7econnect.com · All rights reserved.
+            {new Date().getFullYear()} EConnect. All rights reserved.
           </p>
           <div className="flex items-center gap-3">
             {socialLinks.map((s) => (

@@ -15,7 +15,7 @@ const slides = [
   {
     bg: '/Photo2.png',
     tag: 'FAST. SECURE. COMPLIANT.',
-    title: 'OTP Delivery in Under 5 Seconds — Guaranteed',
+    title: 'OTP Delivery in Under 5 Seconds, Guaranteed',
     sub: 'ISO 27001 certified platform with 99.99% uptime SLA and TRAI-compliant DLT infrastructure.',
     cta:  { label: 'EXPLORE SMS API', to: '/solutions/bulk-sms' },
     cta2: { label: 'LEARN MORE',      to: '/services' },
@@ -24,7 +24,7 @@ const slides = [
     bg: '/Photo3.png',
     tag: 'WHATSAPP. RCS. EMAIL. VOICE.',
     title: 'One Platform for All Your Customer Communications',
-    sub: 'Reach customers on their preferred channel — from WhatsApp Business API to Google RCS and beyond.',
+    sub: 'Reach customers on their preferred channel. From WhatsApp Business API to Google RCS and beyond.',
     cta:  { label: 'SEE ALL SOLUTIONS', to: '/solutions' },
     cta2: { label: 'FREE TRIAL',        to: '/contact' },
   },

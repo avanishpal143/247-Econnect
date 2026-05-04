@@ -40,7 +40,7 @@ export default function About() {
             Powering Communication for India's Growing Businesses
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            Since 2018, EConnect has been on a mission to make enterprise-grade communication accessible to every business — from startups to large enterprises.
+            Since 2018, EConnect has been on a mission to make enterprise-grade communication accessible to every business, from startups to large enterprises.
           </motion.p>
         </div>
       </section>

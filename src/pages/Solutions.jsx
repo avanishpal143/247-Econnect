@@ -17,10 +17,10 @@ export const solutionsData = [
     dot: 'bg-emerald-500',
     border: 'border-t-emerald-500',
     btn: 'border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white',
-    overview: "WhatsApp Business API lets you connect with over 2 billion users on WhatsApp at scale. Whether you're sending OTPs, running marketing campaigns, or providing customer support — our platform gives you the tools to do it all from a single dashboard.",
+    overview: "WhatsApp Business API lets you connect with over 2 billion users on WhatsApp at scale. Whether you're sending OTPs, running marketing campaigns, or providing customer support. Our platform gives you the tools to do it all from a single dashboard.",
     description: [
       "Build intelligent chatbots that handle FAQs, lead qualification, and order tracking 24/7 without human intervention.",
-      "Send rich media messages — images, videos, PDFs, location pins — to keep customers engaged and informed.",
+      "Send rich media messages including images, videos, PDFs, and location pins to keep customers engaged and informed.",
       "Accept payments directly inside WhatsApp conversations using WhatsApp Pay integration.",
       "Manage multiple agents in a shared inbox with assignment rules, SLA tracking, and conversation history.",
     ],
@@ -52,13 +52,13 @@ export const solutionsData = [
     description: [
       "Send transactional OTPs for login, payment verification, and account security with guaranteed 5-second delivery.",
       "Run promotional campaigns to thousands of contacts simultaneously with intelligent routing for best delivery rates.",
-      "Full DLT compliance built-in — entity registration, header management, and template approval handled for you.",
+      "Full DLT compliance built-in. Entity registration, header management, and template approval handled for you.",
       "Real-time delivery reports with detailed analytics on delivery rates, failures, and carrier-wise performance.",
     ],
     features: [
       { title: '5-sec OTP Delivery', desc: 'Guaranteed sub-5-second delivery for time-sensitive OTPs.' },
       { title: 'DLT Compliant', desc: 'Fully TRAI-compliant with automated DLT registration support.' },
-      { title: 'Unlimited Validity', desc: 'No expiry on your SMS credits — use them whenever you need.' },
+      { title: 'Unlimited Validity', desc: 'No expiry on your SMS credits. Use them whenever you need.' },
       { title: 'Real-time Analytics', desc: 'Live delivery reports with carrier-wise breakdown.' },
       { title: 'Smart Routing', desc: 'Intelligent routing to maximize delivery rates across operators.' },
       { title: 'REST API & SDK', desc: 'Easy integration with comprehensive docs and code samples.' },
@@ -79,9 +79,9 @@ export const solutionsData = [
     dot: 'bg-sky-500',
     border: 'border-t-sky-500',
     btn: 'border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white',
-    overview: "Google RCS (Rich Communication Services) is the next evolution of SMS — delivering branded, interactive messages directly in the native Android messaging app. No app download required. Verified sender identity builds trust and drives engagement.",
+    overview: "Google RCS (Rich Communication Services) is the next evolution of SMS, delivering branded, interactive messages directly in the native Android messaging app. No app download required. Verified sender identity builds trust and drives engagement.",
     description: [
-      "Send rich media carousels with images, titles, and action buttons — all inside the default SMS app.",
+      "Send rich media carousels with images, titles, and action buttons, all inside the default SMS app.",
       "Verified business sender ID with a blue checkmark so customers know the message is genuinely from you.",
       "Interactive quick-reply buttons let customers respond with a tap, driving higher engagement than plain SMS.",
       "Automatic fallback to SMS ensures 100% delivery even on devices that don't support RCS.",
@@ -110,9 +110,9 @@ export const solutionsData = [
     dot: 'bg-orange-500',
     border: 'border-t-orange-500',
     btn: 'border-orange-600 text-orange-700 hover:bg-orange-600 hover:text-white',
-    overview: "Our cloud telephony platform powers intelligent IVR systems, outbound voice campaigns, and click-to-call functionality for businesses of all sizes. Build complex call flows visually — no coding required.",
+    overview: "Our cloud telephony platform powers intelligent IVR systems, outbound voice campaigns, and click-to-call functionality for businesses of all sizes. Build complex call flows visually with no coding required.",
     description: [
-      "Design multi-level IVR menus with our drag-and-drop builder — route calls based on input, time, or agent availability.",
+      "Design multi-level IVR menus with our drag-and-drop builder to route calls based on input, time, or agent availability.",
       "Run outbound voice broadcasting campaigns to thousands of contacts simultaneously with personalized messages.",
       "Enable click-to-call on your website or app so customers can connect with your team in one click.",
       "Record all calls automatically, get transcriptions, and analyze call quality with detailed analytics.",
@@ -141,7 +141,7 @@ export const solutionsData = [
     dot: 'bg-rose-500',
     border: 'border-t-rose-500',
     btn: 'border-rose-600 text-rose-700 hover:bg-rose-600 hover:text-white',
-    overview: "Our Email Marketing API delivers transactional and marketing emails with industry-leading inbox placement rates. From welcome sequences to abandoned cart recovery — automate your entire email lifecycle with our powerful platform.",
+    overview: "Our Email Marketing API delivers transactional and marketing emails with industry-leading inbox placement rates. From welcome sequences to abandoned cart recovery. Automate your entire email lifecycle with our powerful platform.",
     description: [
       "High-deliverability infrastructure with dedicated IPs, domain authentication (SPF, DKIM, DMARC), and reputation monitoring.",
       "Build beautiful email templates with our drag-and-drop editor or send via REST API for transactional emails.",
@@ -174,10 +174,10 @@ export const solutionsData = [
     btn: 'border-violet-600 text-violet-700 hover:bg-violet-600 hover:text-white',
     overview: "TRAI's Distributed Ledger Technology (DLT) mandate requires all businesses sending commercial SMS in India to register their entity, headers, and templates. Our compliance team handles the entire process end-to-end so you can focus on your business.",
     description: [
-      "Complete entity registration on all major telecom operators — Airtel, Jio, BSNL, Vi — with a single point of contact.",
-      "Header (Sender ID) registration and management so your messages always show your brand name.",
+      "Complete entity registration on all major telecom operators including Airtel, Jio, BSNL, and Vi, with a single point of contact.",
+      "Header and Sender ID registration and management so your messages always show your brand name.",
       "Template creation and approval with expert guidance to ensure your message templates meet TRAI guidelines.",
-      "Ongoing compliance support — we monitor regulatory changes and update your registrations proactively.",
+      "Ongoing compliance support. We monitor regulatory changes and update your registrations proactively.",
     ],
     features: [
       { title: 'Entity Registration', desc: 'Register on all operators with a single application.' },
@@ -206,7 +206,7 @@ export default function Solutions() {
             Communication Solutions for Every Need
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            From WhatsApp to Voice, SMS to Email — explore our full suite of communication channels built for India's businesses.
+            From WhatsApp to Voice, SMS to Email. Explore our full suite of communication channels built for India's businesses.
           </motion.p>
         </div>
       </section>

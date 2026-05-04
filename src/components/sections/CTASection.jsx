@@ -23,7 +23,7 @@ export default function CTASection() {
             </h2>
             <p className="text-gray-500 mb-8 leading-relaxed">
               Ready to transform your customer communication? Join 1,000+ businesses using EConnect
-              for Bulk SMS, WhatsApp API, RCS & more. Start sending messages in minutes.
+              for Bulk SMS, WhatsApp API, RCS and more. Start sending messages in minutes.
             </p>
 
             <div className="space-y-4 mb-10">

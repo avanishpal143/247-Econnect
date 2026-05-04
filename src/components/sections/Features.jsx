@@ -186,7 +186,7 @@ export default function Features() {
             className="text-center text-gray-500 text-sm max-w-2xl mx-auto mt-10 leading-relaxed"
           >
             From initial setup to full-scale deployment, our streamlined onboarding gets you sending messages in minutes.
-            Our team of experts guides you through every step — from API integration to campaign optimization and beyond.
+            Our team of experts guides you through every step, from API integration to campaign optimization and beyond.
           </motion.p>
         </div>
       </section>
