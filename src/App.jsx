@@ -8,20 +8,22 @@ import Contact from './pages/Contact';
 import Solutions from './pages/Solutions';
 import SolutionDetail from './pages/SolutionDetail';
 import Pricing from './pages/Pricing';
+import Blog from './pages/Blog';
 
 function AnimatedRoutes() {
   const location = useLocation();
-  
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-        <Route path="/" element={<Layout><Home /></Layout>} />
-        <Route path="/services" element={<Layout><Services /></Layout>} />
-        <Route path="/about" element={<Layout><About /></Layout>} />
-        <Route path="/contact" element={<Layout><Contact /></Layout>} />
-        <Route path="/solutions" element={<Layout><Solutions /></Layout>} />
-        <Route path="/solutions/:slug" element={<Layout><SolutionDetail /></Layout>} />
-        <Route path="/pricing" element={<Layout><Pricing /></Layout>} />
+        <Route path="/"                    element={<Layout><Home /></Layout>} />
+        <Route path="/services"            element={<Layout><Services /></Layout>} />
+        <Route path="/about"               element={<Layout><About /></Layout>} />
+        <Route path="/contact"             element={<Layout><Contact /></Layout>} />
+        <Route path="/solutions"           element={<Layout><Solutions /></Layout>} />
+        <Route path="/solutions/:slug"     element={<Layout><SolutionDetail /></Layout>} />
+        <Route path="/pricing"             element={<Layout><Pricing /></Layout>} />
+        <Route path="/blog"                element={<Layout><Blog /></Layout>} />
+        <Route path="/blog/:slug"          element={<Layout><Blog /></Layout>} />
       </Routes>
     </AnimatePresence>
   );

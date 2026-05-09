@@ -1,78 +1,78 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { MessageSquare, Smartphone, Mail, Phone, Globe, FileCheck, ArrowRight } from 'lucide-react';
+import { MessageSquare, Smartphone, Phone, Globe, Wifi, FileCheck, ArrowRight } from 'lucide-react';
 import { fadeInUp } from '../../lib/utils';
 
-const categories = ['All', 'Messaging', 'Voice', 'Email', 'Compliance'];
+const categories = ['All', 'SMS', 'Voice', 'Connectivity', 'Compliance'];
 
 const services = [
   {
-    icon: MessageSquare,
-    title: 'WhatsApp Business API',
-    description: 'Powerful conversation platform with chatbots, broadcasts, payments, and rich media support for maximum customer engagement.',
-    features: ['Chatbot Builder', 'Broadcast Campaigns', 'Live Agent Chat', 'Payment Integration'],
-    category: 'Messaging',
-    popular: true,
-    link: '/solutions/whatsapp-business',
-    accent: 'from-emerald-400 to-teal-500',
-    iconBg: 'bg-emerald-50',
-    iconColor: 'text-emerald-600',
-  },
-  {
     icon: Smartphone,
-    title: 'Bulk SMS & OTP',
-    description: 'Instant 5-second OTP delivery via ISO-certified APIs with 99.99% uptime and rich media SMS capabilities.',
-    features: ['5-sec OTP Delivery', 'DLT Compliant', 'Unlimited Validity', 'Real-time Analytics'],
-    category: 'Messaging',
-    link: '/solutions/bulk-sms',
+    title: 'SMS Termination',
+    description: 'High-delivery A2P messaging via direct carrier routes. Optimized routing paths with real-time delivery monitoring and redundant failover.',
+    features: ['Direct Carrier Routes', 'No Grey Routes', 'Real-Time Monitoring', 'Redundant Failover'],
+    category: 'SMS',
+    link: '/solutions/sms-termination',
     accent: 'from-indigo-400 to-violet-500',
     iconBg: 'bg-indigo-50',
     iconColor: 'text-indigo-600',
   },
   {
-    icon: Globe,
-    title: 'Google RCS Messaging',
-    description: 'Next-gen Rich Communication Services with interactive cards, verified branding, and read receipts in native messaging.',
-    features: ['Rich Media Cards', 'Interactive Buttons', 'Verified Sender ID', 'Read Receipts'],
-    category: 'Messaging',
-    link: '/solutions/google-rcs',
-    accent: 'from-sky-400 to-blue-500',
-    iconBg: 'bg-sky-50',
-    iconColor: 'text-sky-600',
+    icon: MessageSquare,
+    title: 'OTP Messaging',
+    description: 'Low-latency OTP delivery with high success rates. Sub-5-second delivery guaranteed via priority carrier interconnects.',
+    features: ['Sub-5s Delivery', 'Priority Routing', 'High Success Rate', 'DLT Compliant'],
+    category: 'SMS',
+    popular: true,
+    link: '/solutions/otp-messaging',
+    accent: 'from-emerald-400 to-teal-500',
+    iconBg: 'bg-emerald-50',
+    iconColor: 'text-emerald-600',
   },
   {
     icon: Phone,
-    title: 'Voice & IVR',
-    description: 'Crystal-clear voice solutions including outbound dialing, IVR systems, missed call services, and call analytics.',
-    features: ['Outbound Dialing', 'Smart IVR', 'Click-to-Call', 'Call Analytics'],
+    title: 'Voice Services',
+    description: 'CLI and non-CLI voice routing with global coverage. Crystal-clear HD voice with intelligent routing for optimal call quality.',
+    features: ['CLI & Non-CLI Routes', 'Global Coverage', 'HD Voice Quality', 'Call Analytics'],
     category: 'Voice',
-    link: '/solutions/voice-ivr',
+    link: '/solutions/voice-services',
     accent: 'from-orange-400 to-amber-500',
     iconBg: 'bg-orange-50',
     iconColor: 'text-orange-600',
   },
   {
-    icon: Mail,
-    title: 'Email Marketing API',
-    description: 'Intelligent email delivery with advanced analytics, A/B testing, and seamless integrations for marketing automation.',
-    features: ['Smart Delivery', 'A/B Testing', 'Advanced Analytics', 'REST API'],
-    category: 'Email',
-    link: '/solutions/email-marketing',
-    accent: 'from-rose-400 to-pink-500',
-    iconBg: 'bg-rose-50',
-    iconColor: 'text-rose-600',
+    icon: Globe,
+    title: 'Bulk Messaging',
+    description: 'Campaign messaging with real-time analytics. Reach millions of recipients with intelligent routing and delivery optimization.',
+    features: ['Campaign Management', 'Real-Time Analytics', 'Delivery Optimization', 'Scheduling'],
+    category: 'SMS',
+    link: '/solutions/bulk-messaging',
+    accent: 'from-sky-400 to-blue-500',
+    iconBg: 'bg-sky-50',
+    iconColor: 'text-sky-600',
   },
   {
-    icon: FileCheck,
-    title: 'DLT Registration',
-    description: 'Hassle-free TRAI-compliant DLT registration with expert guidance through entity setup and template approval.',
-    features: ['TRAI Compliant', 'Expert Guidance', 'Fast Processing', 'End-to-End Support'],
-    category: 'Compliance',
-    link: '/solutions/dlt-registration',
+    icon: Wifi,
+    title: 'SMPP/API Integration',
+    description: 'Easy integration with scalable throughput. SMPP v3.4 and REST API with high TPS capacity for enterprise-grade connectivity.',
+    features: ['SMPP v3.4 Support', 'REST API', 'High TPS Capacity', 'Sandbox Testing'],
+    category: 'Connectivity',
+    link: '/solutions/smpp-api',
     accent: 'from-violet-400 to-purple-500',
     iconBg: 'bg-violet-50',
     iconColor: 'text-violet-600',
+  },
+  {
+    icon: FileCheck,
+    title: 'India DLT Compliance',
+    description: 'Fully compliant messaging for Indian operators. End-to-end TRAI DLT registration, header management, and template approval.',
+    features: ['TRAI Compliant', 'Entity Registration', 'Template Approval', 'All Operators'],
+    category: 'Compliance',
+    link: '/solutions/dlt-compliance',
+    accent: 'from-rose-400 to-pink-500',
+    iconBg: 'bg-rose-50',
+    iconColor: 'text-rose-600',
   },
 ];
 
@@ -91,14 +91,15 @@ export default function ServicesGrid() {
           variants={fadeInUp}
           className="text-center mb-12"
         >
+          <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">Services</p>
           <h2 className="text-3xl sm:text-4xl font-black text-gray-900 mb-3 tracking-tight">
-            THE PRODUCT GALLERY
+            MESSAGING INFRASTRUCTURE SERVICES
           </h2>
-          <p className="text-gray-500 text-base">
-            communication products built with enterprise-grade reliability and developer-first APIs
+          <p className="text-gray-500 text-base max-w-lg mx-auto">
+            Carrier-grade SMS, voice, and connectivity services built for enterprises, aggregators, and telecom operators
           </p>
 
-          {/* Filter tabs — Hygge style */}
+          {/* Filter tabs */}
           <div className="flex flex-wrap justify-center gap-1 mt-8">
             {categories.map((cat) => (
               <button
@@ -144,7 +145,7 @@ export default function ServicesGrid() {
                 )}
 
                 <div className="p-7">
-                  <div className={`w-14 h-14 rounded-xl ${service.iconBg} flex items-center justify-center mb-5 group-hover:scale-105 transition-transform`}>
+                  <div className={`w-14 h-14 ${service.iconBg} flex items-center justify-center mb-5 group-hover:scale-105 transition-transform`}>
                     <service.icon className={`w-7 h-7 ${service.iconColor}`} />
                   </div>
 

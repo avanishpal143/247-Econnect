@@ -3,128 +3,139 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, MessageCircle, Mail, Phone, MapPin } from 'lucide-react';
 import { fadeInUp } from '../../lib/utils';
 
+const trustBadges = [
+  'Direct Carrier Routes',
+  'No Grey Routes',
+  '24/7 NOC Support',
+  'Redundant Infrastructure',
+];
+
+const ctaStats = [
+  { v: '120M+',  l: 'Messages/Month' },
+  { v: '99.95%', l: 'Uptime SLA' },
+  { v: '800+',   l: 'Carriers' },
+];
+
 export default function CTASection() {
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="py-20 bg-slate-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
-          {/* Left: Get in touch */}
+        <div className="grid lg:grid-cols-2 gap-14 items-start">
+
+          {/* ── Left: Contact info ── */}
           <motion.div
             initial="initial"
             whileInView="animate"
             viewport={{ once: true }}
             variants={fadeInUp}
           >
-            <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">
-              Elsewhere
-            </p>
-            <h2 className="text-3xl sm:text-4xl font-black text-gray-900 mb-5 tracking-tight">
-              GET IN TOUCH
+            <p className="section-label mb-3">Get in Touch</p>
+            <h2 className="section-heading mb-5">
+              Talk to Our Team
             </h2>
-            <p className="text-gray-500 mb-8 leading-relaxed">
-              Ready to transform your customer communication? Join 1,000+ businesses using EConnect
-              for Bulk SMS, WhatsApp API, RCS and more. Start sending messages in minutes.
+            <div className="flex gap-1.5 mb-6">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
+              <span className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
+            </div>
+            <p className="section-sub mb-8">
+              Ready to optimize your messaging infrastructure? Speak with our team about SMS termination,
+              OTP delivery, voice routing, and SMPP connectivity.
             </p>
 
-            <div className="space-y-4 mb-10">
-              <a href="tel:+917428464014" className="flex items-center gap-4 group">
-                <div className="w-11 h-11 rounded-xl bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
-                  <Phone className="w-5 h-5 text-indigo-600" />
-                </div>
-                <div>
-                  <div className="text-xs text-gray-400 font-medium">Phone</div>
-                  <div className="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">+91-7428464014</div>
-                </div>
-              </a>
-              <a href="mailto:support@24x7econnect.com" className="flex items-center gap-4 group">
-                <div className="w-11 h-11 rounded-xl bg-indigo-50 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
-                  <Mail className="w-5 h-5 text-indigo-600" />
-                </div>
-                <div>
-                  <div className="text-xs text-gray-400 font-medium">Email</div>
-                  <div className="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">support@24x7econnect.com</div>
-                </div>
-              </a>
-              <div className="flex items-center gap-4">
-                <div className="w-11 h-11 rounded-xl bg-indigo-50 flex items-center justify-center">
-                  <MapPin className="w-5 h-5 text-indigo-600" />
-                </div>
-                <div>
-                  <div className="text-xs text-gray-400 font-medium">Address</div>
-                  <div className="text-sm font-semibold text-gray-800">Majlis Park, New Delhi - 110033</div>
-                </div>
-              </div>
-              <a
-                href="https://wa.me/917428464014"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-4 group"
-              >
-                <div className="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center group-hover:bg-emerald-100 transition-colors">
-                  <MessageCircle className="w-5 h-5 text-emerald-600" />
-                </div>
-                <div>
-                  <div className="text-xs text-gray-400 font-medium">WhatsApp</div>
-                  <div className="text-sm font-semibold text-gray-800 group-hover:text-emerald-600 transition-colors">Chat with us now</div>
-                </div>
-              </a>
+            <div className="space-y-3 mb-10">
+              {[
+                { icon: Phone,         href: 'tel:+917428464014',                label: 'Sales',    value: '+91-7428464014',           bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
+                { icon: Mail,          href: 'mailto:support@24x7econnect.com',  label: 'Support',  value: 'support@24x7econnect.com', bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
+                { icon: MapPin,        href: null,                               label: 'Address',  value: 'Majlis Park, New Delhi – 110033', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
+                { icon: MessageCircle, href: 'https://wa.me/917428464014',       label: 'WhatsApp', value: 'Chat with us now',         bg: 'bg-emerald-50', ic: 'text-emerald-700', hover: 'group-hover:text-emerald-700', external: true },
+              ].map((c) => {
+                const inner = (
+                  <div className="flex items-center gap-4 p-4 bg-white border border-slate-200 hover:border-slate-300 hover:shadow-sm transition-all duration-200 group">
+                    <div className={`w-10 h-10 ${c.bg} flex items-center justify-center flex-shrink-0`}>
+                      <c.icon className={`w-4.5 h-4.5 ${c.ic}`} />
+                    </div>
+                    <div>
+                      <div className="text-[0.65rem] text-slate-400 font-medium tracking-wide uppercase">{c.label}</div>
+                      <div className={`text-sm font-semibold text-slate-800 transition-colors ${c.hover}`}>{c.value}</div>
+                    </div>
+                  </div>
+                );
+                return (
+                  <div key={c.label}>
+                    {c.href ? (
+                      <a href={c.href} target={c.external ? '_blank' : undefined} rel={c.external ? 'noopener noreferrer' : undefined}>
+                        {inner}
+                      </a>
+                    ) : inner}
+                  </div>
+                );
+              })}
             </div>
 
-            <div className="flex flex-wrap gap-3">
-              {['No Setup Fees', 'Free Trial', '24/7 Support', 'Cancel Anytime'].map((b) => (
-                <span key={b} className="flex items-center gap-1.5 text-xs text-gray-500 font-semibold bg-white border border-gray-200 px-3 py-1.5 rounded-full">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+            {/* Trust badges */}
+            <div className="flex flex-wrap gap-2">
+              {trustBadges.map((b) => (
+                <span key={b} className="flex items-center gap-1.5 text-xs text-slate-500 font-medium bg-white border border-slate-200 px-3 py-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 flex-shrink-0" />
                   {b}
                 </span>
               ))}
             </div>
           </motion.div>
 
-          {/* Right: Subscribe / CTA card */}
+          {/* ── Right: CTA card ── */}
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
+            initial={{ opacity: 0, x: 32 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="relative overflow-hidden bg-gray-900 p-10"
+            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            className="relative overflow-hidden bg-slate-900 p-10"
           >
-            {/* Decorative blobs */}
-            <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none" />
-            <div className="absolute bottom-0 left-0 w-48 h-48 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
+            {/* Subtle gradient accents */}
+            <div className="absolute top-0 right-0 w-72 h-72 bg-indigo-800/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-56 h-56 bg-emerald-900/20 rounded-full blur-3xl pointer-events-none" />
 
             <div className="relative">
-              <p className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4">
-                Subscribe
+              <p className="text-[0.65rem] font-semibold tracking-[0.18em] text-indigo-400 uppercase mb-4">
+                Request a Test
               </p>
-              <h3 className="text-3xl font-black text-white mb-3 tracking-tight">
-                Start for Free Today
+              <h3 className="text-3xl font-extrabold text-white mb-3 tracking-tight"
+                style={{ fontFamily: 'var(--font-display)' }}>
+                Request a Routing Test
               </h3>
-              <p className="text-gray-400 mb-8 leading-relaxed">
-                Get access to all channels, free credits, and dedicated onboarding support. No credit card required.
+              <p className="text-sm text-slate-400 mb-8 leading-relaxed"
+                style={{ fontFamily: 'var(--font-body)' }}>
+                Test our carrier routes before committing. Get sandbox access, delivery reports, and a dedicated account manager.
               </p>
 
               <Link
                 to="/contact"
-                className="flex items-center justify-center gap-2 w-full py-4 bg-white text-gray-900 text-sm font-black tracking-widest hover:bg-gray-100 transition-colors mb-3"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-indigo-600 text-white text-xs font-semibold tracking-wide hover:bg-indigo-700 transition-colors mb-3"
+                style={{ fontFamily: 'var(--font-display)' }}
               >
-                GET STARTED FREE <ArrowRight className="w-4 h-4" />
+                REQUEST ROUTING TEST <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                to="/pricing"
-                className="flex items-center justify-center gap-2 w-full py-4 border border-white/20 text-white text-sm font-bold tracking-widest hover:bg-white/10 transition-colors"
+                to="/contact"
+                className="flex items-center justify-center gap-2 w-full py-3.5 border border-white/20 text-white text-xs font-semibold tracking-wide hover:bg-white/8 transition-colors"
+                style={{ fontFamily: 'var(--font-display)' }}
               >
-                VIEW PRICING PLANS
+                CONTACT SALES
               </Link>
 
+              {/* Stats */}
               <div className="mt-8 pt-6 border-t border-white/10 grid grid-cols-3 gap-4 text-center">
-                {[
-                  { v: '100M+', l: 'Messages' },
-                  { v: '99.99%', l: 'Uptime' },
-                  { v: '1000+', l: 'Clients' },
-                ].map((s) => (
+                {ctaStats.map((s) => (
                   <div key={s.l}>
-                    <div className="text-xl font-black text-white">{s.v}</div>
-                    <div className="text-xs text-gray-500 tracking-widest uppercase mt-0.5">{s.l}</div>
+                    <div className="text-xl font-extrabold text-white tracking-tight"
+                      style={{ fontFamily: 'var(--font-display)' }}>
+                      {s.v}
+                    </div>
+                    <div className="text-[0.65rem] text-slate-500 tracking-wider uppercase mt-0.5"
+                      style={{ fontFamily: 'var(--font-body)' }}>
+                      {s.l}
+                    </div>
                   </div>
                 ))}
               </div>

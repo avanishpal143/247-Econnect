@@ -1,46 +1,17 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, MessageSquare, Smartphone, Globe, Phone, Mail, FileCheck } from 'lucide-react';
+import { ArrowRight, Smartphone, Phone, Globe, Wifi, FileCheck, MessageSquare } from 'lucide-react';
 import { fadeInUp, staggerContainer } from '../lib/utils';
+import SEOMeta from '../components/shared/SEOMeta';
 
 export const solutionsData = [
+  // ── 1. SMS Termination ──────────────────────────────────────────────────────
   {
-    slug: 'whatsapp-business',
-    tag: 'MESSAGING',
-    icon: MessageSquare,
-    title: 'WhatsApp Business API',
-    tagline: "Engage customers on the world's most popular messaging app",
-    heroImg: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
-    accent: 'text-emerald-500',
-    accentBg: 'bg-emerald-500',
-    accentLight: 'bg-emerald-50',
-    dot: 'bg-emerald-500',
-    border: 'border-t-emerald-500',
-    btn: 'border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white',
-    overview: "WhatsApp Business API lets you connect with over 2 billion users on WhatsApp at scale. Whether you're sending OTPs, running marketing campaigns, or providing customer support. Our platform gives you the tools to do it all from a single dashboard.",
-    description: [
-      "Build intelligent chatbots that handle FAQs, lead qualification, and order tracking 24/7 without human intervention.",
-      "Send rich media messages including images, videos, PDFs, and location pins to keep customers engaged and informed.",
-      "Accept payments directly inside WhatsApp conversations using WhatsApp Pay integration.",
-      "Manage multiple agents in a shared inbox with assignment rules, SLA tracking, and conversation history.",
-    ],
-    features: [
-      { title: 'Chatbot Builder', desc: 'Drag-and-drop flow builder to automate conversations without coding.' },
-      { title: 'Broadcast Campaigns', desc: 'Send promotional messages to unlimited opted-in contacts.' },
-      { title: 'Live Agent Chat', desc: 'Seamless handoff from bot to human agent with full context.' },
-      { title: 'Payment Integration', desc: 'Collect payments via WhatsApp Pay inside the chat.' },
-      { title: 'Rich Media Support', desc: 'Send images, videos, documents, and interactive buttons.' },
-      { title: 'Read Receipts', desc: 'Track message delivery and read status in real time.' },
-    ],
-    useCases: ['E-commerce order updates', 'Banking OTP & alerts', 'Healthcare appointment reminders', 'EdTech course notifications'],
-    stats: [{ v: '2B+', l: 'Active Users' }, { v: '98%', l: 'Open Rate' }, { v: '<3s', l: 'Delivery Time' }],
-  },
-  {
-    slug: 'bulk-sms',
-    tag: 'MESSAGING',
+    slug: 'sms-termination',
+    tag: 'A2P MESSAGING',
     icon: Smartphone,
-    title: 'Bulk SMS & OTP',
-    tagline: 'Fastest OTP delivery with 99.99% uptime guarantee',
+    title: 'SMS Termination',
+    tagline: 'High-delivery A2P messaging via direct carrier routes',
     heroImg: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80',
     accent: 'text-indigo-500',
     accentBg: 'bg-indigo-500',
@@ -48,61 +19,85 @@ export const solutionsData = [
     dot: 'bg-indigo-500',
     border: 'border-t-indigo-500',
     btn: 'border-indigo-600 text-indigo-700 hover:bg-indigo-600 hover:text-white',
-    overview: "Our Bulk SMS & OTP platform delivers messages in under 5 seconds with 99.99% uptime. Built on ISO 27001 certified infrastructure with TRAI-compliant DLT integration, it's the most reliable SMS gateway for Indian businesses.",
+    overview:
+      'E-Connect delivers A2P SMS traffic through direct carrier interconnects across 190+ countries. Our termination infrastructure is built on carrier-grade routes with no grey routes, no middlemen — just clean, compliant delivery paths optimized for maximum throughput and reliability.',
     description: [
-      "Send transactional OTPs for login, payment verification, and account security with guaranteed 5-second delivery.",
-      "Run promotional campaigns to thousands of contacts simultaneously with intelligent routing for best delivery rates.",
-      "Full DLT compliance built-in. Entity registration, header management, and template approval handled for you.",
-      "Real-time delivery reports with detailed analytics on delivery rates, failures, and carrier-wise performance.",
+      'Direct carrier interconnects eliminate grey routes and ensure every message is delivered through compliant, high-quality paths with full visibility.',
+      'Intelligent routing engine selects the optimal carrier path per destination in real time, maximizing delivery rates and minimizing latency.',
+      'Redundant failover architecture automatically reroutes traffic when a carrier path degrades, maintaining delivery continuity without manual intervention.',
+      'Real-time delivery monitoring with per-carrier performance dashboards, DLR tracking, and instant alerting for route degradation.',
     ],
     features: [
-      { title: '5-sec OTP Delivery', desc: 'Guaranteed sub-5-second delivery for time-sensitive OTPs.' },
-      { title: 'DLT Compliant', desc: 'Fully TRAI-compliant with automated DLT registration support.' },
-      { title: 'Unlimited Validity', desc: 'No expiry on your SMS credits. Use them whenever you need.' },
-      { title: 'Real-time Analytics', desc: 'Live delivery reports with carrier-wise breakdown.' },
-      { title: 'Smart Routing', desc: 'Intelligent routing to maximize delivery rates across operators.' },
-      { title: 'REST API & SDK', desc: 'Easy integration with comprehensive docs and code samples.' },
+      { title: 'Direct Carrier Routes', desc: 'No grey routes. All traffic via direct operator interconnects for compliance and quality.' },
+      { title: 'Intelligent Routing', desc: 'Real-time path selection per destination for optimal delivery rates.' },
+      { title: 'Redundant Failover', desc: 'Automatic rerouting on carrier degradation — zero manual intervention.' },
+      { title: 'DLR Tracking', desc: 'Delivery receipt tracking with carrier-level granularity.' },
+      { title: 'Real-Time Monitoring', desc: '24/7 NOC dashboards with per-carrier performance metrics.' },
+      { title: 'Global Coverage', desc: '190+ countries with 800+ carrier connections.' },
     ],
-    useCases: ['Fintech OTP verification', 'E-commerce order alerts', 'Healthcare appointment reminders', 'Logistics delivery updates'],
-    stats: [{ v: '<5s', l: 'OTP Delivery' }, { v: '99.99%', l: 'Uptime SLA' }, { v: '190+', l: 'Countries' }],
+    useCases: [
+      'Enterprise transactional alerts',
+      'Financial notifications',
+      'E-commerce order updates',
+      'Logistics delivery tracking',
+    ],
+    stats: [
+      { v: '190+', l: 'Countries' },
+      { v: '800+', l: 'Carrier Connections' },
+      { v: '99.95%', l: 'Uptime SLA' },
+    ],
   },
+
+  // ── 2. OTP Messaging ────────────────────────────────────────────────────────
   {
-    slug: 'google-rcs',
-    tag: 'RICH MESSAGING',
-    icon: Globe,
-    title: 'Google RCS Messaging',
-    tagline: 'Next-generation messaging with rich interactive content',
+    slug: 'otp-messaging',
+    tag: 'OTP DELIVERY',
+    icon: MessageSquare,
+    title: 'OTP Messaging',
+    tagline: 'Low-latency OTP delivery with high success rates',
     heroImg: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80',
-    accent: 'text-sky-500',
-    accentBg: 'bg-sky-500',
-    accentLight: 'bg-sky-50',
-    dot: 'bg-sky-500',
-    border: 'border-t-sky-500',
-    btn: 'border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white',
-    overview: "Google RCS (Rich Communication Services) is the next evolution of SMS, delivering branded, interactive messages directly in the native Android messaging app. No app download required. Verified sender identity builds trust and drives engagement.",
+    accent: 'text-emerald-500',
+    accentBg: 'bg-emerald-500',
+    accentLight: 'bg-emerald-50',
+    dot: 'bg-emerald-500',
+    border: 'border-t-emerald-500',
+    btn: 'border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white',
+    overview:
+      'Our OTP messaging infrastructure is purpose-built for time-sensitive authentication traffic. Priority carrier lanes, sub-5-second delivery SLA, and automatic retry logic ensure your OTPs reach users before the session expires — every time.',
     description: [
-      "Send rich media carousels with images, titles, and action buttons, all inside the default SMS app.",
-      "Verified business sender ID with a blue checkmark so customers know the message is genuinely from you.",
-      "Interactive quick-reply buttons let customers respond with a tap, driving higher engagement than plain SMS.",
-      "Automatic fallback to SMS ensures 100% delivery even on devices that don't support RCS.",
+      'Priority carrier lanes dedicated to OTP traffic ensure sub-5-second delivery even during peak load, with no contention from bulk promotional traffic.',
+      'Automatic retry logic with intelligent fallback routes re-attempts failed deliveries across alternate carriers within milliseconds.',
+      'Full TRAI DLT compliance built in — entity registration, header management, and template approval handled end-to-end.',
+      'Real-time success rate dashboards with per-operator breakdown, latency tracking, and failure reason analysis.',
     ],
     features: [
-      { title: 'Rich Media Carousels', desc: 'Send scrollable cards with images, titles, and CTAs.' },
-      { title: 'Interactive Buttons', desc: 'Quick-reply and action buttons for one-tap responses.' },
-      { title: 'Verified Sender ID', desc: 'Blue checkmark verification builds customer trust.' },
-      { title: 'Read Receipts', desc: 'Know exactly when your message was read.' },
-      { title: 'SMS Fallback', desc: 'Automatic fallback to SMS for non-RCS devices.' },
-      { title: 'Analytics Dashboard', desc: 'Track impressions, clicks, and conversions in real time.' },
+      { title: 'Sub-5s Delivery SLA', desc: 'Guaranteed delivery within 5 seconds via priority carrier lanes.' },
+      { title: 'Priority Routing', desc: 'Dedicated OTP lanes separate from bulk traffic for consistent speed.' },
+      { title: 'Auto Retry Logic', desc: 'Intelligent retry across fallback routes on delivery failure.' },
+      { title: 'DLT Compliant', desc: 'Fully TRAI-compliant with automated DLT registration support.' },
+      { title: 'High Success Rate', desc: 'Optimized routes deliver industry-leading OTP success rates.' },
+      { title: 'Latency Analytics', desc: 'Per-operator latency tracking and delivery reason codes.' },
     ],
-    useCases: ['Retail product promotions', 'Banking transaction alerts', 'Travel booking confirmations', 'Food delivery order tracking'],
-    stats: [{ v: '3x', l: 'Higher Engagement' }, { v: '100%', l: 'Delivery Rate' }, { v: '0', l: 'App Downloads Needed' }],
+    useCases: [
+      'Fintech login & payment OTPs',
+      'Banking 2FA verification',
+      'E-commerce account security',
+      'Healthcare patient authentication',
+    ],
+    stats: [
+      { v: '<5s', l: 'Delivery SLA' },
+      { v: '99%+', l: 'Success Rate' },
+      { v: '24/7', l: 'NOC Monitoring' },
+    ],
   },
+
+  // ── 3. Voice Services ───────────────────────────────────────────────────────
   {
-    slug: 'voice-ivr',
-    tag: 'VOICE',
+    slug: 'voice-services',
+    tag: 'VOICE ROUTING',
     icon: Phone,
-    title: 'Voice & IVR Solutions',
-    tagline: 'Crystal-clear voice communication at enterprise scale',
+    title: 'Voice Services',
+    tagline: 'CLI and non-CLI voice routing with global coverage',
     heroImg: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=80',
     accent: 'text-orange-500',
     accentBg: 'bg-orange-500',
@@ -110,108 +105,202 @@ export const solutionsData = [
     dot: 'bg-orange-500',
     border: 'border-t-orange-500',
     btn: 'border-orange-600 text-orange-700 hover:bg-orange-600 hover:text-white',
-    overview: "Our cloud telephony platform powers intelligent IVR systems, outbound voice campaigns, and click-to-call functionality for businesses of all sizes. Build complex call flows visually with no coding required.",
+    overview:
+      'E-Connect provides carrier-grade voice termination with CLI and non-CLI routes across 190+ countries. Our voice infrastructure delivers HD audio quality with intelligent routing for optimal call completion rates, backed by 24/7 NOC monitoring.',
     description: [
-      "Design multi-level IVR menus with our drag-and-drop builder to route calls based on input, time, or agent availability.",
-      "Run outbound voice broadcasting campaigns to thousands of contacts simultaneously with personalized messages.",
-      "Enable click-to-call on your website or app so customers can connect with your team in one click.",
-      "Record all calls automatically, get transcriptions, and analyze call quality with detailed analytics.",
+      'CLI and non-CLI voice routes available across all major destinations, with intelligent path selection for optimal call completion rates.',
+      'HD voice quality on all routes with low jitter and minimal packet loss, ensuring clear audio for enterprise and telecom operator traffic.',
+      'IVR and outbound voice broadcasting capabilities for enterprises running automated call campaigns at scale.',
+      'Real-time call analytics including ASR, ACD, call duration, and per-carrier quality metrics for full route visibility.',
     ],
     features: [
-      { title: 'Multi-level IVR Builder', desc: 'Visual drag-and-drop IVR flow designer.' },
-      { title: 'Outbound Broadcasting', desc: 'Reach thousands of customers with automated voice calls.' },
-      { title: 'Click-to-Call', desc: 'One-click calling from your website or CRM.' },
-      { title: 'Call Recording', desc: 'Automatic recording with cloud storage and playback.' },
-      { title: 'Missed Call Alerts', desc: 'Capture leads with missed call services.' },
-      { title: 'Real-time Analytics', desc: 'Call duration, answer rates, and agent performance.' },
+      { title: 'CLI & Non-CLI Routes', desc: 'Both CLI and non-CLI termination routes across 190+ countries.' },
+      { title: 'HD Voice Quality', desc: 'Low jitter, minimal packet loss, crystal-clear audio on all routes.' },
+      { title: 'Global Coverage', desc: 'Voice termination across 190+ countries with direct carrier routes.' },
+      { title: 'IVR Capabilities', desc: 'Multi-level IVR for enterprise call routing and automation.' },
+      { title: 'Outbound Broadcasting', desc: 'High-volume automated voice campaigns with personalized messages.' },
+      { title: 'Call Analytics', desc: 'ASR, ACD, duration, and per-carrier quality metrics in real time.' },
     ],
-    useCases: ['Customer support IVR', 'Lead generation campaigns', 'Payment reminders', 'Appointment confirmations'],
-    stats: [{ v: 'HD', l: 'Voice Quality' }, { v: '99.9%', l: 'Call Uptime' }, { v: '24/7', l: 'Availability' }],
+    useCases: [
+      'Enterprise customer support IVR',
+      'Outbound voice campaigns',
+      'Payment & appointment reminders',
+      'Telecom carrier interconnects',
+    ],
+    stats: [
+      { v: 'HD', l: 'Voice Quality' },
+      { v: '190+', l: 'Countries' },
+      { v: '99.9%', l: 'Call Uptime' },
+    ],
   },
+
+  // ── 4. Bulk Messaging ───────────────────────────────────────────────────────
   {
-    slug: 'email-marketing',
-    tag: 'EMAIL',
-    icon: Mail,
-    title: 'Email Marketing API',
-    tagline: 'Intelligent email delivery with advanced automation',
-    heroImg: 'https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=1200&q=80',
-    accent: 'text-rose-500',
-    accentBg: 'bg-rose-500',
-    accentLight: 'bg-rose-50',
-    dot: 'bg-rose-500',
-    border: 'border-t-rose-500',
-    btn: 'border-rose-600 text-rose-700 hover:bg-rose-600 hover:text-white',
-    overview: "Our Email Marketing API delivers transactional and marketing emails with industry-leading inbox placement rates. From welcome sequences to abandoned cart recovery. Automate your entire email lifecycle with our powerful platform.",
+    slug: 'bulk-messaging',
+    tag: 'BULK SMS',
+    icon: Globe,
+    title: 'Bulk Messaging',
+    tagline: 'Campaign messaging with real-time analytics',
+    heroImg: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
+    accent: 'text-sky-500',
+    accentBg: 'bg-sky-500',
+    accentLight: 'bg-sky-50',
+    dot: 'bg-sky-500',
+    border: 'border-t-sky-500',
+    btn: 'border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white',
+    overview:
+      'Our bulk messaging platform handles high-volume promotional and transactional campaigns with intelligent routing and delivery optimization. Send millions of messages with real-time analytics, sender ID management, and full DLT compliance for Indian operators.',
     description: [
-      "High-deliverability infrastructure with dedicated IPs, domain authentication (SPF, DKIM, DMARC), and reputation monitoring.",
-      "Build beautiful email templates with our drag-and-drop editor or send via REST API for transactional emails.",
-      "A/B test subject lines, content, and send times to continuously improve open rates and conversions.",
-      "Advanced segmentation lets you target the right audience with the right message at the right time.",
+      'High-throughput bulk SMS delivery with intelligent routing that selects the best carrier path per destination for maximum delivery rates.',
+      'Campaign scheduling and contact list management with segmentation support for targeted messaging at scale.',
+      'Real-time campaign analytics with delivery rates, failure reasons, carrier-wise breakdown, and click tracking.',
+      'Full DLT compliance for Indian operators — entity registration, header management, and template approval included.',
     ],
     features: [
-      { title: 'High Deliverability', desc: 'Dedicated IPs with domain authentication for inbox placement.' },
-      { title: 'Drag-and-Drop Builder', desc: 'Create beautiful emails without writing HTML.' },
-      { title: 'A/B Testing', desc: 'Test and optimize subject lines, content, and timing.' },
-      { title: 'Advanced Segmentation', desc: 'Target audiences based on behavior, demographics, and more.' },
-      { title: 'Automation Workflows', desc: 'Set up drip campaigns and triggered email sequences.' },
-      { title: 'Open & Click Tracking', desc: 'Real-time analytics on every email sent.' },
+      { title: 'High Throughput', desc: 'Millions of messages per hour with intelligent carrier routing.' },
+      { title: 'Campaign Scheduling', desc: 'Schedule campaigns with timezone-aware delivery windows.' },
+      { title: 'Sender ID Management', desc: 'Manage multiple sender IDs with DLT-compliant headers.' },
+      { title: 'Real-Time Analytics', desc: 'Live delivery rates, failure reasons, and carrier breakdown.' },
+      { title: 'Contact Segmentation', desc: 'Target specific audience segments for relevant messaging.' },
+      { title: 'DLT Compliant', desc: 'Fully TRAI-compliant bulk messaging for Indian operators.' },
     ],
-    useCases: ['Transactional receipts', 'Welcome email sequences', 'Abandoned cart recovery', 'Newsletter campaigns'],
-    stats: [{ v: '99%', l: 'Inbox Rate' }, { v: '45%', l: 'Avg Open Rate' }, { v: '10M+', l: 'Emails/Day' }],
+    useCases: [
+      'Promotional campaigns',
+      'Product launch announcements',
+      'Loyalty & retention messaging',
+      'Event notifications',
+    ],
+    stats: [
+      { v: '120M+', l: 'Messages/Month' },
+      { v: '190+', l: 'Countries' },
+      { v: '99%+', l: 'Delivery Rate' },
+    ],
   },
+
+  // ── 5. SMPP/API Integration ─────────────────────────────────────────────────
   {
-    slug: 'dlt-registration',
-    tag: 'COMPLIANCE',
-    icon: FileCheck,
-    title: 'DLT Registration',
-    tagline: 'Hassle-free TRAI compliance for your business',
-    heroImg: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80',
+    slug: 'smpp-api',
+    tag: 'CONNECTIVITY',
+    icon: Wifi,
+    title: 'SMPP/API Integration',
+    tagline: 'Easy integration with scalable throughput',
+    heroImg: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80',
     accent: 'text-violet-500',
     accentBg: 'bg-violet-500',
     accentLight: 'bg-violet-50',
     dot: 'bg-violet-500',
     border: 'border-t-violet-500',
     btn: 'border-violet-600 text-violet-700 hover:bg-violet-600 hover:text-white',
-    overview: "TRAI's Distributed Ledger Technology (DLT) mandate requires all businesses sending commercial SMS in India to register their entity, headers, and templates. Our compliance team handles the entire process end-to-end so you can focus on your business.",
+    overview:
+      'E-Connect supports SMPP v3.4 and REST API connectivity with high TPS capacity for enterprise-grade integration. Whether you are connecting an existing messaging platform or building a new one, our sandbox environment and comprehensive documentation get you live fast.',
     description: [
-      "Complete entity registration on all major telecom operators including Airtel, Jio, BSNL, and Vi, with a single point of contact.",
-      "Header and Sender ID registration and management so your messages always show your brand name.",
-      "Template creation and approval with expert guidance to ensure your message templates meet TRAI guidelines.",
-      "Ongoing compliance support. We monitor regulatory changes and update your registrations proactively.",
+      'SMPP v3.4 protocol support with configurable TPS limits, bind modes (transmitter, receiver, transceiver), and session management for enterprise-grade connectivity.',
+      'REST API with full JSON support, webhook delivery receipts, and SDKs for major languages — Node.js, Python, PHP, Java, and more.',
+      'Full sandbox environment for testing message flows, delivery receipts, and error handling before production deployment.',
+      'Dedicated technical onboarding with integration support, documentation, and a sandbox account to validate your setup end-to-end.',
     ],
     features: [
-      { title: 'Entity Registration', desc: 'Register on all operators with a single application.' },
-      { title: 'Header Registration', desc: 'Get your brand Sender ID approved across all operators.' },
-      { title: 'Template Approval', desc: 'Expert-guided template creation and fast approval.' },
-      { title: 'Consent Management', desc: 'Set up compliant consent collection workflows.' },
-      { title: 'Fast Processing', desc: 'Expedited processing with dedicated compliance managers.' },
-      { title: 'Ongoing Support', desc: 'Proactive monitoring and updates as regulations change.' },
+      { title: 'SMPP v3.4 Support', desc: 'Full SMPP v3.4 with transmitter, receiver, and transceiver bind modes.' },
+      { title: 'REST API', desc: 'JSON REST API with webhook DLRs and comprehensive documentation.' },
+      { title: 'High TPS Capacity', desc: 'Configurable throughput limits to match your traffic volume.' },
+      { title: 'Sandbox Environment', desc: 'Full test environment to validate integration before going live.' },
+      { title: 'Multi-Language SDKs', desc: 'SDKs for Node.js, Python, PHP, Java, and more.' },
+      { title: 'Technical Onboarding', desc: 'Dedicated integration support from our technical team.' },
     ],
-    useCases: ['New business SMS setup', 'Template re-registration', 'Operator migration', 'Compliance audit support'],
-    stats: [{ v: '100%', l: 'Compliance Rate' }, { v: '3-5', l: 'Days Processing' }, { v: 'All', l: 'Operators Covered' }],
+    useCases: [
+      'Messaging platform integration',
+      'Enterprise application connectivity',
+      'Aggregator interconnects',
+      'Custom messaging workflows',
+    ],
+    stats: [
+      { v: 'SMPP', l: 'v3.4 Protocol' },
+      { v: 'REST', l: 'API Support' },
+      { v: 'High', l: 'TPS Capacity' },
+    ],
+  },
+
+  // ── 6. India DLT Compliance ─────────────────────────────────────────────────
+  {
+    slug: 'dlt-compliance',
+    tag: 'COMPLIANCE',
+    icon: FileCheck,
+    title: 'India DLT Compliance',
+    tagline: 'Fully compliant messaging for Indian operators',
+    heroImg: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80',
+    accent: 'text-rose-500',
+    accentBg: 'bg-rose-500',
+    accentLight: 'bg-rose-50',
+    dot: 'bg-rose-500',
+    border: 'border-t-rose-500',
+    btn: 'border-rose-600 text-rose-700 hover:bg-rose-600 hover:text-white',
+    overview:
+      "TRAI's DLT mandate requires all businesses sending commercial SMS in India to register their entity, headers, and message templates on the Distributed Ledger Technology platform. E-Connect handles the entire compliance process end-to-end across all major Indian telecom operators.",
+    description: [
+      'Complete entity registration on all major Indian telecom operators — Airtel, Jio, BSNL, and Vi — through a single point of contact with our compliance team.',
+      'Header and Sender ID registration and management so your messages always display your brand name, not a random numeric sender.',
+      'Template creation and approval with expert guidance to ensure your message templates meet TRAI guidelines and pass operator review.',
+      'Ongoing compliance monitoring — we track regulatory changes and proactively update your registrations to keep your messaging uninterrupted.',
+    ],
+    features: [
+      { title: 'Entity Registration', desc: 'Register on all operators with a single application via our compliance team.' },
+      { title: 'Header Registration', desc: 'Get your brand Sender ID approved across all Indian operators.' },
+      { title: 'Template Approval', desc: 'Expert-guided template creation and fast operator approval.' },
+      { title: 'All Operators Covered', desc: 'Airtel, Jio, BSNL, Vi — all covered under one engagement.' },
+      { title: 'Consent Management', desc: 'Set up compliant consent collection workflows for promotional messaging.' },
+      { title: 'Ongoing Support', desc: 'Proactive monitoring and updates as TRAI regulations evolve.' },
+    ],
+    useCases: [
+      'New business SMS setup',
+      'Template re-registration',
+      'Operator migration support',
+      'Compliance audit assistance',
+    ],
+    stats: [
+      { v: '100%', l: 'Compliance Rate' },
+      { v: '3–5', l: 'Days Processing' },
+      { v: 'All', l: 'Operators Covered' },
+    ],
   },
 ];
 
 export default function Solutions() {
   return (
     <div className="overflow-hidden">
-      {/* Hero */}
-      <section className="relative pt-32 pb-20 bg-gray-900 overflow-hidden">
+
+      {/* ── Hero ── */}
+      <SEOMeta
+        title="SMS Termination, OTP Messaging, Voice & DLT Compliance Solutions"
+        description="Carrier-grade solutions: SMS termination, OTP messaging, voice services, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises and telecom operators."
+        path="/solutions"
+      />
+      <section className="relative pt-16 pb-20 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4">Solutions</motion.p>
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Communication Solutions for Every Need
+          <motion.p
+            initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}
+            className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4"
+          >
+            Solutions
+          </motion.p>
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
+            className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight"
+          >
+            Carrier-Grade Messaging & Voice Solutions
           </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            From WhatsApp to Voice, SMS to Email. Explore our full suite of communication channels built for India's businesses.
+          <motion.p
+            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed"
+          >
+            SMS termination, OTP delivery, voice routing, bulk messaging, SMPP/API connectivity, and India DLT compliance — all on one carrier-grade platform.
           </motion.p>
         </div>
       </section>
 
-      {/* Solutions overview cards */}
+      {/* ── Solutions overview cards ── */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -229,13 +318,29 @@ export default function Solutions() {
               >
                 {/* Image */}
                 <div className="h-44 overflow-hidden">
-                  <img src={sol.heroImg} alt={sol.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <img
+                    src={sol.heroImg}
+                    alt={sol.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
 
                 <div className="p-6">
-                  <span className={`text-[10px] font-black tracking-[0.2em] uppercase ${sol.accent} mb-2 block`}>{sol.tag}</span>
-                  <h3 className="text-base font-black text-gray-900 tracking-tight mb-2">{sol.title}</h3>
-                  <p className="text-sm text-gray-500 leading-relaxed mb-5 line-clamp-2">{sol.tagline}</p>
+                  <span className={`text-[10px] font-black tracking-[0.2em] uppercase ${sol.accent} mb-2 block`}>
+                    {sol.tag}
+                  </span>
+                  <h3 className="text-base font-black text-gray-900 tracking-tight mb-1">{sol.title}</h3>
+                  <p className="text-sm text-gray-500 leading-relaxed mb-5">{sol.tagline}</p>
+
+                  {/* Stats row */}
+                  <div className="flex gap-4 mb-5 pb-5 border-b border-gray-100">
+                    {sol.stats.map((s) => (
+                      <div key={s.l}>
+                        <div className={`text-sm font-black ${sol.accent}`}>{s.v}</div>
+                        <div className="text-[10px] text-gray-400 tracking-wide uppercase">{s.l}</div>
+                      </div>
+                    ))}
+                  </div>
 
                   {/* Mini feature list */}
                   <ul className="space-y-1.5 mb-5">

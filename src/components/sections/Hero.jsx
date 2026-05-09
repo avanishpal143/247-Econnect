@@ -6,27 +6,27 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const slides = [
   {
     bg: '/Photo1.png',
-    tag: 'QUALITY. RELIABILITY. SCALE.',
-    title: 'Connect & Engage Customers with Multi-Channel Messaging',
-    sub: 'Enterprise-grade SMS, WhatsApp, RCS & Voice solutions trusted by 1,000+ businesses across India.',
-    cta:  { label: 'GET STARTED FREE', to: '/contact' },
-    cta2: { label: 'VIEW PRICING',     to: '/pricing' },
+    tag: 'CARRIER-GRADE. GLOBAL. RELIABLE.',
+    title: 'Global SMS & Voice Infrastructure Built for Scale',
+    sub: 'Deliver high-volume SMS and voice traffic through reliable carrier-grade infrastructure optimized for speed, uptime, and global reach.',
+    cta:  { label: 'GET STARTED', to: '/contact' },
+    cta2: { label: 'REQUEST ROUTING TEST', to: '/contact' },
   },
   {
     bg: '/Photo2.png',
-    tag: 'FAST. SECURE. COMPLIANT.',
-    title: 'OTP Delivery in Under 5 Seconds, Guaranteed',
-    sub: 'ISO 27001 certified platform with 99.99% uptime SLA and TRAI-compliant DLT infrastructure.',
-    cta:  { label: 'EXPLORE SMS API', to: '/solutions/bulk-sms' },
-    cta2: { label: 'LEARN MORE',      to: '/services' },
+    tag: 'DIRECT CARRIER CONNECTIVITY.',
+    title: 'Reliable A2P Messaging with Direct Carrier Connectivity',
+    sub: 'Ensure faster delivery rates and lower latency with optimized routing through direct and high-quality carrier connections.',
+    cta:  { label: 'EXPLORE SERVICES', to: '/services' },
+    cta2: { label: 'BOOK A DEMO',      to: '/contact' },
   },
   {
     bg: '/Photo3.png',
-    tag: 'WHATSAPP. RCS. EMAIL. VOICE.',
-    title: 'One Platform for All Your Customer Communications',
-    sub: 'Reach customers on their preferred channel. From WhatsApp Business API to Google RCS and beyond.',
-    cta:  { label: 'SEE ALL SOLUTIONS', to: '/solutions' },
-    cta2: { label: 'FREE TRIAL',        to: '/contact' },
+    tag: 'SMS. VOICE. OTP. BULK CAMPAIGNS.',
+    title: 'Carrier-Grade Messaging Across 190+ Countries',
+    sub: 'Expand globally with secure and scalable messaging routes designed for enterprises, aggregators, and telecom operators.',
+    cta:  { label: 'CONTACT SALES', to: '/contact' },
+    cta2: { label: 'VIEW SERVICES',  to: '/services' },
   },
 ];
 
@@ -63,8 +63,8 @@ export default function Hero() {
             alt=""
             className="w-full h-full object-cover object-center"
           />
-          {/* Dark overlay — uniform, like Hygge. Enough to make white text crisp */}
-          <div className="absolute inset-0 bg-black/55" />
+          {/* Deep enterprise overlay — gradient from bottom for text legibility */}
+          <div className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-ink-950/50 to-ink-950/30" />
         </motion.div>
       </AnimatePresence>
 
@@ -82,40 +82,43 @@ export default function Hero() {
             {/* Tag */}
             <motion.p
               initial={{ opacity: 0, letterSpacing: '0.1em' }}
-              animate={{ opacity: 1, letterSpacing: '0.28em' }}
+              animate={{ opacity: 1, letterSpacing: '0.22em' }}
               transition={{ delay: 0.1, duration: 0.5 }}
-              className="text-[11px] font-bold tracking-[0.28em] text-white/60 uppercase mb-6"
+              className="text-[11px] font-semibold tracking-[0.18em] text-white/55 uppercase mb-5"
+              style={{ fontFamily: 'var(--font-body)' }}
             >
               {slide.tag}
             </motion.p>
 
-            {/* Heading — Hygge style: large, bold, uppercase */}
+            {/* Heading — enterprise: extrabold, not all-caps, tight tracking */}
             <h1
-              className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-black text-white uppercase tracking-tight leading-[1.05] mb-6"
-              style={{ textShadow: '0 2px 24px rgba(0,0,0,0.5)' }}
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-extrabold text-white tracking-tightest leading-[1.04] mb-6"
+              style={{ fontFamily: 'var(--font-display)', textShadow: '0 2px 32px rgba(0,0,0,0.45)' }}
             >
               {slide.title}
             </h1>
 
             {/* Subtext */}
             <p
-              className="text-base sm:text-lg text-white/75 max-w-2xl mx-auto mb-10 leading-relaxed font-light"
-              style={{ textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}
+              className="text-base sm:text-lg text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed font-normal"
+              style={{ fontFamily: 'var(--font-body)', textShadow: '0 1px 8px rgba(0,0,0,0.35)' }}
             >
               {slide.sub}
             </p>
 
-            {/* CTAs — Hygge style: outlined rectangular buttons */}
+            {/* CTAs */}
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
                 to={slide.cta.to}
-                className="inline-flex items-center px-10 py-4 border-2 border-white text-white text-xs font-black tracking-[0.2em] uppercase hover:bg-white hover:text-gray-900 transition-all duration-300"
+                className="inline-flex items-center px-9 py-3.5 bg-indigo-600 text-white text-xs font-semibold tracking-wide hover:bg-indigo-700 transition-all duration-200"
+                style={{ fontFamily: 'var(--font-display)' }}
               >
                 {slide.cta.label}
               </Link>
               <Link
                 to={slide.cta2.to}
-                className="inline-flex items-center px-10 py-4 border-2 border-white/40 text-white/85 text-xs font-black tracking-[0.2em] uppercase hover:border-white hover:text-white transition-all duration-300"
+                className="inline-flex items-center px-9 py-3.5 border border-white/40 text-white/85 text-xs font-semibold tracking-wide hover:border-white hover:text-white transition-all duration-200"
+                style={{ fontFamily: 'var(--font-display)' }}
               >
                 {slide.cta2.label}
               </Link>
@@ -156,5 +159,38 @@ export default function Hero() {
         ))}
       </div>
     </section>
+  );
+}
+
+export function HeroMetrics() {
+  const metrics = [
+    { value: '120M+',  label: 'Messages Per Month' },
+    { value: '190+',   label: 'Countries Covered' },
+    { value: '800+',   label: 'Carrier Connections' },
+    { value: '99.95%', label: 'Uptime SLA' },
+  ];
+  return (
+    <div className="bg-[#080f1e] border-b border-white/[0.07]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/[0.07]">
+          {metrics.map((m) => (
+            <div key={m.label} className="py-5 px-6 text-center">
+              <div
+                className="text-2xl font-extrabold text-white tracking-tight"
+                style={{ fontFamily: 'var(--font-display)' }}
+              >
+                {m.value}
+              </div>
+              <div
+                className="text-[0.65rem] font-medium text-slate-400 tracking-wider uppercase mt-1"
+                style={{ fontFamily: 'var(--font-body)' }}
+              >
+                {m.label}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
   );
 }

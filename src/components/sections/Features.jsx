@@ -3,19 +3,19 @@ import { fadeInUp, staggerContainer } from '../../lib/utils';
 
 // Process steps — 6 steps matching the actual onboarding flow
 const steps = [
-  { num: '1', label: 'SIGN UP',      bg: 'bg-[#7ec8d8]' },
-  { num: '2', label: 'INTEGRATE',    bg: 'bg-[#e8857a]' },
-  { num: '3', label: 'CONFIGURE',    bg: 'bg-[#7ecfb0]' },
-  { num: '4', label: 'TEST',         bg: 'bg-[#f0c96e]' },
-  { num: '5', label: 'LAUNCH',       bg: 'bg-[#b39ddb]' },
-  { num: '6', label: 'SCALE',        bg: 'bg-[#f48fb1]' },
+  { num: '1', label: 'CONNECT',   bg: 'bg-[#7ec8d8]' },
+  { num: '2', label: 'CONFIGURE', bg: 'bg-[#e8857a]' },
+  { num: '3', label: 'TEST',      bg: 'bg-[#7ecfb0]' },
+  { num: '4', label: 'ROUTE',     bg: 'bg-[#f0c96e]' },
+  { num: '5', label: 'MONITOR',   bg: 'bg-[#b39ddb]' },
+  { num: '6', label: 'SCALE',     bg: 'bg-[#f48fb1]' },
 ];
 
 const skills = [
   { label: 'Message Delivery Rate', pct: 99,    color: 'bg-indigo-500' },
-  { label: 'Platform Uptime',       pct: 99.99, color: 'bg-emerald-500' },
-  { label: 'Customer Satisfaction', pct: 97,    color: 'bg-sky-500' },
-  { label: 'API Response Speed',    pct: 95,    color: 'bg-amber-500' },
+  { label: 'Platform Uptime',       pct: 99.95, color: 'bg-emerald-500' },
+  { label: 'Carrier Connections',   pct: 98,    color: 'bg-sky-500' },
+  { label: 'Route Optimization',    pct: 96,    color: 'bg-amber-500' },
 ];
 
 export default function Features() {
@@ -60,10 +60,10 @@ export default function Features() {
               <motion.div
                 animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-                className="absolute bottom-4 right-4 bg-indigo-600 text-white px-5 py-3 shadow-lg"
+                className="absolute bottom-4 right-4 bg-indigo-700 text-white px-5 py-3 shadow-lg"
               >
-                <div className="text-2xl font-black leading-none">99.99%</div>
-                <div className="text-[10px] text-indigo-200 font-semibold tracking-widest uppercase mt-0.5">Uptime SLA</div>
+                <div className="text-2xl font-extrabold leading-none">99.95%</div>
+                <div className="text-[10px] text-indigo-200 font-medium tracking-wider uppercase mt-0.5">Uptime SLA</div>
               </motion.div>
             </motion.div>
 
@@ -74,19 +74,17 @@ export default function Features() {
               viewport={{ once: true }}
               variants={fadeInUp}
             >
-              <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">
+              <p className="section-label mb-3">
                 About the Company
               </p>
-              <h2 className="text-2xl sm:text-3xl font-black text-gray-900 mb-4 tracking-tight leading-snug">
-                Built for Businesses That Can't Afford to Miss a Message
+              <h2 className="section-heading mb-4">
+                High-Performance Infrastructure for Critical Communications
               </h2>
-              <p className="text-sm text-gray-500 mb-3 leading-relaxed">
-                From startups to enterprises, we power communication for 1,000+ businesses across India and beyond.
-                Our platform is engineered for reliability, speed, and scale.
+              <p className="section-sub mb-3">
+                E-Connect operates carrier-grade A2P messaging and voice routing infrastructure for enterprises, aggregators, and telecom operators across 190+ countries.
               </p>
-              <p className="text-sm text-gray-500 mb-8 leading-relaxed">
-                With ISO 27001 certification, TRAI-compliant DLT infrastructure, and a 99.99% uptime SLA,
-                EConnect is the trusted backbone for critical business communications.
+              <p className="section-sub mb-8">
+                With direct carrier interconnects, redundant failover paths, and 24/7 NOC support, our platform delivers message throughput at scale with delivery optimization on every route.
               </p>
 
               {/* Skill bars */}
@@ -126,14 +124,14 @@ export default function Features() {
             transition={{ duration: 0.5 }}
             className="text-center mb-12"
           >
-            <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight mb-2">
-              PROCESS MODEL
+            <h2 className="section-heading mb-2">
+              Onboarding Process
             </h2>
-            <p className="text-gray-500 text-sm">our process on creating awesome communication campaigns</p>
+            <p className="section-sub">how we get your routes live and optimized</p>
             <div className="flex justify-center gap-1.5 mt-4">
-              <span className="w-2 h-2 rounded-full bg-amber-400 inline-block" />
-              <span className="w-2 h-2 rounded-full bg-indigo-400 inline-block" />
-              <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block" />
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-500 inline-block" />
+              <span className="w-1.5 h-1.5 rounded-full bg-indigo-600 inline-block" />
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 inline-block" />
             </div>
           </motion.div>
 
@@ -185,8 +183,8 @@ export default function Features() {
             transition={{ delay: 0.5 }}
             className="text-center text-gray-500 text-sm max-w-2xl mx-auto mt-10 leading-relaxed"
           >
-            From initial setup to full-scale deployment, our streamlined onboarding gets you sending messages in minutes.
-            Our team of experts guides you through every step, from API integration to campaign optimization and beyond.
+            From initial SMPP or API connection to full-scale production routing, our onboarding process gets you live in hours.
+            Our NOC team monitors your routes continuously and optimizes delivery paths as traffic scales.
           </motion.p>
         </div>
       </section>

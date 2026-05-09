@@ -20,7 +20,7 @@ const testimonials = [
   {
     name: 'Sneha Gupta',
     role: 'Director, HealthFirst Clinic',
-    quote: 'WhatsApp API integration was seamless. Our customer engagement went up by 40% in the first month!',
+    quote: 'WhatsApp API integration was straightforward. Our message delivery rates improved by 40% in the first month.',
     img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80',
     topColor: 'border-t-sky-500',
   },
@@ -59,7 +59,7 @@ export default function Testimonials() {
           <h2 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight mb-2">
             MEET OUR CLIENTS
           </h2>
-          <p className="text-gray-500 text-sm">Trusted by 1,000+ businesses across India and beyond.</p>
+          <p className="text-gray-500 text-sm">Trusted by enterprises and operators across 190+ countries.</p>
           <div className="flex justify-center gap-1.5 mt-4">
             <span className="w-2 h-2 rounded-full bg-amber-400 inline-block" />
             <span className="w-2 h-2 rounded-full bg-indigo-400 inline-block" />

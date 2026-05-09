@@ -155,13 +155,19 @@ export default function SolutionDetail() {
                 </div>
                 <h3 className="text-sm font-black text-white mb-2">Ready to get started?</h3>
                 <p className="text-xs text-gray-400 leading-relaxed mb-5">
-                  Talk to our team and get {sol.title} set up for your business in minutes.
+                  Talk to our team about {sol.title} — request a routing test or get a custom quote.
                 </p>
                 <Link
                   to="/contact"
-                  className="flex items-center justify-center gap-2 w-full py-3 bg-white text-gray-900 text-xs font-black tracking-widest hover:bg-gray-100 transition-colors"
+                  className="flex items-center justify-center gap-2 w-full py-3 bg-white text-gray-900 text-xs font-black tracking-widest hover:bg-gray-100 transition-colors mb-2"
                 >
-                  GET STARTED <ArrowRight className="w-3.5 h-3.5" />
+                  REQUEST ROUTING TEST <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  to="/contact"
+                  className="flex items-center justify-center gap-2 w-full py-3 border border-white/20 text-white text-xs font-bold tracking-widest hover:bg-white/10 transition-colors"
+                >
+                  CONTACT SALES
                 </Link>
               </motion.div>
             </div>
