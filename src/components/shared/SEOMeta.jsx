@@ -36,6 +36,11 @@ export default function SEOMeta({
 
   return (
     <Helmet>
+      {/* ── Devlofox Credit ── */}
+      <meta name="author"    content="Devlofox" />
+      <meta name="designer"  content="Devlofox — devlofox.com" />
+      <meta name="developer" content="Devlofox — devlofox.com" />
+
       {/* ── Primary ── */}
       <title>{fullTitle}</title>
       {description && <meta name="description" content={description} />}
