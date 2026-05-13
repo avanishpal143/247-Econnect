@@ -150,7 +150,7 @@ export default function Contact() {
       />
 
       {/* ── Hero ── */}
-      <section className="relative pt-16 pb-20 bg-gray-900 overflow-hidden">
+      <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
         <div
           className="absolute inset-0 opacity-[0.04]"
           style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }}

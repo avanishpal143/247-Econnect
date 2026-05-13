@@ -9,6 +9,9 @@ import Solutions from './pages/Solutions';
 import SolutionDetail from './pages/SolutionDetail';
 import Pricing from './pages/Pricing';
 import Blog from './pages/Blog';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import Terms from './pages/Terms';
+import ScrollToTop from './components/shared/ScrollToTop';
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -24,6 +27,8 @@ function AnimatedRoutes() {
         <Route path="/pricing"             element={<Layout><Pricing /></Layout>} />
         <Route path="/blog"                element={<Layout><Blog /></Layout>} />
         <Route path="/blog/:slug"          element={<Layout><Blog /></Layout>} />
+        <Route path="/privacy-policy"      element={<Layout><PrivacyPolicy /></Layout>} />
+        <Route path="/terms"               element={<Layout><Terms /></Layout>} />
       </Routes>
     </AnimatePresence>
   );
@@ -32,6 +37,7 @@ function AnimatedRoutes() {
 export default function App() {
   return (
     <Router>
+      <ScrollToTop />
       <AnimatedRoutes />
     </Router>
   );

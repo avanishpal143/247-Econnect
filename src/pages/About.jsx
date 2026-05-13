@@ -119,7 +119,7 @@ export default function About() {
     <div className="overflow-hidden">
 
       {/* ── Hero ── */}
-      <section className="relative pt-16 pb-24 bg-gray-900 overflow-hidden">
+      <section className="relative pt-20 pb-24 bg-gray-900 overflow-hidden">
         <SEOMeta
           title="About E-Connect — Global Messaging Infrastructure"
           description="Founded to simplify global communication, E-Connect provides carrier-grade SMS termination, OTP delivery, and voice routing for enterprises and telecom operators across 190+ countries."

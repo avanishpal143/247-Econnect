@@ -89,7 +89,7 @@ export default function Services() {
         path="/services"
       />
       {/* Hero */}
-      <section className="relative pt-16 pb-20 bg-gray-900 overflow-hidden">
+      <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />

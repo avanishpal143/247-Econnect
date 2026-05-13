@@ -15,7 +15,7 @@ export default function Layout({ children }) {
 
         All other pages: pt-[60px] pushes content below the fixed navbar.
       */}
-      <main className={`flex-1 ${isHome ? '' : 'pt-[60px]'}`}>
+      <main className={`flex-1 ${isHome ? '' : 'pt-16'}`}>
         {children}
       </main>
       <Footer />
