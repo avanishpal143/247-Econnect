@@ -116,9 +116,10 @@ export default function Pricing() {
 
       {/* Hero */}
       <SEOMeta
-        title="Pricing — Volume-Based SMS & Voice Plans"
-        description="Transparent, volume-based pricing for SMS termination, OTP delivery, voice routing, and SMPP connectivity. No lock-in contracts. DLT compliance included."
+        title="Pricing — Bulk WhatsApp, SMS & Voice Plans India"
+        description="Transparent pricing for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services in India. Plans from ₹999/month. No lock-in contracts."
         path="/pricing"
+        keywords="bulk WhatsApp pricing India, bulk SMS pricing India, voice call service pricing India, WhatsApp API pricing India, business communication plans India"
       />
       <section className="relative pt-20 pb-20 bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />

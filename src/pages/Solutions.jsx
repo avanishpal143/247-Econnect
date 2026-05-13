@@ -270,9 +270,10 @@ export default function Solutions() {
 
       {/* ── Hero ── */}
       <SEOMeta
-        title="SMS Termination, OTP Messaging, Voice & DLT Compliance Solutions"
-        description="Carrier-grade solutions: SMS termination, OTP messaging, voice services, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises and telecom operators."
+        title="Communication Solutions — SMS, WhatsApp API, Voice & DLT India"
+        description="E-Connect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises."
         path="/solutions"
+        keywords="SMS termination India, OTP messaging India, voice routing India, bulk messaging India, SMPP API India, DLT compliance India"
       />
       <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />

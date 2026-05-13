@@ -6,7 +6,16 @@ import { cn } from '../../lib/utils';
 
 const navLinks = [
   { name: 'Home',      path: '/' },
-  { name: 'Services',  path: '/services' },
+  {
+    name: 'Services',
+    path: '/services',
+    dropdown: [
+      { label: 'WhatsApp Marketing',  path: '/services/whatsapp-marketing', icon: '💬' },
+      { label: 'Bulk SMS Service',    path: '/services/bulk-sms',           icon: '📱' },
+      { label: 'Voice Call Service',  path: '/services/voice-call',         icon: '📞' },
+      { label: 'WhatsApp API',        path: '/services/whatsapp-api',       icon: '🔌' },
+    ],
+  },
   {
     name: 'Solutions',
     path: '/solutions',

@@ -11,6 +11,10 @@ import Pricing from './pages/Pricing';
 import Blog from './pages/Blog';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Terms from './pages/Terms';
+import WhatsAppMarketing from './pages/services/WhatsAppMarketing';
+import BulkSMS from './pages/services/BulkSMS';
+import VoiceCall from './pages/services/VoiceCall';
+import WhatsAppAPI from './pages/services/WhatsAppAPI';
 import ScrollToTop from './components/shared/ScrollToTop';
 
 function AnimatedRoutes() {
@@ -18,17 +22,21 @@ function AnimatedRoutes() {
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-        <Route path="/"                    element={<Layout><Home /></Layout>} />
-        <Route path="/services"            element={<Layout><Services /></Layout>} />
-        <Route path="/about"               element={<Layout><About /></Layout>} />
-        <Route path="/contact"             element={<Layout><Contact /></Layout>} />
-        <Route path="/solutions"           element={<Layout><Solutions /></Layout>} />
-        <Route path="/solutions/:slug"     element={<Layout><SolutionDetail /></Layout>} />
-        <Route path="/pricing"             element={<Layout><Pricing /></Layout>} />
-        <Route path="/blog"                element={<Layout><Blog /></Layout>} />
-        <Route path="/blog/:slug"          element={<Layout><Blog /></Layout>} />
-        <Route path="/privacy-policy"      element={<Layout><PrivacyPolicy /></Layout>} />
-        <Route path="/terms"               element={<Layout><Terms /></Layout>} />
+        <Route path="/"                              element={<Layout><Home /></Layout>} />
+        <Route path="/services"                      element={<Layout><Services /></Layout>} />
+        <Route path="/services/whatsapp-marketing"   element={<Layout><WhatsAppMarketing /></Layout>} />
+        <Route path="/services/bulk-sms"             element={<Layout><BulkSMS /></Layout>} />
+        <Route path="/services/voice-call"           element={<Layout><VoiceCall /></Layout>} />
+        <Route path="/services/whatsapp-api"         element={<Layout><WhatsAppAPI /></Layout>} />
+        <Route path="/about"                         element={<Layout><About /></Layout>} />
+        <Route path="/contact"                       element={<Layout><Contact /></Layout>} />
+        <Route path="/solutions"                     element={<Layout><Solutions /></Layout>} />
+        <Route path="/solutions/:slug"               element={<Layout><SolutionDetail /></Layout>} />
+        <Route path="/pricing"                       element={<Layout><Pricing /></Layout>} />
+        <Route path="/blog"                          element={<Layout><Blog /></Layout>} />
+        <Route path="/blog/:slug"                    element={<Layout><Blog /></Layout>} />
+        <Route path="/privacy-policy"                element={<Layout><PrivacyPolicy /></Layout>} />
+        <Route path="/terms"                         element={<Layout><Terms /></Layout>} />
       </Routes>
     </AnimatePresence>
   );

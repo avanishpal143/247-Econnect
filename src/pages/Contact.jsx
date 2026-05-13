@@ -144,9 +144,10 @@ export default function Contact() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Contact Sales & Technical Support"
-        description="Speak with our team about SMS termination, OTP delivery, voice routing, or SMPP connectivity. Dedicated sales, technical support, and abuse reporting contacts."
+        title="Contact Us — Bulk WhatsApp, SMS & Voice Services India"
+        description="Contact E-Connect for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Sales: +91-7428464014. Serving businesses across India."
         path="/contact"
+        keywords="contact E-Connect India, WhatsApp marketing contact Delhi, bulk SMS provider contact India, voice call service contact India"
       />
 
       {/* ── Hero ── */}

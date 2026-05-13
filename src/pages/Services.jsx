@@ -84,9 +84,10 @@ export default function Services() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="SMS Termination, OTP Messaging & Voice Routing Services"
-        description="Carrier-grade SMS termination, OTP delivery, voice routing, bulk messaging, and SMPP/API connectivity. Direct carrier interconnects with no grey routes across 190+ countries."
+        title="Business Communication Services — Bulk SMS, WhatsApp API & Voice India"
+        description="E-Connect's carrier-grade business communication services: Bulk SMS, WhatsApp API, Voice Call Automation, OTP delivery, and SMPP connectivity for enterprises across India."
         path="/services"
+        keywords="business communication services India, bulk SMS service India, WhatsApp API India, voice call service India, OTP delivery India, SMPP API India"
       />
       {/* Hero */}
       <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
@@ -96,10 +97,10 @@ export default function Services() {
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4">Services</motion.p>
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Carrier-Grade Messaging & Voice Services
+            Bulk WhatsApp, SMS & Voice Communication Services for India
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            SMS termination, OTP delivery, voice routing, and SMPP connectivity — all delivered through direct carrier interconnects with redundant infrastructure.
+            Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API — all on one carrier-grade platform serving businesses across India.
           </motion.p>
         </div>
       </section>

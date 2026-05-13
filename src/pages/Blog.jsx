@@ -67,9 +67,10 @@ export default function Blog() {
 
       {/* Hero */}
       <SEOMeta
-        title="Blog — A2P SMS, OTP Delivery, DLT Compliance & Carrier Routing Guides"
-        description="Technical guides on A2P messaging, OTP delivery, SMS routing, DLT regulations in India, and carrier infrastructure — written for engineers and telecom operators."
+        title="Blog — WhatsApp Marketing, Bulk SMS & Business Communication India"
+        description="Guides on Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, DLT compliance, and business communication for Indian enterprises. Written by E-Connect experts."
         path="/blog"
+        keywords="WhatsApp marketing blog India, bulk SMS guide India, DLT compliance India, business communication blog, SMS marketing India"
       />
       <section className="relative pt-20 pb-20 bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />

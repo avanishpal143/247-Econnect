@@ -120,11 +120,12 @@ export default function About() {
 
       {/* ── Hero ── */}
       <section className="relative pt-20 pb-24 bg-gray-900 overflow-hidden">
-        <SEOMeta
-          title="About E-Connect — Global Messaging Infrastructure"
-          description="Founded to simplify global communication, E-Connect provides carrier-grade SMS termination, OTP delivery, and voice routing for enterprises and telecom operators across 190+ countries."
-          path="/about"
-        />
+      <SEOMeta
+        title="About E-Connect — Business Communication Platform India"
+        description="E-Connect is India's trusted business communication platform providing Bulk WhatsApp Marketing, SMS, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Serving enterprises nationwide."
+        path="/about"
+        keywords="about E-Connect India, business communication company India, WhatsApp marketing company Delhi, bulk SMS provider India, voice call service India"
+      />
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-indigo-600/15 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
