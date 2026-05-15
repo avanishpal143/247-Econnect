@@ -32,6 +32,7 @@ const navLinks = [
   { name: 'Blog',      path: '/blog' },
   { name: 'About',     path: '/about' },
   { name: 'Contact',   path: '/contact' },
+  { name: 'eSIM',      path: '/esim',    highlight: true },
 ];
 
 export default function Navbar() {
@@ -94,13 +95,15 @@ export default function Navbar() {
                   to={link.path}
                   className={cn(
                     'flex items-center gap-1 px-3.5 py-2 text-sm font-medium transition-colors duration-200',
-                    transparent
-                      ? location.pathname === link.path
-                        ? 'text-white'
-                        : 'text-white/70 hover:text-white'
-                      : location.pathname === link.path
-                        ? 'text-slate-900'
-                        : 'text-slate-500 hover:text-slate-900'
+                    link.highlight
+                      ? 'text-cyan-400 hover:text-cyan-300 font-semibold'
+                      : transparent
+                        ? location.pathname === link.path
+                          ? 'text-white'
+                          : 'text-white/70 hover:text-white'
+                        : location.pathname === link.path
+                          ? 'text-slate-900'
+                          : 'text-slate-500 hover:text-slate-900'
                   )}
                 >
                   {link.name}
