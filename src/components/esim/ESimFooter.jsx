@@ -46,7 +46,7 @@ export default function ESimFooter() {
               </a>
               <div className="flex items-start gap-2 text-white/40 text-xs">
                 <MapPin className="w-3.5 h-3.5 text-cyan-500 flex-shrink-0 mt-0.5" />
-                Majlis Park, New Delhi 110033
+                NSP, New Delhi 110034
               </div>
             </div>
           </div>

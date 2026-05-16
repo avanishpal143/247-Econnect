@@ -279,7 +279,7 @@ export default function Contact() {
                   <div>
                     <p className="text-xs font-black tracking-[0.15em] text-gray-900 uppercase mb-1">Office Address</p>
                     <p className="text-sm text-gray-600 leading-relaxed">
-                      Majlis Park, New Delhi<br />110033, India
+                      NSP, New Delhi<br />110034, India
                     </p>
                   </div>
                 </div>

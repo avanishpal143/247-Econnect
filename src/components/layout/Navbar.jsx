@@ -205,6 +205,7 @@ export default function Navbar() {
                 <div key={link.name}>
                   <Link
                     to={link.path}
+                    onClick={() => setMobileMenuOpen(false)}
                     className={cn(
                       'block px-4 py-2.5 text-sm font-medium rounded-sm transition-colors',
                       location.pathname === link.path
@@ -220,6 +221,7 @@ export default function Navbar() {
                         <Link
                           key={item.label}
                           to={item.path}
+                          onClick={() => setMobileMenuOpen(false)}
                           className="flex items-center gap-2 px-3 py-2 text-xs text-slate-400 hover:text-indigo-600 transition-colors"
                         >
                           <span>{item.icon}</span>
@@ -233,6 +235,7 @@ export default function Navbar() {
               <div className="pt-3 pb-1">
                 <Link
                   to="/contact"
+                  onClick={() => setMobileMenuOpen(false)}
                   className="block w-full text-center px-5 py-3 bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors"
                 >
                   Get Started

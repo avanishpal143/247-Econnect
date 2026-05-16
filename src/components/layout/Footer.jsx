@@ -92,7 +92,7 @@ export default function Footer() {
               </a>
               <div className="flex items-start gap-3 text-sm text-white/50">
                 <MapPin className="w-4 h-4 flex-shrink-0 text-indigo-400 mt-0.5" />
-                Majlis Park, New Delhi 110033, India
+                NSP, New Delhi 110034, India
               </div>
             </div>
             {/* Company registration */}

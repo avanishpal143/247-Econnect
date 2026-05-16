@@ -69,11 +69,11 @@ const homeSchema = [
     "@type": "WebPage",
     "@id": "https://24x7econnect.com/#webpage",
     "url": "https://24x7econnect.com",
-    "name": "E-Connect — Bulk WhatsApp Marketing & Business Communication Platform India",
-    "description": "India's trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation, and Business Communication. Serving enterprises across Delhi NCR and all of India.",
+    "name": "E-Connect — Bulk WhatsApp Marketing & Business Communication Platform Global",
+    "description": "Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation, and Business Communication. Serving enterprises globally.",
     "isPartOf": { "@id": "https://24x7econnect.com/#website" },
     "about": { "@id": "https://24x7econnect.com/#organization" },
-    "inLanguage": "en-IN"
+    "inLanguage": "en-US"
   }
 ];
 
@@ -81,10 +81,10 @@ export default function Home() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Bulk WhatsApp Marketing & Business Communication Platform India"
-        description="E-Connect — India's trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Delhi NCR office. Serving enterprises nationwide."
+        title="Bulk WhatsApp Marketing & Business Communication Platform Global"
+        description="E-Connect — Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Serving enterprises globally."
         path="/"
-        keywords="bulk WhatsApp marketing India, WhatsApp API provider India, bulk SMS service India, voice call automation India, business communication platform India, WhatsApp marketing company Delhi, bulk SMS provider Delhi NCR"
+        keywords="bulk WhatsApp marketing Global, WhatsApp API provider Global, bulk SMS service Global, voice call automation Global, business communication platform Global, WhatsApp marketing company"
         schema={homeSchema}
       />
       <Hero />
@@ -94,7 +94,7 @@ export default function Home() {
       <ServicesGrid />
       <WhyConnect />
       <Features />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <HomeFAQ />
       <CTASection />
     </div>

@@ -47,7 +47,7 @@ export default function CTASection() {
               {[
                 { icon: Phone,         href: 'tel:+917428464014',                label: 'Sales',    value: '+91-7428464014',           bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
                 { icon: Mail,          href: 'mailto:support@24x7econnect.com',  label: 'Support',  value: 'support@24x7econnect.com', bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
-                { icon: MapPin,        href: null,                               label: 'Address',  value: 'Majlis Park, New Delhi – 110033', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
+                { icon: MapPin,        href: null,                               label: 'Address',  value: 'NSP, New Delhi – 110034', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
                 { icon: MessageCircle, href: 'https://wa.me/917428464014',       label: 'WhatsApp', value: 'Chat with us now',         bg: 'bg-emerald-50', ic: 'text-emerald-700', hover: 'group-hover:text-emerald-700', external: true },
               ].map((c) => {
                 const inner = (

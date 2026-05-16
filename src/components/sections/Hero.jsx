@@ -6,25 +6,25 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const slides = [
   {
     bg: '/Photo1.png',
-    tag: 'BULK WHATSAPP · SMS · VOICE · INDIA',
-    title: 'India\'s Leading Bulk WhatsApp Marketing & Business Communication Platform',
-    sub: 'Send bulk WhatsApp messages, SMS campaigns, and automated voice calls to millions of customers across India — with carrier-grade reliability and real-time analytics.',
+    tag: 'BULK WHATSAPP · SMS · VOICE · GLOBAL',
+    title: 'The World\'s Most Powerful Communication & Marketing Platform',
+    sub: 'Engage millions of customers globally with carrier-grade WhatsApp messaging, high-throughput SMS, and intelligent voice automation built for scale.',
     cta:  { label: 'GET STARTED FREE', to: '/contact' },
     cta2: { label: 'VIEW ALL SERVICES', to: '/services' },
   },
   {
     bg: '/Photo2.png',
-    tag: 'WHATSAPP API · BULK SMS · DELHI NCR',
-    title: 'Official WhatsApp API Provider & Bulk SMS Service for Indian Businesses',
-    sub: 'Integrate WhatsApp Business API, run bulk SMS campaigns, and automate customer communication — trusted by 1,000+ enterprises across India.',
+    tag: 'WHATSAPP API · BULK SMS · GLOBAL',
+    title: 'Enterprise-Grade WhatsApp API & Global Messaging Infrastructure',
+    sub: 'Unlock direct carrier connectivity, automated customer workflows, and deep integrations — trusted by industry leaders across the globe.',
     cta:  { label: 'EXPLORE SERVICES', to: '/services' },
     cta2: { label: 'BOOK A FREE DEMO', to: '/contact' },
   },
   {
     bg: '/Photo3.png',
-    tag: 'VOICE CALLS · OTP · AUTOMATION · INDIA',
-    title: 'Voice Call Automation & OTP Delivery for Enterprises Across India',
-    sub: 'Automate outbound voice campaigns, deliver OTPs in under 5 seconds, and manage all business communication from one powerful platform.',
+    tag: 'VOICE CALLS · OTP · AUTOMATION · GLOBAL',
+    title: 'Intelligent Voice Automation & Ultra-Fast OTP Delivery Worldwide',
+    sub: 'Deploy mission-critical OTPs with under 3-second delivery SLAs, and launch dynamic voice broadcasting campaigns with real-time tracking.',
     cta:  { label: 'CONTACT SALES', to: '/contact' },
     cta2: { label: 'SEE PRICING',   to: '/pricing' },
   },
@@ -162,6 +162,36 @@ export default function Hero() {
   );
 }
 
+function AnimatedNumber({ value }) {
+  const [count, setCount] = useState(0);
+  const numericValue = parseInt(value.replace(/[^0-9]/g, ''), 10);
+  const suffix = value.replace(/[0-9]/g, '');
+
+  useEffect(() => {
+    if (isNaN(numericValue)) return;
+    let start = 0;
+    const duration = 2000;
+    const increment = numericValue / (duration / 16);
+    const timer = setInterval(() => {
+      start += increment;
+      if (start >= numericValue) {
+        setCount(numericValue);
+        clearInterval(timer);
+      } else {
+        setCount(Math.ceil(start));
+      }
+    }, 16);
+    return () => clearInterval(timer);
+  }, [numericValue]);
+
+  return (
+    <span>
+      {count}
+      {suffix}
+    </span>
+  );
+}
+
 export function HeroMetrics() {
   const metrics = [
     { value: '120M+',  label: 'Messages Per Month' },
@@ -179,7 +209,7 @@ export function HeroMetrics() {
                 className="text-2xl font-extrabold text-white tracking-tight"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
-                {m.value}
+                <AnimatedNumber value={m.value} />
               </div>
               <div
                 className="text-[0.65rem] font-medium text-slate-400 tracking-wider uppercase mt-1"

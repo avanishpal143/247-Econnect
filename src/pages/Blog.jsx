@@ -57,6 +57,19 @@ const articles = [
     img: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80',
     topics: ['Carrier routing', 'Message throughput', 'Delivery optimization'],
   },
+  {
+    slug: 'dummy-blog-post',
+    tag: 'ANNOUNCEMENT',
+    tagColor: 'text-blue-700',
+    tagBg: 'bg-blue-50',
+    border: 'border-t-blue-500',
+    title: 'Exciting New Global Updates for E-Connect',
+    excerpt: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+    readTime: '4 min read',
+    date: 'May 2026',
+    img: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80',
+    topics: ['Global', 'Updates', 'Platform'],
+  },
 ];
 
 const categories = ['All', 'A2P Messaging', 'OTP Delivery', 'DLT Compliance', 'Infrastructure'];
