@@ -74,7 +74,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'We implement industry-standard security measures to protect your data, including TLS encryption for data in transit, AES-256 encryption for data at rest, role-based access controls, regular security audits, and 24/7 network monitoring. Our infrastructure is ISO 27001 aligned. While we take all reasonable precautions, no system is completely immune to security risks, and we encourage you to use strong credentials and report any suspected security issues to support@24x7econnect.com.',
+        text: 'We implement industry-standard security measures to protect your data, including TLS encryption for data in transit, AES-256 encryption for data at rest, role-based access controls, regular security audits, and 24/7 network monitoring. Our infrastructure is ISO 27001 aligned. While we take all reasonable precautions, no system is completely immune to security risks, and we encourage you to use strong credentials and report any suspected security issues to sales@24x7econnect.com.',
       },
     ],
   },
@@ -92,7 +92,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'Subject to applicable law, you have the right to: (a) access the personal data we hold about you; (b) request correction of inaccurate or incomplete data; (c) request deletion of your personal data where we no longer have a legal basis to retain it; (d) object to or restrict certain processing activities; (e) data portability — receive your data in a structured, machine-readable format; and (f) withdraw consent at any time where processing is based on consent. To exercise any of these rights, contact us at support@24x7econnect.com.',
+        text: 'Subject to applicable law, you have the right to: (a) access the personal data we hold about you; (b) request correction of inaccurate or incomplete data; (c) request deletion of your personal data where we no longer have a legal basis to retain it; (d) object to or restrict certain processing activities; (e) data portability — receive your data in a structured, machine-readable format; and (f) withdraw consent at any time where processing is based on consent. To exercise any of these rights, contact us at sales@24x7econnect.com.',
       },
     ],
   },
@@ -128,7 +128,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'For any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: support@24x7econnect.com | Phone: +91 7428464014',
+        text: 'For any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 7428464014',
       },
     ],
   },

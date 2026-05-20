@@ -35,7 +35,7 @@ const sections = [
       },
       {
         subtitle: '3.3 Account Security',
-        text: 'You are responsible for maintaining the confidentiality of your SMPP credentials, API keys, and account passwords. You must notify us immediately at support@24x7econnect.com if you suspect any unauthorized access to your account.',
+        text: 'You are responsible for maintaining the confidentiality of your SMPP credentials, API keys, and account passwords. You must notify us immediately at sales@24x7econnect.com if you suspect any unauthorized access to your account.',
       },
     ],
   },
@@ -136,7 +136,7 @@ const sections = [
     content: [
       {
         subtitle: '12.1 Termination by You',
-        text: 'You may terminate your account at any time by providing 30 days\' written notice to support@24x7econnect.com. You remain liable for all charges incurred up to the termination date.',
+        text: 'You may terminate your account at any time by providing 30 days\' written notice to sales@24x7econnect.com. You remain liable for all charges incurred up to the termination date.',
       },
       {
         subtitle: '12.2 Termination by E-Connect',
@@ -171,7 +171,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'For any questions regarding these Terms & Conditions, please contact: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: support@24x7econnect.com | Phone: +91 7428464014',
+        text: 'For any questions regarding these Terms & Conditions, please contact: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 7428464014',
       },
     ],
   },

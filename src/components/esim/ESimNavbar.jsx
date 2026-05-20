@@ -35,7 +35,7 @@ export default function ESimNavbar() {
       transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? 'bg-[#071120]/95 backdrop-blur-xl border-b border-white/[0.06] shadow-[0_4px_32px_rgba(0,0,0,0.4)]'
+          ? 'bg-white/95 backdrop-blur-xl border-b border-slate-100 shadow-sm'
           : 'bg-transparent'
       }`}
     >
@@ -44,12 +44,13 @@ export default function ESimNavbar() {
 
           {/* Logo */}
           <Link to="/esim" className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-[0_0_16px_rgba(6,182,212,0.4)]">
-              <Wifi className="w-4 h-4 text-white" />
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="text-white font-bold text-sm tracking-tight">E-Connect</span>
-              <span className="text-cyan-400 text-[10px] font-semibold tracking-[0.15em] uppercase">eSIM</span>
+            <img
+              src="/logo-black.png"
+              alt="E-Connect"
+              className="h-8 w-auto object-contain"
+            />
+            <div className="flex flex-col leading-none border-l border-slate-200 pl-2.5 ml-1">
+              <span className="text-indigo-600 text-[10px] font-semibold tracking-[0.15em] uppercase mt-1">eSIM</span>
             </div>
           </Link>
 
@@ -59,7 +60,9 @@ export default function ESimNavbar() {
               <button
                 key={link.label}
                 onClick={() => scrollTo(link.href)}
-                className="px-4 py-2 text-sm text-white/60 hover:text-white font-medium transition-colors duration-200 rounded-lg hover:bg-white/[0.05]"
+                className={`px-4 py-2 text-sm font-medium transition-colors duration-200 rounded-lg text-slate-600 hover:text-slate-900 ${
+                  scrolled ? 'hover:bg-slate-50' : 'hover:bg-slate-100/50'
+                }`}
               >
                 {link.label}
               </button>
@@ -70,13 +73,15 @@ export default function ESimNavbar() {
           <div className="hidden lg:flex items-center gap-3">
             <Link
               to="/"
-              className="text-xs text-white/50 hover:text-white/80 transition-colors font-medium"
+              className="text-xs font-medium text-slate-600 hover:text-slate-900 transition-colors"
             >
               Main Site
             </Link>
             <button
               onClick={() => scrollTo('#cta')}
-              className="px-5 py-2.5 text-xs font-bold tracking-wider text-white bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 transition-all duration-300 rounded-lg shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_28px_rgba(6,182,212,0.5)]"
+              className={`px-5 py-2.5 text-xs font-bold tracking-wider rounded-lg transition-all duration-300 bg-indigo-600 text-white hover:bg-indigo-700 ${
+                scrolled ? 'shadow-md' : 'shadow-lg hover:shadow-xl'
+              }`}
             >
               GET eSIM
             </button>
@@ -85,7 +90,7 @@ export default function ESimNavbar() {
           {/* Mobile hamburger */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 text-white/60 hover:text-white transition-colors"
+            className="lg:hidden p-2 text-slate-600 hover:text-slate-900 transition-colors"
             aria-label="Toggle menu"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -101,14 +106,14 @@ export default function ESimNavbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="lg:hidden bg-[#0B1628]/98 backdrop-blur-xl border-t border-white/[0.06] overflow-hidden"
+            className="lg:hidden bg-white/98 backdrop-blur-xl border-t border-slate-100 overflow-hidden"
           >
             <div className="px-5 py-4 space-y-1">
               {navLinks.map((link) => (
                 <button
                   key={link.label}
                   onClick={() => scrollTo(link.href)}
-                  className="block w-full text-left px-4 py-3 text-sm text-white/70 hover:text-white hover:bg-white/[0.05] rounded-lg transition-colors font-medium"
+                  className="block w-full text-left px-4 py-3 text-sm text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors font-medium"
                 >
                   {link.label}
                 </button>
@@ -116,7 +121,7 @@ export default function ESimNavbar() {
               <div className="pt-3 pb-1">
                 <button
                   onClick={() => scrollTo('#cta')}
-                  className="w-full py-3 text-sm font-bold text-white bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg"
+                  className="w-full py-3 text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 transition-colors rounded-lg"
                 >
                   GET eSIM NOW
                 </button>

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { Menu, X, ChevronDown, MessageSquare, Smartphone, PhoneCall, Plug, RadioTower, Lock, Mail, ShieldCheck } from 'lucide-react';
 import { cn } from '../../lib/utils';
 
 const navLinks = [
@@ -10,22 +10,22 @@ const navLinks = [
     name: 'Services',
     path: '/services',
     dropdown: [
-      { label: 'WhatsApp Marketing',  path: '/services/whatsapp-marketing', icon: '💬' },
-      { label: 'Bulk SMS Service',    path: '/services/bulk-sms',           icon: '📱' },
-      { label: 'Voice Call Service',  path: '/services/voice-call',         icon: '📞' },
-      { label: 'WhatsApp API',        path: '/services/whatsapp-api',       icon: '🔌' },
+      { label: 'WhatsApp Marketing',  path: '/services/whatsapp-marketing', icon: MessageSquare },
+      { label: 'Bulk SMS Service',    path: '/services/bulk-sms',           icon: Smartphone },
+      { label: 'Voice Call Service',  path: '/services/voice-call',         icon: PhoneCall },
+      { label: 'WhatsApp API',        path: '/services/whatsapp-api',       icon: Plug },
     ],
   },
   {
     name: 'Solutions',
     path: '/solutions',
     dropdown: [
-      { label: 'SMS Termination',      path: '/solutions/sms-termination', icon: '📡' },
-      { label: 'OTP Messaging',        path: '/solutions/otp-messaging',   icon: '🔐' },
-      { label: 'Voice Services',       path: '/solutions/voice-services',  icon: '📞' },
-      { label: 'Bulk Messaging',       path: '/solutions/bulk-messaging',  icon: '📨' },
-      { label: 'SMPP/API Integration', path: '/solutions/smpp-api',        icon: '🔌' },
-      { label: 'India DLT Compliance', path: '/solutions/dlt-compliance',  icon: '✅' },
+      { label: 'SMS Termination',      path: '/solutions/sms-termination', icon: RadioTower },
+      { label: 'OTP Messaging',        path: '/solutions/otp-messaging',   icon: Lock },
+      { label: 'Voice Services',       path: '/solutions/voice-services',  icon: PhoneCall },
+      { label: 'Bulk Messaging',       path: '/solutions/bulk-messaging',  icon: Mail },
+      { label: 'SMPP/API Integration', path: '/solutions/smpp-api',        icon: Plug },
+      { label: 'India DLT Compliance', path: '/solutions/dlt-compliance',  icon: ShieldCheck },
     ],
   },
   { name: 'Pricing',   path: '/pricing' },
@@ -38,6 +38,7 @@ const navLinks = [
 export default function Navbar() {
   const [scrolled, setScrolled]             = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileActiveDropdown, setMobileActiveDropdown] = useState(null);
   const [activeDropdown, setActiveDropdown] = useState(null);
   const location = useLocation();
   const isHome = location.pathname === '/';
@@ -73,12 +74,9 @@ export default function Navbar() {
           {/* ── Logo ── */}
           <Link to="/" className="flex-shrink-0 flex items-center">
             <img
-              src="/logo-black.png"
+              src={transparent ? "/logo-white.png" : "/logo-black.png"}
               alt="E-Connect"
               className="h-8 w-auto object-contain transition-all duration-500"
-              style={{
-                filter: transparent ? 'invert(1) brightness(2)' : 'none',
-              }}
             />
           </Link>
 
@@ -150,7 +148,9 @@ export default function Navbar() {
                           to={item.path}
                           className="flex items-center gap-3 px-4 py-2.5 text-sm text-slate-600 hover:text-indigo-700 hover:bg-indigo-50 transition-colors"
                         >
-                          <span className="text-base leading-none w-5 text-center flex-shrink-0">{item.icon}</span>
+                          <span className="text-base leading-none w-5 h-5 flex items-center justify-center flex-shrink-0 text-indigo-500">
+                            <item.icon className="w-4 h-4" />
+                          </span>
                           <span className="font-medium">{item.label}</span>
                         </Link>
                       ))}
@@ -203,33 +203,67 @@ export default function Navbar() {
             <div className="px-4 py-3 space-y-0.5">
               {navLinks.map((link) => (
                 <div key={link.name}>
-                  <Link
-                    to={link.path}
-                    onClick={() => setMobileMenuOpen(false)}
-                    className={cn(
-                      'block px-4 py-2.5 text-sm font-medium rounded-sm transition-colors',
-                      location.pathname === link.path
-                        ? 'text-indigo-700 bg-indigo-50'
-                        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
-                    )}
-                  >
-                    {link.name}
-                  </Link>
-                  {link.dropdown && (
-                    <div className="ml-4 border-l-2 border-slate-100 pl-3 mt-1 mb-1.5 space-y-0.5">
-                      {link.dropdown.map((item) => (
-                        <Link
-                          key={item.label}
-                          to={item.path}
-                          onClick={() => setMobileMenuOpen(false)}
-                          className="flex items-center gap-2 px-3 py-2 text-xs text-slate-400 hover:text-indigo-600 transition-colors"
-                        >
-                          <span>{item.icon}</span>
-                          <span>{item.label}</span>
-                        </Link>
-                      ))}
-                    </div>
+                  {link.dropdown ? (
+                    <button
+                      onClick={() => setMobileActiveDropdown(mobileActiveDropdown === link.name ? null : link.name)}
+                      className={cn(
+                        'w-full flex items-center justify-between px-4 py-2.5 text-sm font-medium rounded-sm transition-colors',
+                        mobileActiveDropdown === link.name
+                          ? 'text-indigo-700 bg-indigo-50'
+                          : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                      )}
+                    >
+                      {link.name}
+                      <ChevronDown
+                        className={cn(
+                          'w-4 h-4 transition-transform duration-200',
+                          mobileActiveDropdown === link.name ? 'rotate-180' : ''
+                        )}
+                      />
+                    </button>
+                  ) : (
+                    <Link
+                      to={link.path}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={cn(
+                        'block px-4 py-2.5 text-sm font-medium rounded-sm transition-colors',
+                        location.pathname === link.path
+                          ? 'text-indigo-700 bg-indigo-50'
+                          : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                      )}
+                    >
+                      {link.name}
+                    </Link>
                   )}
+                  <AnimatePresence>
+                    {link.dropdown && mobileActiveDropdown === link.name && (
+                      <motion.div
+                        initial={{ opacity: 0, height: 0 }}
+                        animate={{ opacity: 1, height: 'auto' }}
+                        exit={{ opacity: 0, height: 0 }}
+                        className="overflow-hidden"
+                      >
+                        <div className="ml-4 border-l-2 border-slate-100 pl-3 mt-1 mb-1.5 space-y-0.5 py-1">
+                          {link.dropdown.map((item) => (
+                            <Link
+                              key={item.label}
+                              to={item.path}
+                              onClick={() => {
+                                setMobileMenuOpen(false);
+                                setMobileActiveDropdown(null);
+                              }}
+                              className="flex items-center gap-3 px-3 py-2 text-sm text-slate-500 hover:text-indigo-600 transition-colors"
+                            >
+                              <span className="w-4 h-4 flex items-center justify-center flex-shrink-0 text-slate-400">
+                                <item.icon className="w-full h-full" />
+                              </span>
+                              <span>{item.label}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
                 </div>
               ))}
               <div className="pt-3 pb-1">

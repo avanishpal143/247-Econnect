@@ -67,10 +67,9 @@ export default function Footer() {
           <div className="col-span-2 lg:col-span-2">
             <Link to="/" className="inline-block mb-6">
               <img
-                src="/logo-black.png"
+                src="/logo-white.png"
                 alt="E-Connect"
                 className="h-8 w-auto object-contain"
-                style={{ filter: 'invert(1) brightness(2)' }}
               />
             </Link>
             <p className="text-sm text-white/45 leading-relaxed mb-6 max-w-xs"
@@ -82,9 +81,9 @@ export default function Footer() {
                 <Phone className="w-4 h-4 flex-shrink-0 text-indigo-400" />
                 +91 7428464014
               </a>
-              <a href="mailto:support@24x7econnect.com" className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors">
+              <a href="mailto:sales@24x7econnect.com" className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors">
                 <Mail className="w-4 h-4 flex-shrink-0 text-indigo-400" />
-                support@24x7econnect.com
+                sales@24x7econnect.com
               </a>
               <a href="mailto:abuse@24x7econnect.com" className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors">
                 <Mail className="w-4 h-4 flex-shrink-0 text-amber-400" />
@@ -92,7 +91,7 @@ export default function Footer() {
               </a>
               <div className="flex items-start gap-3 text-sm text-white/50">
                 <MapPin className="w-4 h-4 flex-shrink-0 text-indigo-400 mt-0.5" />
-                NSP, New Delhi 110034, India
+                1007, Aggarwal millenium tower 1, Netaji Subhash Place, Delhi 110034
               </div>
             </div>
             {/* Company registration */}
@@ -141,7 +140,7 @@ export default function Footer() {
             <span className="hidden sm:inline text-white/15">|</span>
             <Link to="/blog" className="hover:text-white/60 transition-colors">Blog</Link>
             <span className="hidden sm:inline text-white/15">|</span>
-            <a href="mailto:support@24x7econnect.com" className="hover:text-white/60 transition-colors">Support</a>
+            <a href="mailto:sales@24x7econnect.com" className="hover:text-white/60 transition-colors">Support</a>
             <span className="hidden sm:inline text-white/15">|</span>
             <a href="mailto:abuse@24x7econnect.com" className="hover:text-white/60 transition-colors">Report Abuse</a>
           </div>

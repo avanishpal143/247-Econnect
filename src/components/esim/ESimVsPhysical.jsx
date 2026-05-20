@@ -15,8 +15,8 @@ const comparisons = [
 export default function ESimVsPhysical() {
   return (
     <section className="py-24 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[#0B1628]" />
-      <div className="absolute inset-0 opacity-[0.025]" style={{ backgroundImage: 'linear-gradient(rgba(6,182,212,1) 1px, transparent 1px), linear-gradient(90deg, rgba(6,182,212,1) 1px, transparent 1px)', backgroundSize: '60px 60px' }} />
+      <div className="absolute inset-0 bg-white" />
+      <div className="absolute inset-0 opacity-[0.05]" style={{ backgroundImage: 'linear-gradient(rgba(79,70,229,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,70,229,1) 1px, transparent 1px)', backgroundSize: '60px 60px' }} />
 
       <div className="relative max-w-4xl mx-auto px-5 lg:px-8">
         {/* Header */}
@@ -27,13 +27,13 @@ export default function ESimVsPhysical() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 mb-5">
-            <span className="text-cyan-400 text-xs font-semibold tracking-[0.15em] uppercase">eSIM vs Physical SIM</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-indigo-200 bg-indigo-50 mb-5">
+            <span className="text-indigo-600 text-xs font-semibold tracking-[0.15em] uppercase">eSIM vs Physical SIM</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
             Why eSIM is the Future of Travel
           </h2>
-          <p className="text-white/50 text-base max-w-xl mx-auto">
+          <p className="text-slate-600 text-base max-w-xl mx-auto">
             The modern traveler's choice — instant, flexible, and hassle-free connectivity.
           </p>
         </motion.div>
@@ -44,19 +44,19 @@ export default function ESimVsPhysical() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="rounded-2xl border border-white/[0.06] overflow-hidden"
+          className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm"
         >
           {/* Table header */}
-          <div className="grid grid-cols-3 bg-[#071120]/80">
-            <div className="p-4 text-white/40 text-xs font-semibold uppercase tracking-wider">Feature</div>
-            <div className="p-4 text-center border-l border-white/[0.06]">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-cyan-500/15 border border-cyan-500/30">
-                <span className="text-cyan-400 text-xs font-bold tracking-wider">E-Connect eSIM</span>
+          <div className="grid grid-cols-3 bg-slate-50 border-b border-slate-200">
+            <div className="p-4 text-slate-500 text-xs font-semibold uppercase tracking-wider">Feature</div>
+            <div className="p-4 text-center border-l border-slate-200">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-indigo-50 border border-indigo-200">
+                <span className="text-indigo-600 text-xs font-bold tracking-wider">E-Connect eSIM</span>
               </div>
             </div>
-            <div className="p-4 text-center border-l border-white/[0.06]">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/10">
-                <span className="text-white/50 text-xs font-bold tracking-wider">Physical SIM</span>
+            <div className="p-4 text-center border-l border-slate-200">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-slate-200 shadow-sm">
+                <span className="text-slate-700 text-xs font-bold tracking-wider">Physical SIM</span>
               </div>
             </div>
           </div>
@@ -69,28 +69,28 @@ export default function ESimVsPhysical() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06, duration: 0.4 }}
-              className={`grid grid-cols-3 border-t border-white/[0.04] ${i % 2 === 0 ? 'bg-white/[0.01]' : 'bg-transparent'} hover:bg-white/[0.03] transition-colors`}
+              className={`grid grid-cols-3 border-t border-slate-100 ${i % 2 === 0 ? 'bg-slate-50/50' : 'bg-transparent'} hover:bg-slate-50 transition-colors`}
             >
-              <div className="p-4 text-white/70 text-sm font-medium">{row.feature}</div>
-              <div className="p-4 flex justify-center items-center border-l border-white/[0.04]">
+              <div className="p-4 text-slate-700 text-sm font-medium flex items-center">{row.feature}</div>
+              <div className="p-4 flex justify-center items-center border-l border-slate-100">
                 {row.esim ? (
-                  <div className="w-7 h-7 rounded-full bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center">
-                    <Check className="w-3.5 h-3.5 text-cyan-400" />
+                  <div className="w-8 h-8 rounded-full bg-emerald-100 border border-emerald-200 flex items-center justify-center shadow-sm">
+                    <Check className="w-4 h-4 text-emerald-600 stroke-[3]" />
                   </div>
                 ) : (
-                  <div className="w-7 h-7 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center">
-                    <X className="w-3.5 h-3.5 text-white/20" />
+                  <div className="w-8 h-8 rounded-full bg-rose-100 border border-rose-200 flex items-center justify-center shadow-sm">
+                    <X className="w-4 h-4 text-rose-600 stroke-[3]" />
                   </div>
                 )}
               </div>
-              <div className="p-4 flex justify-center items-center border-l border-white/[0.04]">
+              <div className="p-4 flex justify-center items-center border-l border-slate-100">
                 {row.physical ? (
-                  <div className="w-7 h-7 rounded-full bg-white/[0.06] border border-white/15 flex items-center justify-center">
-                    <Check className="w-3.5 h-3.5 text-white/50" />
+                  <div className="w-8 h-8 rounded-full bg-emerald-100 border border-emerald-200 flex items-center justify-center shadow-sm">
+                    <Check className="w-4 h-4 text-emerald-600 stroke-[3]" />
                   </div>
                 ) : (
-                  <div className="w-7 h-7 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center">
-                    <X className="w-3.5 h-3.5 text-white/20" />
+                  <div className="w-8 h-8 rounded-full bg-rose-100 border border-rose-200 flex items-center justify-center shadow-sm">
+                    <X className="w-4 h-4 text-rose-600 stroke-[3]" />
                   </div>
                 )}
               </div>

@@ -15,7 +15,7 @@ export default function ESimFooter() {
   };
 
   return (
-    <footer className="bg-[#040d1a] border-t border-white/[0.06]">
+    <footer className="bg-slate-900 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-5 lg:px-8 pt-16 pb-8">
 
         {/* Top grid */}
@@ -24,29 +24,32 @@ export default function ESimFooter() {
           {/* Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <div className="flex items-center gap-2.5 mb-5">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-[0_0_16px_rgba(6,182,212,0.3)]">
-                <Wifi className="w-4 h-4 text-white" />
-              </div>
-              <div>
-                <div className="text-white font-bold text-sm">E-Connect eSIM</div>
-                <div className="text-cyan-400 text-[10px] font-semibold tracking-[0.15em] uppercase">Global Connectivity</div>
-              </div>
+              <Link to="/esim" className="flex items-center gap-2.5 group">
+                <img
+                  src="/logo-white.png"
+                  alt="E-Connect"
+                  className="h-8 w-auto object-contain"
+                />
+                <div className="flex flex-col leading-none border-l border-slate-700 pl-2.5 ml-1">
+                  <span className="text-indigo-400 text-[10px] font-semibold tracking-[0.15em] uppercase mt-1">eSIM</span>
+                </div>
+              </Link>
             </div>
-            <p className="text-white/40 text-sm leading-relaxed mb-5 max-w-xs">
+            <p className="text-slate-400 text-sm leading-relaxed mb-5 max-w-xs">
               Telecom-grade eSIM connectivity for modern travelers. Stay connected in 180+ countries.
             </p>
             <div className="space-y-2">
-              <a href="tel:+917428464014" className="flex items-center gap-2 text-white/40 hover:text-white/70 text-xs transition-colors">
-                <Phone className="w-3.5 h-3.5 text-cyan-500" />
+              <a href="tel:+917428464014" className="flex items-center gap-2 text-slate-400 hover:text-white text-xs transition-colors">
+                <Phone className="w-3.5 h-3.5 text-indigo-400" />
                 +91 7428464014
               </a>
-              <a href="mailto:support@24x7econnect.com" className="flex items-center gap-2 text-white/40 hover:text-white/70 text-xs transition-colors">
-                <Mail className="w-3.5 h-3.5 text-cyan-500" />
-                support@24x7econnect.com
+              <a href="mailto:sales@24x7econnect.com" className="flex items-center gap-2 text-slate-400 hover:text-white text-xs transition-colors">
+                <Mail className="w-3.5 h-3.5 text-indigo-400" />
+                sales@24x7econnect.com
               </a>
-              <div className="flex items-start gap-2 text-white/40 text-xs">
-                <MapPin className="w-3.5 h-3.5 text-cyan-500 flex-shrink-0 mt-0.5" />
-                NSP, New Delhi 110034
+              <div className="flex items-start gap-2 text-slate-400 text-xs">
+                <MapPin className="w-3.5 h-3.5 text-indigo-400 flex-shrink-0 mt-0.5" />
+                1007, Aggarwal millenium tower 1, Netaji Subhash Place, Delhi 110034
               </div>
             </div>
           </div>
@@ -54,7 +57,7 @@ export default function ESimFooter() {
           {/* Link columns */}
           {Object.entries(footerLinks).map(([title, links]) => (
             <div key={title}>
-              <h4 className="text-white/60 text-[10px] font-bold tracking-[0.18em] uppercase mb-4">{title}</h4>
+              <h4 className="text-slate-300 text-[10px] font-bold tracking-[0.18em] uppercase mb-4">{title}</h4>
               <ul className="space-y-2.5">
                 {links.map((link) => (
                   <li key={link}>
@@ -67,7 +70,7 @@ export default function ESimFooter() {
                         else if (link === 'Contact Us') scrollTo('#cta');
                         else if (link === 'WhatsApp Support') window.open('https://wa.me/917428464014', '_blank');
                       }}
-                      className="text-white/35 hover:text-white/70 text-xs transition-colors text-left"
+                      className="text-slate-400 hover:text-white text-xs transition-colors text-left"
                     >
                       {link}
                     </button>
@@ -79,21 +82,10 @@ export default function ESimFooter() {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-6 border-t border-white/[0.06] flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-white/25 text-xs">
+        <div className="pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-center items-center gap-4 text-center">
+          <p className="text-slate-500 text-xs">
             © {new Date().getFullYear()} 24x7 E-Connect Pvt. Ltd. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
-            <span className="text-white/20 text-xs">Website crafted by</span>
-            <a
-              href="https://devlofox.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-cyan-500/60 hover:text-cyan-400 text-xs font-semibold transition-colors"
-            >
-              Devlofox
-            </a>
-          </div>
         </div>
       </div>
     </footer>

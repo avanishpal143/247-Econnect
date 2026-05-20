@@ -46,8 +46,8 @@ export default function CTASection() {
             <div className="space-y-3 mb-10">
               {[
                 { icon: Phone,         href: 'tel:+917428464014',                label: 'Sales',    value: '+91-7428464014',           bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
-                { icon: Mail,          href: 'mailto:support@24x7econnect.com',  label: 'Support',  value: 'support@24x7econnect.com', bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
-                { icon: MapPin,        href: null,                               label: 'Address',  value: 'NSP, New Delhi – 110034', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
+                { icon: Mail,          href: 'mailto:sales@24x7econnect.com',  label: 'Support',  value: 'sales@24x7econnect.com', bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
+                { icon: MapPin,        href: null,                               label: 'Address',  value: '1007, Aggarwal millenium tower 1, Netaji Subhash Place, Delhi 110034', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
                 { icon: MessageCircle, href: 'https://wa.me/917428464014',       label: 'WhatsApp', value: 'Chat with us now',         bg: 'bg-emerald-50', ic: 'text-emerald-700', hover: 'group-hover:text-emerald-700', external: true },
               ].map((c) => {
                 const inner = (
@@ -111,14 +111,14 @@ export default function CTASection() {
 
               <Link
                 to="/contact"
-                className="flex items-center justify-center gap-2 w-full py-3.5 bg-indigo-600 text-white text-xs font-semibold tracking-wide hover:bg-indigo-700 transition-colors mb-3"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-indigo-600 text-white text-xs font-bold tracking-wide shadow-[0_0_24px_rgba(79,70,229,0.3)] hover:shadow-lg hover:bg-indigo-500 hover:scale-[1.02] transition-all duration-300 mb-3 rounded-sm"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 REQUEST ROUTING TEST <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 to="/contact"
-                className="flex items-center justify-center gap-2 w-full py-3.5 border border-white/20 text-white text-xs font-semibold tracking-wide hover:bg-white/8 transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-3.5 border border-white/20 text-white text-xs font-bold tracking-wide hover:bg-white/10 hover:border-white/50 hover:scale-[1.02] transition-all duration-300 rounded-sm"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 CONTACT SALES

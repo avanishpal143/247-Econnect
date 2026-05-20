@@ -133,7 +133,7 @@ export default function ServicesGrid() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.07 }}
-                className="relative group bg-white border border-gray-100 hover:border-transparent hover:shadow-soft-lg transition-all duration-300 overflow-hidden"
+                className="relative group bg-white border border-gray-100 hover:border-indigo-100 hover:shadow-[0_8px_32px_rgba(79,70,229,0.08)] hover:-translate-y-1 transition-all duration-300 overflow-hidden rounded-xl"
               >
                 {/* Top gradient bar */}
                 <div className={`h-1 w-full bg-gradient-to-r ${service.accent}`} />
@@ -184,7 +184,7 @@ export default function ServicesGrid() {
         >
           <Link
             to="/services"
-            className="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-gray-900 text-gray-900 text-xs font-bold tracking-widest hover:bg-gray-900 hover:text-white transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-indigo-600 bg-indigo-50 text-indigo-700 rounded-lg text-xs font-bold tracking-widest hover:bg-indigo-600 hover:text-white hover:shadow-lg transition-all duration-300"
           >
             VIEW ALL SERVICES <ArrowRight className="w-4 h-4" />
           </Link>

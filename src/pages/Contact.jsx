@@ -33,8 +33,8 @@ const dedicatedContacts = [
     borderColor: 'border-t-emerald-500',
     badge: 'SUPPORT',
     badgeColor: 'bg-emerald-100 text-emerald-700',
-    value: 'support@24x7econnect.com',
-    href: 'mailto:support@24x7econnect.com',
+    value: 'sales@24x7econnect.com',
+    href: 'mailto:sales@24x7econnect.com',
     sub: 'Technical issues, API integration & NOC escalations',
     response: 'Within 4 hours (24/7)',
     external: false,
@@ -279,7 +279,7 @@ export default function Contact() {
                   <div>
                     <p className="text-xs font-black tracking-[0.15em] text-gray-900 uppercase mb-1">Office Address</p>
                     <p className="text-sm text-gray-600 leading-relaxed">
-                      NSP, New Delhi<br />110034, India
+                      1007, Aggarwal millenium tower 1,<br />Netaji Subhash Place, Delhi 110034
                     </p>
                   </div>
                 </div>
@@ -326,7 +326,7 @@ export default function Contact() {
                     <ArrowRight className="w-3.5 h-3.5 text-white/40 group-hover:text-white transition-colors" />
                   </a>
                   <a
-                    href="mailto:support@24x7econnect.com"
+                    href="mailto:sales@24x7econnect.com"
                     className="flex items-center justify-between w-full px-4 py-3 bg-white/5 border border-white/10 text-white text-xs font-semibold hover:bg-white/10 transition-colors group"
                   >
                     <span className="flex items-center gap-2">

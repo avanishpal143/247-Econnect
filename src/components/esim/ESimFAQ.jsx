@@ -42,8 +42,8 @@ export default function ESimFAQ() {
 
   return (
     <section id="faq" className="py-24 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[#071120]" />
-      <div className="absolute top-1/2 right-0 w-[400px] h-[400px] bg-blue-600/5 blur-[100px] rounded-full pointer-events-none" />
+      <div className="absolute inset-0 bg-slate-50" />
+      <div className="absolute top-1/2 right-0 w-[400px] h-[400px] bg-indigo-100/50 blur-[100px] rounded-full pointer-events-none" />
 
       <div className="relative max-w-3xl mx-auto px-5 lg:px-8">
         {/* Header */}
@@ -54,13 +54,13 @@ export default function ESimFAQ() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 mb-5">
-            <span className="text-cyan-400 text-xs font-semibold tracking-[0.15em] uppercase">FAQ</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-indigo-200 bg-indigo-50 mb-5">
+            <span className="text-indigo-600 text-xs font-semibold tracking-[0.15em] uppercase">FAQ</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
             Common Questions
           </h2>
-          <p className="text-white/50 text-base max-w-xl mx-auto">
+          <p className="text-slate-600 text-base max-w-xl mx-auto">
             Everything you need to know about E-Connect eSIM.
           </p>
         </motion.div>
@@ -74,10 +74,10 @@ export default function ESimFAQ() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.05, duration: 0.4 }}
-              className={`rounded-xl border transition-all duration-300 overflow-hidden ${
+              className={`rounded-xl border transition-all duration-300 overflow-hidden shadow-sm ${
                 open === i
-                  ? 'border-cyan-500/30 bg-cyan-500/5'
-                  : 'border-white/[0.06] bg-white/[0.02] hover:border-white/[0.12]'
+                  ? 'border-indigo-200 bg-indigo-50 shadow-md'
+                  : 'border-slate-200 bg-white hover:border-slate-300 hover:shadow-md'
               }`}
             >
               <button
@@ -85,11 +85,11 @@ export default function ESimFAQ() {
                 className="w-full flex items-center justify-between px-5 py-4 text-left gap-4"
                 aria-expanded={open === i}
               >
-                <span className={`text-sm font-semibold leading-snug transition-colors ${open === i ? 'text-white' : 'text-white/70'}`}>
+                <span className={`text-sm font-semibold leading-snug transition-colors ${open === i ? 'text-indigo-900' : 'text-slate-700'}`}>
                   {faq.q}
                 </span>
                 <span className={`flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center transition-all duration-300 ${
-                  open === i ? 'bg-cyan-500/20 text-cyan-400' : 'bg-white/[0.06] text-white/30'
+                  open === i ? 'bg-indigo-200 text-indigo-700' : 'bg-slate-100 text-slate-400'
                 }`}>
                   {open === i ? <Minus className="w-3 h-3" /> : <Plus className="w-3 h-3" />}
                 </span>
@@ -103,7 +103,7 @@ export default function ESimFAQ() {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.25, ease: 'easeInOut' }}
                   >
-                    <p className="px-5 pb-5 text-sm text-white/50 leading-relaxed border-t border-white/[0.06] pt-4">
+                    <p className="px-5 pb-5 text-sm text-slate-600 leading-relaxed border-t border-indigo-200 pt-4">
                       {faq.a}
                     </p>
                   </motion.div>

@@ -110,14 +110,14 @@ export default function Hero() {
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link
                 to={slide.cta.to}
-                className="inline-flex items-center px-9 py-3.5 bg-indigo-600 text-white text-xs font-semibold tracking-wide hover:bg-indigo-700 transition-all duration-200"
+                className="inline-flex items-center px-9 py-3.5 bg-indigo-600 text-white text-xs font-bold tracking-wide rounded-sm shadow-[0_0_24px_rgba(79,70,229,0.3)] hover:shadow-[0_0_36px_rgba(79,70,229,0.45)] hover:bg-indigo-500 hover:scale-[1.02] transition-all duration-300"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 {slide.cta.label}
               </Link>
               <Link
                 to={slide.cta2.to}
-                className="inline-flex items-center px-9 py-3.5 border border-white/40 text-white/85 text-xs font-semibold tracking-wide hover:border-white hover:text-white transition-all duration-200"
+                className="inline-flex items-center px-9 py-3.5 border border-white/40 text-white/90 text-xs font-bold tracking-wide rounded-sm hover:border-white hover:bg-white/10 hover:text-white hover:scale-[1.02] transition-all duration-300"
                 style={{ fontFamily: 'var(--font-display)' }}
               >
                 {slide.cta2.label}
@@ -164,8 +164,10 @@ export default function Hero() {
 
 function AnimatedNumber({ value }) {
   const [count, setCount] = useState(0);
-  const numericValue = parseInt(value.replace(/[^0-9]/g, ''), 10);
-  const suffix = value.replace(/[0-9]/g, '');
+  const numericMatch = value.match(/[\d.]+/);
+  const numericValue = numericMatch ? parseFloat(numericMatch[0]) : 0;
+  const suffix = value.replace(/[\d.]+/g, '');
+  const isDecimal = numericValue % 1 !== 0;
 
   useEffect(() => {
     if (isNaN(numericValue)) return;
@@ -178,15 +180,19 @@ function AnimatedNumber({ value }) {
         setCount(numericValue);
         clearInterval(timer);
       } else {
-        setCount(Math.ceil(start));
+        setCount(start);
       }
     }, 16);
     return () => clearInterval(timer);
   }, [numericValue]);
 
+  const displayCount = isDecimal 
+    ? (count === numericValue ? count.toFixed(2) : count.toFixed(2))
+    : Math.ceil(count);
+
   return (
     <span>
-      {count}
+      {displayCount}
       {suffix}
     </span>
   );
