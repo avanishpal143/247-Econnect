@@ -82,7 +82,7 @@ export default function BulkSMS() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Bulk SMS Service India — Transactional, Promotional & OTP SMS"
+        title="Bulk SMS Service India | Transactional, Promotional & OTP SMS"
         description="India's carrier-grade Bulk SMS service. Send transactional SMS, promotional campaigns, and OTP messages with TRAI DLT compliance and 99%+ delivery rates. Serving businesses across India."
         path="/services/bulk-sms"
         keywords="bulk SMS service India, bulk SMS provider India, transactional SMS India, promotional SMS India, OTP SMS service India, bulk SMS Delhi NCR, TRAI DLT compliant SMS, A2P SMS India"

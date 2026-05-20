@@ -101,7 +101,7 @@ export default function WhatsAppMarketing() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Bulk WhatsApp Marketing India — Official WhatsApp API Provider"
+        title="Bulk WhatsApp Marketing India | Official WhatsApp API Provider"
         description="India's trusted Bulk WhatsApp Marketing platform. Send bulk WhatsApp messages, run campaigns, and automate customer communication via official WhatsApp Business API. Serving businesses across India."
         path="/services/whatsapp-marketing"
         keywords="bulk WhatsApp marketing India, WhatsApp marketing platform India, WhatsApp API provider India, bulk WhatsApp messages India, WhatsApp business API India, WhatsApp marketing company Delhi"

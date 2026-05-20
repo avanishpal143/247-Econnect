@@ -8,10 +8,19 @@ import ESimVsPhysical from '../../components/esim/ESimVsPhysical';
 import ESimFAQ from '../../components/esim/ESimFAQ';
 import ESimCTA from '../../components/esim/ESimCTA';
 import ESimFooter from '../../components/esim/ESimFooter';
+import WhatsAppFloating from '../../components/shared/WhatsAppFloating';
+import GoToTop from '../../components/shared/GoToTop';
+import SEOMeta from '../../components/shared/SEOMeta';
 
 export default function ESim() {
   return (
     <div className="bg-[#071120] min-h-screen overflow-x-hidden">
+      <SEOMeta
+        title="International eSIM for Travelers | E-Connect eSIM"
+        description="Stay connected globally with E-Connect eSIM. High-speed prepaid data plans for 190+ countries. Instant activation, no physical SIM card required."
+        path="/esim"
+        keywords="international eSIM, travel eSIM, prepaid eSIM data, global eSIM card, travel data plans"
+      />
       <ESimNavbar />
       <main>
         <ESimHero />
@@ -24,6 +33,8 @@ export default function ESim() {
         <ESimCTA />
       </main>
       <ESimFooter />
+      <WhatsAppFloating />
+      <GoToTop />
     </div>
   );
 }

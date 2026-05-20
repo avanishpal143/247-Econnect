@@ -121,7 +121,7 @@ export default function About() {
       {/* ── Hero ── */}
       <section className="relative pt-20 pb-24 bg-gray-900 overflow-hidden">
       <SEOMeta
-        title="About E-Connect — Business Communication Platform India"
+        title="About E-Connect | Business Communication Platform India"
         description="E-Connect is India's trusted business communication platform providing Bulk WhatsApp Marketing, SMS, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Serving enterprises nationwide."
         path="/about"
         keywords="about E-Connect India, business communication company India, WhatsApp marketing company Delhi, bulk SMS provider India, voice call service India"

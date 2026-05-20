@@ -1,6 +1,8 @@
 import { useLocation } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
+import WhatsAppFloating from '../shared/WhatsAppFloating';
+import GoToTop from '../shared/GoToTop';
 
 export default function Layout({ children }) {
   const location = useLocation();
@@ -19,6 +21,8 @@ export default function Layout({ children }) {
         {children}
       </main>
       <Footer />
+      <WhatsAppFloating />
+      <GoToTop />
     </div>
   );
 }

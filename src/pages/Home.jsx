@@ -69,7 +69,7 @@ const homeSchema = [
     "@type": "WebPage",
     "@id": "https://24x7econnect.com/#webpage",
     "url": "https://24x7econnect.com",
-    "name": "E-Connect — Bulk WhatsApp Marketing & Business Communication Platform Global",
+    "name": "E-Connect | Bulk WhatsApp Marketing & Business Communication Platform Global",
     "description": "Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation, and Business Communication. Serving enterprises globally.",
     "isPartOf": { "@id": "https://24x7econnect.com/#website" },
     "about": { "@id": "https://24x7econnect.com/#organization" },
@@ -82,7 +82,7 @@ export default function Home() {
     <div className="overflow-hidden">
       <SEOMeta
         title="Bulk WhatsApp Marketing & Business Communication Platform Global"
-        description="E-Connect — Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Serving enterprises globally."
+        description="E-Connect | Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Serving enterprises globally."
         path="/"
         keywords="bulk WhatsApp marketing Global, WhatsApp API provider Global, bulk SMS service Global, voice call automation Global, business communication platform Global, WhatsApp marketing company"
         schema={homeSchema}

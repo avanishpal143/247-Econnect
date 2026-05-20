@@ -84,7 +84,7 @@ export default function Services() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Business Communication Services — Bulk SMS, WhatsApp API & Voice India"
+        title="Business Communication Services | Bulk SMS, WhatsApp API & Voice India"
         description="E-Connect's carrier-grade business communication services: Bulk SMS, WhatsApp API, Voice Call Automation, OTP delivery, and SMPP connectivity for enterprises across India."
         path="/services"
         keywords="business communication services India, bulk SMS service India, WhatsApp API India, voice call service India, OTP delivery India, SMPP API India"

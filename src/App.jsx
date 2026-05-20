@@ -9,6 +9,7 @@ import Solutions from './pages/Solutions';
 import SolutionDetail from './pages/SolutionDetail';
 import Pricing from './pages/Pricing';
 import Blog from './pages/Blog';
+import BlogDetail from './pages/BlogDetail';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Terms from './pages/Terms';
 import WhatsAppMarketing from './pages/services/WhatsAppMarketing';
@@ -35,7 +36,7 @@ function AnimatedRoutes() {
         <Route path="/solutions/:slug"               element={<Layout><SolutionDetail /></Layout>} />
         <Route path="/pricing"                       element={<Layout><Pricing /></Layout>} />
         <Route path="/blog"                          element={<Layout><Blog /></Layout>} />
-        <Route path="/blog/:slug"                    element={<Layout><Blog /></Layout>} />
+        <Route path="/blog/:slug"                    element={<Layout><BlogDetail /></Layout>} />
         <Route path="/privacy-policy"                element={<Layout><PrivacyPolicy /></Layout>} />
         <Route path="/terms"                         element={<Layout><Terms /></Layout>} />
         <Route path="/esim"                          element={<ESim />} />

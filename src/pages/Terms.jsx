@@ -181,7 +181,7 @@ export default function Terms() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Terms & Conditions — 24x7 E-Connect"
+        title="Terms & Conditions | 24x7 E-Connect"
         description="Terms and Conditions for using 24x7 E-Connect's SMS termination, OTP messaging, voice routing, and SMPP/API connectivity services."
         path="/terms"
       />

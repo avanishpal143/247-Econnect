@@ -270,7 +270,7 @@ export default function Solutions() {
 
       {/* ── Hero ── */}
       <SEOMeta
-        title="Communication Solutions — SMS, WhatsApp API, Voice & DLT India"
+        title="Communication Solutions | SMS, WhatsApp API, Voice & DLT India"
         description="E-Connect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises."
         path="/solutions"
         keywords="SMS termination India, OTP messaging India, voice routing India, bulk messaging India, SMPP API India, DLT compliance India"

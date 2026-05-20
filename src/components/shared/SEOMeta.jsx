@@ -27,7 +27,7 @@ export default function SEOMeta({
 }) {
   const fullTitle = title
     ? `${title} | ${SITE_NAME}`
-    : `${SITE_NAME} — Carrier-Grade SMS & Voice Infrastructure`;
+    : `${SITE_NAME} | Carrier-Grade SMS & Voice Infrastructure`;
   const url = `${BASE_URL}${path}`;
 
   const schemaJson = schema
@@ -38,8 +38,8 @@ export default function SEOMeta({
     <Helmet>
       {/* ── Devlofox Credit ── */}
       <meta name="author"    content="Devlofox" />
-      <meta name="designer"  content="Devlofox — devlofox.com" />
-      <meta name="developer" content="Devlofox — devlofox.com" />
+      <meta name="designer"  content="Devlofox | devlofox.com" />
+      <meta name="developer" content="Devlofox | devlofox.com" />
 
       {/* ── Primary ── */}
       <title>{fullTitle}</title>

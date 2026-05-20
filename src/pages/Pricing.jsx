@@ -10,7 +10,7 @@ const plans = [
     name: 'STARTER',
     price: '₹999',
     period: '/mo',
-    desc: 'For businesses starting with A2P messaging — OTP delivery, transactional alerts, and DLT compliance included.',
+    desc: 'For businesses starting with A2P messaging, including OTP delivery, transactional alerts, and DLT compliance.',
     topBar: 'bg-indigo-600',
     featured: false,
     cardClass: 'bg-white border border-slate-200',
@@ -116,7 +116,7 @@ export default function Pricing() {
 
       {/* Hero */}
       <SEOMeta
-        title="Pricing — Bulk WhatsApp, SMS & Voice Plans India"
+        title="Pricing | Bulk WhatsApp, SMS & Voice Plans India"
         description="Transparent pricing for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services in India. Plans from ₹999/month. No lock-in contracts."
         path="/pricing"
         keywords="bulk WhatsApp pricing India, bulk SMS pricing India, voice call service pricing India, WhatsApp API pricing India, business communication plans India"

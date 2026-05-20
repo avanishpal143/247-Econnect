@@ -82,7 +82,7 @@ export default function VoiceCall() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Voice Call Automation India — IVR, Outbound Calling & Voice Broadcasting"
+        title="Voice Call Automation India | IVR, Outbound Calling & Voice Broadcasting"
         description="India's carrier-grade Voice Call Automation service. IVR systems, outbound voice broadcasting, automated call campaigns with HD voice quality and 99.9% uptime. Serving businesses across India."
         path="/services/voice-call"
         keywords="voice call automation India, IVR service India, outbound voice broadcasting India, automated call service India, voice call service Delhi NCR, bulk voice call India, IVR system India"

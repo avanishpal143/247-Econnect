@@ -82,7 +82,7 @@ export default function WhatsAppAPI() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="WhatsApp API Provider India — Official WhatsApp Business API Integration"
+        title="WhatsApp API Provider India | Official WhatsApp Business API Integration"
         description="India's official WhatsApp Business API provider. Integrate WhatsApp messaging, chatbots, and automation into your business. REST API, webhooks, and full technical support. Serving businesses across India."
         path="/services/whatsapp-api"
         keywords="WhatsApp API provider India, WhatsApp Business API India, WhatsApp API integration India, WhatsApp chatbot India, WhatsApp API Delhi, official WhatsApp API India, WhatsApp BSP India"

@@ -4,6 +4,7 @@ import { ArrowRight, ArrowLeft, Check } from 'lucide-react';
 import { fadeInUp, staggerContainer } from '../lib/utils';
 import CTASection from '../components/sections/CTASection';
 import { solutionsData } from './Solutions';
+import SEOMeta from '../components/shared/SEOMeta';
 
 export default function SolutionDetail() {
   const { slug } = useParams();
@@ -17,6 +18,12 @@ export default function SolutionDetail() {
 
   return (
     <div className="overflow-hidden">
+      <SEOMeta
+        title={`${sol.title} | Telecom Solutions`}
+        description={`${sol.title} solution from E-Connect. ${sol.tagline}`}
+        path={`/solutions/${sol.slug}`}
+        keywords={`${sol.title}, enterprise communications, telecom solutions India, SMS routing`}
+      />
 
       {/* ── Hero — full-width image with dark overlay ── */}
       <section className="relative pt-0 h-[70vh] min-h-[500px] flex items-end overflow-hidden">
@@ -155,7 +162,7 @@ export default function SolutionDetail() {
                 </div>
                 <h3 className="text-sm font-black text-white mb-2">Ready to get started?</h3>
                 <p className="text-xs text-gray-400 leading-relaxed mb-5">
-                  Talk to our team about {sol.title} — request a routing test or get a custom quote.
+                  Talk to our team about {sol.title}, request a routing test, or get a custom quote.
                 </p>
                 <Link
                   to="/contact"

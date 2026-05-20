@@ -138,8 +138,8 @@ export default function PrivacyPolicy() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Privacy Policy — 24x7 E-Connect"
-        description="Privacy Policy for 24x7 E-Connect Pvt. Ltd. — how we collect, use, and protect your data across our SMS termination, OTP delivery, and voice routing services."
+        title="Privacy Policy | 24x7 E-Connect"
+        description="Privacy Policy for 24x7 E-Connect Pvt. Ltd. | How we collect, use, and protect your data across our SMS termination, OTP delivery, and voice routing services."
         path="/privacy-policy"
       />
 
