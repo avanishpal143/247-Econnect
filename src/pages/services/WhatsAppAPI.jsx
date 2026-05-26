@@ -14,7 +14,7 @@ const schema = [
     "serviceType": "WhatsApp Business API",
     "provider": { "@id": "https://24x7econnect.com/#organization" },
     "areaServed": { "@type": "Country", "name": "India" },
-    "description": "Official WhatsApp Business API provider for Indian businesses. Integrate WhatsApp messaging, chatbots, and automation into your business applications with E-Connect's API platform.",
+    "description": "Official WhatsApp Business API provider for Indian businesses. Integrate WhatsApp messaging, chatbots, and automation into your business applications with EConnect's API platform.",
     "url": "https://24x7econnect.com/services/whatsapp-api"
   },
   {
@@ -34,7 +34,7 @@ const schema = [
         "name": "How do I get WhatsApp API access in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To get WhatsApp API access in India, you need to apply through an official WhatsApp Business Solution Provider (BSP) like E-Connect. We handle the Meta verification process, phone number registration, and API setup — getting you live within 24-48 hours."
+          "text": "To get WhatsApp API access in India, you need to apply through an official WhatsApp Business Solution Provider (BSP) like EConnect. We handle the Meta verification process, phone number registration, and API setup to get you live within 24 to 48 hours."
         }
       }
     ]
@@ -51,7 +51,7 @@ const schema = [
 ];
 
 const features = [
-  { icon: Wifi, title: 'Official WhatsApp Business API', desc: 'Access Meta\'s official WhatsApp Business API through E-Connect — a verified Business Solution Provider for India.', color: 'text-green-500', bg: 'bg-green-50' },
+  { icon: Wifi, title: 'Official WhatsApp Business API', desc: 'Access Meta\'s official WhatsApp Business API through EConnect, a verified Business Solution Provider for India.', color: 'text-green-500', bg: 'bg-green-50' },
   { icon: MessageSquare, title: 'Two-Way Messaging', desc: 'Send and receive WhatsApp messages programmatically. Build conversational flows, support bots, and customer engagement systems.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
   { icon: Code, title: 'REST API & Webhooks', desc: 'Simple REST API with webhook delivery for incoming messages. SDKs available for Node.js, Python, PHP, and Java.', color: 'text-violet-500', bg: 'bg-violet-50' },
   { icon: Zap, title: 'Chatbot Integration', desc: 'Build intelligent WhatsApp chatbots for customer support, lead qualification, order tracking, and automated FAQs.', color: 'text-amber-500', bg: 'bg-amber-50' },
@@ -62,19 +62,19 @@ const features = [
 const faqs = [
   {
     q: 'What is WhatsApp Business API and how is it different from WhatsApp Business App?',
-    a: 'WhatsApp Business API is Meta\'s enterprise-grade API for high-volume messaging. Unlike the WhatsApp Business App (limited to 1 device, manual messaging), the API supports unlimited messages, multiple agents, chatbot integration, CRM connectivity, and programmatic automation — ideal for businesses sending thousands of messages daily.',
+    a: 'WhatsApp Business API is Meta\'s enterprise-grade API for high-volume messaging. Unlike the WhatsApp Business App (limited to 1 device, manual messaging), the API supports unlimited messages, multiple agents, chatbot integration, CRM connectivity, and programmatic automation, ideal for businesses sending thousands of messages daily.',
   },
   {
     q: 'How do I get WhatsApp API access in India?',
-    a: 'You need to apply through an official WhatsApp Business Solution Provider (BSP) like E-Connect. We handle the Meta business verification, phone number registration, and API setup. The process typically takes 24–48 hours. Contact our team to get started.',
+    a: 'You need to apply through an official WhatsApp Business Solution Provider (BSP) like EConnect. We handle the Meta business verification, phone number registration, and API setup. The process typically takes 24 to 48 hours. Contact our team to get started.',
   },
   {
     q: 'What types of messages can I send via WhatsApp API?',
-    a: 'You can send template messages (promotional, transactional, OTP) and session messages (replies within 24-hour conversation windows). Template messages require Meta approval before sending. E-Connect helps you create and get templates approved quickly.',
+    a: 'You can send template messages (promotional, transactional, OTP) and session messages (replies within 24 hour conversation windows). Template messages require Meta approval before sending. EConnect helps you create and get templates approved quickly.',
   },
   {
     q: 'Can I integrate WhatsApp API with my CRM or existing software?',
-    a: 'Yes. E-Connect\'s WhatsApp API integrates with popular CRMs (Salesforce, HubSpot, Zoho), e-commerce platforms (Shopify, WooCommerce), and custom applications via REST API and webhooks. Our technical team provides integration support.',
+    a: 'Yes. EConnect\'s WhatsApp API integrates with popular CRMs (Salesforce, HubSpot, Zoho), e-commerce platforms (Shopify, WooCommerce), and custom applications via REST API and webhooks. Our technical team provides integration support.',
   },
 ];
 
@@ -114,7 +114,7 @@ export default function WhatsAppAPI() {
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Integrate WhatsApp Business API into your applications, automate customer communication, and build intelligent chatbots — with E-Connect as your official WhatsApp BSP in India.
+            Integrate WhatsApp Business API into your applications, automate customer communication, and build intelligent chatbots, with EConnect as your official WhatsApp BSP in India.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">
@@ -134,7 +134,7 @@ export default function WhatsAppAPI() {
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/[0.07]">
             {[
               { v: 'Official', l: 'Meta BSP Partner' },
-              { v: '24–48h', l: 'Go-Live Time' },
+              { v: '24/48h', l: 'Go-Live Time' },
               { v: 'REST', l: 'API & Webhooks' },
               { v: '24/7', l: 'Technical Support' },
             ].map((m) => (
@@ -182,7 +182,7 @@ export default function WhatsAppAPI() {
                 Integrate WhatsApp API with Your Existing Systems
               </h2>
               <p className="text-gray-600 text-sm leading-relaxed mb-6">
-                E-Connect's WhatsApp API connects seamlessly with your CRM, e-commerce platform, helpdesk, and custom applications. Our REST API and webhook system make integration straightforward for any tech stack.
+                EConnect's WhatsApp API connects seamlessly with your CRM, e-commerce platform, helpdesk, and custom applications. Our REST API and webhook system make integration straightforward for any tech stack.
               </p>
               <ul className="space-y-3">
                 {[
@@ -204,10 +204,10 @@ export default function WhatsAppAPI() {
               <p className="text-xs font-bold tracking-[0.2em] text-green-400 uppercase mb-4">Quick Start</p>
               <div className="space-y-4">
                 {[
-                  { step: '01', title: 'Apply for API Access', desc: 'Contact E-Connect and submit your business details for Meta verification.' },
+                  { step: '01', title: 'Apply for API Access', desc: 'Contact EConnect and submit your business details for Meta verification.' },
                   { step: '02', title: 'Get Verified', desc: 'We handle the Meta business verification and phone number registration.' },
                   { step: '03', title: 'Integrate API', desc: 'Use our REST API, webhooks, and SDKs to integrate WhatsApp into your app.' },
-                  { step: '04', title: 'Go Live', desc: 'Start sending messages within 24–48 hours with full technical support.' },
+                  { step: '04', title: 'Go Live', desc: 'Start sending messages within 24 to 48 hours with full technical support.' },
                 ].map((s) => (
                   <div key={s.step} className="flex gap-4 pb-4 border-b border-white/10 last:border-0 last:pb-0">
                     <div className="text-lg font-black text-green-400 w-8 flex-shrink-0">{s.step}</div>
@@ -229,7 +229,7 @@ export default function WhatsAppAPI() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-green-500 uppercase mb-3">FAQ</p>
             <h2 id="wapi-faq-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              WhatsApp API — Common Questions
+              WhatsApp API: Common Questions
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer} className="space-y-4">

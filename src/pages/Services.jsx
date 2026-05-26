@@ -85,28 +85,53 @@ export default function Services() {
     <div className="overflow-hidden">
       <SEOMeta
         title="Business Communication Services | Bulk SMS, WhatsApp API & Voice India"
-        description="E-Connect's carrier-grade business communication services: Bulk SMS, WhatsApp API, Voice Call Automation, OTP delivery, and SMPP connectivity for enterprises across India."
+        description="EConnect's carrier-grade business communication services: Bulk SMS, WhatsApp API, Voice Call Automation, OTP delivery, and SMPP connectivity for enterprises across India."
         path="/services"
         keywords="business communication services India, bulk SMS service India, WhatsApp API India, voice call service India, OTP delivery India, SMPP API India"
       />
       {/* Hero */}
-      <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
+      <section className="relative pt-24 pb-16 sm:py-24 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4">Services</motion.p>
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Bulk WhatsApp, SMS & Voice Communication Services for India
-          </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API — all on one carrier-grade platform serving businesses across India.
-          </motion.p>
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            {/* Left Column: Text */}
+            <div className="lg:col-span-6 text-left">
+              <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4">Services</motion.p>
+              <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight mb-6 leading-tight">
+                Bulk WhatsApp, SMS & Voice Communication Services
+              </motion.h1>
+              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }} className="text-gray-400 text-sm sm:text-base leading-relaxed mb-8">
+                Deploy high-throughput WhatsApp marketing campaigns, priority transaction OTP messages, and intelligent automated voice broadcasting on a single carrier-grade global infrastructure.
+              </motion.p>
+              <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}>
+                <Link to="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 bg-indigo-600 text-white text-xs font-black tracking-widest hover:bg-indigo-700 transition-colors">
+                  REQUEST ROUTING TEST <ArrowRight className="w-4 h-4" />
+                </Link>
+              </motion.div>
+            </div>
+            {/* Right Column: Hero Graphic */}
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }} 
+              animate={{ opacity: 1, scale: 1 }} 
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="lg:col-span-6 flex justify-center"
+            >
+              <div className="relative p-2 bg-white/5 border border-white/10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.4)] overflow-hidden max-w-lg lg:max-w-full">
+                <img 
+                  src="/services-hero.png" 
+                  alt="Enterprise Communication Dashboard" 
+                  className="w-full h-auto object-cover rounded-xl border border-white/5 shadow-inner"
+                />
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 
       {/* Service Categories */}
-      <section className="py-16 bg-white">
+      <section className="py-12 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-12">
             <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">Service Categories</p>
@@ -145,7 +170,7 @@ export default function Services() {
       </section>
 
       {/* Platform Capabilities */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-12 sm:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-12">
             <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">Infrastructure</p>

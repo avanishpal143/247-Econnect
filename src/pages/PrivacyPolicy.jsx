@@ -35,7 +35,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'We process your personal data on the following legal bases: (a) Contract — processing is necessary to perform the services you have requested or to take steps prior to entering into a contract; (b) Legitimate Interests — for fraud prevention, network security, and service improvement; (c) Legal Obligation — to comply with applicable laws including TRAI regulations, IT Act 2000, and other Indian telecommunications regulations; and (d) Consent — where you have explicitly provided consent for specific processing activities.',
+        text: 'We process your personal data on the following legal bases: (a) Contract: processing is necessary to perform the services you have requested or to take steps prior to entering into a contract; (b) Legitimate Interests: for fraud prevention, network security, and service improvement; (c) Legal Obligation: to comply with applicable laws including TRAI regulations, IT Act 2000, and other Indian telecommunications regulations; and (d) Consent: where you have explicitly provided consent for specific processing activities.',
       },
     ],
   },
@@ -92,7 +92,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'Subject to applicable law, you have the right to: (a) access the personal data we hold about you; (b) request correction of inaccurate or incomplete data; (c) request deletion of your personal data where we no longer have a legal basis to retain it; (d) object to or restrict certain processing activities; (e) data portability — receive your data in a structured, machine-readable format; and (f) withdraw consent at any time where processing is based on consent. To exercise any of these rights, contact us at sales@24x7econnect.com.',
+        text: 'Subject to applicable law, you have the right to: (a) access the personal data we hold about you; (b) request correction of inaccurate or incomplete data; (c) request deletion of your personal data where we no longer have a legal basis to retain it; (d) object to or restrict certain processing activities; (e) data portability to receive your data in a structured, machine-readable format; and (f) withdraw consent at any time where processing is based on consent. To exercise any of these rights, contact us at sales@24x7econnect.com.',
       },
     ],
   },
@@ -128,7 +128,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'For any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 7428464014',
+        text: 'For any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at: 24x7 EConnect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 82879 36724',
       },
     ],
   },
@@ -138,8 +138,8 @@ export default function PrivacyPolicy() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Privacy Policy | 24x7 E-Connect"
-        description="Privacy Policy for 24x7 E-Connect Pvt. Ltd. | How we collect, use, and protect your data across our SMS termination, OTP delivery, and voice routing services."
+        title="Privacy Policy | 24x7 EConnect"
+        description="Privacy Policy for 24x7 EConnect Pvt. Ltd. | How we collect, use, and protect your data across our SMS termination, OTP delivery, and voice routing services."
         path="/privacy-policy"
       />
 
@@ -170,7 +170,7 @@ export default function PrivacyPolicy() {
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-base max-w-xl mx-auto leading-relaxed"
           >
-            How 24x7 E-Connect collects, uses, and protects your information.
+            How 24x7 EConnect collects, uses, and protects your information.
           </motion.p>
           <motion.p
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5, delay: 0.3 }}
@@ -191,7 +191,7 @@ export default function PrivacyPolicy() {
             className="mb-10 p-6 bg-indigo-50 border-l-4 border-indigo-500"
           >
             <p className="text-sm text-indigo-800 leading-relaxed">
-              <strong>24x7 E-Connect Pvt. Ltd.</strong> ("E-Connect", "we", "us", or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website at <strong>24x7econnect.com</strong> and our carrier-grade messaging and voice infrastructure services. Please read this policy carefully.
+              <strong>24x7 EConnect Pvt. Ltd.</strong> ("EConnect", "we", "us", or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website at <strong>24x7econnect.com</strong> and our carrier-grade messaging and voice infrastructure services. Please read this policy carefully.
             </p>
           </motion.div>
 

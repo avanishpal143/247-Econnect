@@ -1,8 +1,7 @@
-import { motion } from 'framer-motion';
 
 export default function WhatsAppFloating() {
-  const phoneNumber = '917428464014';
-  const message = 'Hello E-Connect, I am interested in your services and would like to get more information.';
+  const phoneNumber = '918287936724';
+  const message = 'Hello EConnect, I am interested in your services and would like to get more information.';
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   return (

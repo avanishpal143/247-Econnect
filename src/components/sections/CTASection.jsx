@@ -45,10 +45,10 @@ export default function CTASection() {
 
             <div className="space-y-3 mb-10">
               {[
-                { icon: Phone,         href: 'tel:+917428464014',                label: 'Sales',    value: '+91-7428464014',           bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
+                { icon: Phone,         href: 'tel:+918287936724',                label: 'Sales',    value: '+91 82879 36724',          bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
                 { icon: Mail,          href: 'mailto:sales@24x7econnect.com',  label: 'Support',  value: 'sales@24x7econnect.com', bg: 'bg-indigo-50',   ic: 'text-indigo-700',   hover: 'group-hover:text-indigo-700' },
                 { icon: MapPin,        href: null,                               label: 'Address',  value: '1007, Aggarwal millenium tower 1, Netaji Subhash Place, Delhi 110034', bg: 'bg-slate-100', ic: 'text-slate-500', hover: '' },
-                { icon: MessageCircle, href: 'https://wa.me/917428464014',       label: 'WhatsApp', value: 'Chat with us now',         bg: 'bg-emerald-50', ic: 'text-emerald-700', hover: 'group-hover:text-emerald-700', external: true },
+                { icon: MessageCircle, href: 'https://wa.me/918287936724',       label: 'WhatsApp', value: 'Chat with us now',         bg: 'bg-emerald-50', ic: 'text-emerald-700', hover: 'group-hover:text-emerald-700', external: true },
               ].map((c) => {
                 const inner = (
                   <div className="flex items-center gap-4 p-4 bg-white border border-slate-200 hover:border-slate-300 hover:shadow-sm transition-all duration-200 group">

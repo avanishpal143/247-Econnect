@@ -5,23 +5,23 @@ import { Plus, Minus } from 'lucide-react';
 const faqs = [
   {
     q: 'What is Bulk WhatsApp Marketing and how does it work?',
-    a: 'Bulk WhatsApp Marketing lets businesses send promotional, transactional, or informational messages to thousands of customers at once via the official WhatsApp Business API. E-Connect\'s platform handles message delivery, template management, and real-time analytics — so your campaigns reach customers on India\'s most-used messaging app.',
+    a: 'Bulk WhatsApp Marketing lets businesses send promotional, transactional, or informational messages to thousands of customers at once via the official WhatsApp Business API. EConnect\'s platform handles message delivery, template management, and real-time analytics so your campaigns reach customers on India\'s most-used messaging app.',
   },
   {
-    q: 'Is E-Connect an official WhatsApp API provider in India?',
-    a: 'Yes. E-Connect provides WhatsApp Business API integration for businesses across India. We support chatbot automation, bulk messaging, two-way conversations, and campaign management — all through Meta\'s official API with full compliance.',
+    q: 'Is EConnect an official WhatsApp API provider in India?',
+    a: 'Yes. EConnect provides WhatsApp Business API integration for businesses across India. We support chatbot automation, bulk messaging, two-way conversations, and campaign management, all through Meta\'s official API with full compliance.',
   },
   {
-    q: 'What bulk SMS services does E-Connect offer for Indian businesses?',
-    a: 'We offer carrier-grade bulk SMS including transactional SMS, promotional SMS, OTP delivery, and A2P messaging. All routes are TRAI DLT compliant with direct carrier interconnects, real-time delivery reports, and 99%+ delivery rates across all Indian operators — Airtel, Jio, BSNL, and Vi.',
+    q: 'What bulk SMS services does EConnect offer for Indian businesses?',
+    a: 'We offer carrier-grade bulk SMS including transactional SMS, promotional SMS, OTP delivery, and A2P messaging. All routes are TRAI DLT compliant with direct carrier interconnects, real-time delivery reports, and 99%+ delivery rates across all Indian operators: Airtel, Jio, BSNL, and Vi.',
   },
   {
-    q: 'Does E-Connect provide voice call automation services?',
+    q: 'Does EConnect provide voice call automation services?',
     a: 'Yes. Our voice call automation services include IVR systems, outbound voice broadcasting, automated call campaigns, payment reminders, and appointment notifications. We support both CLI and non-CLI routes with HD voice quality across India.',
   },
   {
-    q: 'Which cities and regions in India does E-Connect serve?',
-    a: 'E-Connect serves businesses across all of India — Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Jaipur, and every other city. Our office is based in New Delhi and we provide nationwide service with 24/7 support.',
+    q: 'Which cities and regions in India does EConnect serve?',
+    a: 'EConnect serves businesses across all of India, including Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Jaipur, and every other city. Our office is based in New Delhi, providing nationwide service with 24/7 support.',
   },
   {
     q: 'What is the pricing for bulk SMS and WhatsApp marketing services?',
@@ -29,11 +29,11 @@ const faqs = [
   },
   {
     q: 'Is TRAI DLT compliance required for bulk SMS in India?',
-    a: 'Yes. TRAI\'s DLT mandate requires all businesses sending commercial SMS in India to register their entity, sender IDs, and message templates. E-Connect handles the entire DLT registration process across all major Indian operators — Airtel, Jio, BSNL, and Vi — so your messages are never blocked.',
+    a: 'Yes. TRAI\'s DLT mandate requires all businesses sending commercial SMS in India to register their entity, sender IDs, and message templates. EConnect handles the entire DLT registration process across all major Indian operators (Airtel, Jio, BSNL, and Vi) so your messages are never blocked.',
   },
   {
-    q: 'How quickly can I get started with E-Connect?',
-    a: 'You can get started within 24–48 hours. Our onboarding team handles API integration, DLT registration, and account setup. We provide sandbox access for testing before going live, and a dedicated account manager to guide you through the process.',
+    q: 'How quickly can I get started with EConnect?',
+    a: 'You can get started within 24 to 48 hours. Our onboarding team handles API integration, DLT registration, and account setup. We provide sandbox access for testing before going live, and a dedicated account manager to guide you through the process.',
   },
 ];
 

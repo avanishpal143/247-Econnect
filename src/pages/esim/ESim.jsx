@@ -16,8 +16,8 @@ export default function ESim() {
   return (
     <div className="bg-[#071120] min-h-screen overflow-x-hidden">
       <SEOMeta
-        title="International eSIM for Travelers | E-Connect eSIM"
-        description="Stay connected globally with E-Connect eSIM. High-speed prepaid data plans for 190+ countries. Instant activation, no physical SIM card required."
+        title="International eSIM for Travelers | EConnect eSIM"
+        description="Stay connected globally with EConnect eSIM. High-speed prepaid data plans for 190+ countries. Instant activation, no physical SIM card required."
         path="/esim"
         keywords="international eSIM, travel eSIM, prepaid eSIM data, global eSIM card, travel data plans"
       />

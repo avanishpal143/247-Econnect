@@ -9,7 +9,7 @@ const plans = [
   {
     name: 'STARTER',
     price: '₹999',
-    period: '/mo',
+    period: '',
     desc: 'For businesses starting with A2P messaging, including OTP delivery, transactional alerts, and DLT compliance.',
     topBar: 'bg-indigo-600',
     featured: false,
@@ -19,7 +19,7 @@ const plans = [
     descClass: 'text-slate-500',
     checkColor: 'text-indigo-600',
     features: [
-      '10,000 SMS / month',
+      '10,000 SMS Credits',
       'OTP & transactional messaging',
       'Basic delivery analytics',
       'Email support',
@@ -33,7 +33,7 @@ const plans = [
   {
     name: 'GROWTH',
     price: '₹2,999',
-    period: '/mo',
+    period: '',
     desc: 'For growing enterprises that need higher message throughput, carrier routing options, and priority support.',
     topBar: 'bg-indigo-600',
     featured: true,
@@ -44,7 +44,7 @@ const plans = [
     descClass: 'text-slate-400',
     checkColor: 'text-indigo-400',
     features: [
-      '50,000 SMS / month',
+      '50,000 SMS Credits',
       'SMS + Voice + Bulk campaigns',
       'Carrier routing analytics',
       'Priority 24/7 NOC support',
@@ -121,7 +121,7 @@ export default function Pricing() {
         path="/pricing"
         keywords="bulk WhatsApp pricing India, bulk SMS pricing India, voice call service pricing India, WhatsApp API pricing India, business communication plans India"
       />
-      <section className="relative pt-20 pb-20 bg-slate-900 overflow-hidden">
+      <section className="relative pt-24 pb-16 sm:py-24 bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-800/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-emerald-900/15 rounded-full blur-3xl pointer-events-none" />
@@ -151,7 +151,7 @@ export default function Pricing() {
       </section>
 
       {/* Pricing Cards */}
-      <section className="py-16 bg-slate-50">
+      <section className="py-12 sm:py-20 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -225,7 +225,7 @@ export default function Pricing() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 bg-white">
+      <section className="py-12 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp}

@@ -34,7 +34,7 @@ const schema = [
         "name": "Is bulk WhatsApp marketing legal in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, when done through the official WhatsApp Business API with proper opt-in consent and approved message templates. E-Connect ensures full compliance with Meta's policies and Indian regulations."
+          "text": "Yes, when done through the official WhatsApp Business API with proper opt-in consent and approved message templates. EConnect ensures full compliance with Meta's policies and Indian regulations."
         }
       },
       {
@@ -42,7 +42,7 @@ const schema = [
         "name": "How many messages can I send per day?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "With E-Connect's WhatsApp API platform, you can send from 1,000 to unlimited messages per day depending on your tier. Business accounts start at 1,000 conversations/day and scale up with verification."
+          "text": "With EConnect's WhatsApp API platform, you can send from 1000 to unlimited messages per day depending on your tier. Business accounts start at 1000 conversations per day and scale up with verification."
         }
       }
     ]
@@ -59,7 +59,7 @@ const schema = [
 ];
 
 const features = [
-  { icon: MessageCircle, title: 'Official WhatsApp Business API', desc: 'Send messages through Meta\'s official API — no bans, no blocks, full compliance with WhatsApp policies.', color: 'text-green-500', bg: 'bg-green-50' },
+  { icon: MessageCircle, title: 'Official WhatsApp Business API', desc: 'Send messages through Meta\'s official API with no bans, no blocks, and full compliance with WhatsApp policies.', color: 'text-green-500', bg: 'bg-green-50' },
   { icon: Users, title: 'Bulk Campaign Management', desc: 'Upload contact lists, segment audiences, and run targeted WhatsApp campaigns to thousands of customers at once.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
   { icon: BarChart3, title: 'Real-Time Analytics', desc: 'Track message delivery, read rates, click-through rates, and campaign performance with live dashboards.', color: 'text-sky-500', bg: 'bg-sky-50' },
   { icon: Zap, title: 'Chatbot Automation', desc: 'Automate customer replies, lead qualification, and support workflows with intelligent WhatsApp chatbots.', color: 'text-amber-500', bg: 'bg-amber-50' },
@@ -81,15 +81,15 @@ const useCases = [
 const faqs = [
   {
     q: 'What is Bulk WhatsApp Marketing?',
-    a: 'Bulk WhatsApp Marketing is sending promotional or transactional messages to large customer lists via the official WhatsApp Business API. It offers 98% open rates — far higher than email or SMS — making it the most effective customer engagement channel in India.',
+    a: 'Bulk WhatsApp Marketing is sending promotional or transactional messages to large customer lists via the official WhatsApp Business API. It offers 98% open rates (far higher than email or SMS), making it the most effective customer engagement channel in India.',
   },
   {
     q: 'Is bulk WhatsApp marketing legal in India?',
-    a: 'Yes, when done through the official WhatsApp Business API with proper opt-in consent and Meta-approved message templates. E-Connect ensures full compliance with Meta\'s policies and Indian consumer protection regulations.',
+    a: 'Yes, when done through the official WhatsApp Business API with proper opt-in consent and Meta-approved message templates. EConnect ensures full compliance with Meta\'s policies and Indian consumer protection regulations.',
   },
   {
     q: 'How many messages can I send per day?',
-    a: 'With E-Connect\'s WhatsApp API platform, you can send from 1,000 to unlimited messages per day depending on your business tier. Accounts scale up with Meta verification and usage history.',
+    a: 'With EConnect\'s WhatsApp API platform, you can send from 1000 to unlimited messages per day depending on your business tier. Accounts scale up with Meta verification and usage history.',
   },
   {
     q: 'What types of messages can I send via WhatsApp API?',
@@ -134,7 +134,7 @@ export default function WhatsAppMarketing() {
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Send bulk WhatsApp messages, run promotional campaigns, and automate customer communication via the official WhatsApp Business API — trusted by 1,000+ businesses across India.
+            Send bulk WhatsApp messages, run promotional campaigns, and automate customer communication via the official WhatsApp Business API, trusted by 1,000+ businesses across India.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">
@@ -176,7 +176,7 @@ export default function WhatsAppMarketing() {
               Everything You Need for WhatsApp Marketing in India
             </h2>
             <p className="text-gray-500 text-sm max-w-xl mx-auto">
-              A complete WhatsApp marketing platform built for Indian businesses — from campaign creation to delivery analytics.
+              A complete WhatsApp marketing platform built for Indian businesses, from campaign creation to delivery analytics.
             </p>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -205,7 +205,7 @@ export default function WhatsAppMarketing() {
                 How Indian Businesses Use WhatsApp Marketing
               </h2>
               <p className="text-gray-600 text-sm leading-relaxed mb-8">
-                From e-commerce to healthcare, fintech to education — businesses across India use E-Connect's WhatsApp marketing platform to engage customers, drive sales, and automate communication at scale.
+                From e-commerce to healthcare, fintech to education, businesses across India use EConnect's WhatsApp marketing platform to engage customers, drive sales, and automate communication at scale.
               </p>
               <ul className="grid grid-cols-2 gap-3">
                 {useCases.map((uc) => (
@@ -249,7 +249,7 @@ export default function WhatsAppMarketing() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-green-500 uppercase mb-3">FAQ</p>
             <h2 id="wm-faq-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              WhatsApp Marketing — Common Questions
+              WhatsApp Marketing: Common Questions
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer} className="space-y-4">

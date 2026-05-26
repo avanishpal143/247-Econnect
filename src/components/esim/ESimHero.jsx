@@ -87,7 +87,7 @@ export default function ESimHero() {
             >
               <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse" />
               <span className="text-indigo-600 text-xs font-semibold tracking-[0.15em] uppercase">
-                24x7 E-Connect eSIM
+                24x7 EConnect eSIM
               </span>
             </motion.div>
 

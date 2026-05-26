@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 
-const SITE_NAME   = 'E-Connect';
+const SITE_NAME   = 'EConnect';
 const BASE_URL    = 'https://24x7econnect.com';
 const DEFAULT_IMG = `${BASE_URL}/og-image.png`;
 
@@ -8,7 +8,7 @@ const DEFAULT_IMG = `${BASE_URL}/og-image.png`;
  * SEOMeta — drop into any page for per-route meta tags.
  *
  * Props:
- *   title        — page title (appended with " | E-Connect")
+ *   title        — page title (appended with " | EConnect")
  *   description  — meta description (150–160 chars ideal)
  *   path         — URL path e.g. "/solutions/sms-termination"
  *   image        — OG image URL (defaults to /og-image.png)

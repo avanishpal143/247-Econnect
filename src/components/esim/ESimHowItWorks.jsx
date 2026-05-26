@@ -16,7 +16,7 @@ const steps = [
     num: '02',
     icon: QrCode,
     title: 'Receive QR Code',
-    desc: 'Get your eSIM QR code instantly via email. No waiting, no shipping — delivered in seconds.',
+    desc: 'Get your eSIM QR code instantly via email. No waiting, no shipping, delivered in seconds.',
     color: 'text-blue-600',
     bg: 'bg-blue-50',
     border: 'border-blue-100',
@@ -68,7 +68,7 @@ export default function ESimHowItWorks() {
             Connected in 4 Simple Steps
           </h2>
           <p className="text-slate-500 text-base max-w-xl mx-auto">
-            From purchase to connected — the entire process takes under 5 minutes.
+            From purchase to connected, the entire process takes under 5 minutes.
           </p>
         </motion.div>
 

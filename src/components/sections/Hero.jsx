@@ -16,7 +16,7 @@ const slides = [
     bg: '/Photo2.png',
     tag: 'WHATSAPP API · BULK SMS · GLOBAL',
     title: 'Enterprise-Grade WhatsApp API & Global Messaging Infrastructure',
-    sub: 'Unlock direct carrier connectivity, automated customer workflows, and deep integrations — trusted by industry leaders across the globe.',
+    sub: 'Unlock direct carrier connectivity, automated customer workflows, and deep integrations, trusted by industry leaders across the globe.',
     cta:  { label: 'EXPLORE SERVICES', to: '/services' },
     cta2: { label: 'BOOK A FREE DEMO', to: '/contact' },
   },

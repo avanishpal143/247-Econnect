@@ -92,7 +92,7 @@ export default function ESimDevices() {
             Works with Your Device
           </h2>
           <p className="text-slate-600 text-base max-w-xl mx-auto">
-            E-Connect eSIM is compatible with all major eSIM-enabled smartphones and tablets.
+            EConnect eSIM is compatible with all major eSIM-enabled smartphones and tablets.
           </p>
         </motion.div>
 

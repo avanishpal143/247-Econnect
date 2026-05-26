@@ -20,7 +20,7 @@ export default function SolutionDetail() {
     <div className="overflow-hidden">
       <SEOMeta
         title={`${sol.title} | Telecom Solutions`}
-        description={`${sol.title} solution from E-Connect. ${sol.tagline}`}
+        description={`${sol.title} solution from EConnect. ${sol.tagline}`}
         path={`/solutions/${sol.slug}`}
         keywords={`${sol.title}, enterprise communications, telecom solutions India, SMS routing`}
       />

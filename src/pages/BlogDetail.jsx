@@ -34,7 +34,7 @@ export default function BlogDetail() {
 
   const handleShare = (platform) => {
     const url = window.location.href;
-    const text = `Read "${article.title}" by E-Connect`;
+    const text = `Read "${article.title}" by EConnect`;
     
     if (platform === 'twitter') {
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`, '_blank');
@@ -51,7 +51,7 @@ export default function BlogDetail() {
   return (
     <div className="overflow-hidden bg-slate-50">
       <SEOMeta
-        title={`${article.title} | E-Connect Blog`}
+        title={`${article.title} | EConnect Blog`}
         description={article.excerpt}
         path={`/blog/${article.slug}`}
         keywords={`${article.topics.join(', ')}, business communication, SMS marketing, telecom infrastructure`}
@@ -93,7 +93,7 @@ export default function BlogDetail() {
               <User className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-sm font-semibold text-slate-800 leading-none">E-Connect Editorial Team</p>
+              <p className="text-sm font-semibold text-slate-800 leading-none">EConnect Editorial Team</p>
               <p className="text-xs text-slate-400 mt-1">Telecom Infrastructure Experts</p>
             </div>
           </div>

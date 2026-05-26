@@ -5,38 +5,38 @@ import { Menu, X, ChevronDown, MessageSquare, Smartphone, PhoneCall, Plug, Radio
 import { cn } from '../../lib/utils';
 
 const navLinks = [
-  { name: 'Home',      path: '/' },
+  { name: 'Home', path: '/' },
   {
     name: 'Services',
     path: '/services',
     dropdown: [
-      { label: 'WhatsApp Marketing',  path: '/services/whatsapp-marketing', icon: MessageSquare },
-      { label: 'Bulk SMS Service',    path: '/services/bulk-sms',           icon: Smartphone },
-      { label: 'Voice Call Service',  path: '/services/voice-call',         icon: PhoneCall },
-      { label: 'WhatsApp API',        path: '/services/whatsapp-api',       icon: Plug },
+      { label: 'WhatsApp Marketing', path: '/services/whatsapp-marketing', icon: MessageSquare },
+      { label: 'Bulk SMS Service', path: '/services/bulk-sms', icon: Smartphone },
+      { label: 'Voice Call Service', path: '/services/voice-call', icon: PhoneCall },
+      { label: 'WhatsApp API', path: '/services/whatsapp-api', icon: Plug },
     ],
   },
   {
     name: 'Solutions',
     path: '/solutions',
     dropdown: [
-      { label: 'SMS Termination',      path: '/solutions/sms-termination', icon: RadioTower },
-      { label: 'OTP Messaging',        path: '/solutions/otp-messaging',   icon: Lock },
-      { label: 'Voice Services',       path: '/solutions/voice-services',  icon: PhoneCall },
-      { label: 'Bulk Messaging',       path: '/solutions/bulk-messaging',  icon: Mail },
-      { label: 'SMPP/API Integration', path: '/solutions/smpp-api',        icon: Plug },
-      { label: 'India DLT Compliance', path: '/solutions/dlt-compliance',  icon: ShieldCheck },
+      { label: 'SMS Termination', path: '/solutions/sms-termination', icon: RadioTower },
+      { label: 'OTP Messaging', path: '/solutions/otp-messaging', icon: Lock },
+      { label: 'Voice Services', path: '/solutions/voice-services', icon: PhoneCall },
+      { label: 'Bulk Messaging', path: '/solutions/bulk-messaging', icon: Mail },
+      { label: 'SMPP/API Integration', path: '/solutions/smpp-api', icon: Plug },
+      { label: 'India DLT Compliance', path: '/solutions/dlt-compliance', icon: ShieldCheck },
     ],
   },
-  { name: 'Pricing',   path: '/pricing' },
-  { name: 'Blog',      path: '/blog' },
-  { name: 'About',     path: '/about' },
-  { name: 'Contact',   path: '/contact' },
-  { name: 'eSIM',      path: '/esim',    highlight: true },
+  { name: 'Pricing', path: '/pricing' },
+  { name: 'Blog', path: '/blog' },
+  { name: 'About', path: '/about' },
+  { name: 'Contact', path: '/contact' },
+  { name: 'eSIM', path: '/esim', highlight: true },
 ];
 
 export default function Navbar() {
-  const [scrolled, setScrolled]             = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileActiveDropdown, setMobileActiveDropdown] = useState(null);
   const [activeDropdown, setActiveDropdown] = useState(null);

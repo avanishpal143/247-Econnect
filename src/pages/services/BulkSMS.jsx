@@ -26,7 +26,7 @@ const schema = [
         "name": "What is bulk SMS service?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Bulk SMS service allows businesses to send large volumes of text messages to customers simultaneously. It is used for promotional campaigns, transactional alerts, OTP delivery, and customer notifications. E-Connect provides carrier-grade bulk SMS with direct operator routes across India."
+          "text": "Bulk SMS service allows businesses to send large volumes of text messages to customers simultaneously. It is used for promotional campaigns, transactional alerts, OTP delivery, and customer notifications. EConnect provides carrier-grade bulk SMS with direct operator routes across India."
         }
       },
       {
@@ -34,7 +34,7 @@ const schema = [
         "name": "Is DLT registration required for bulk SMS in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs, and message templates. E-Connect handles the complete DLT registration process across all Indian operators."
+          "text": "Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs, and message templates. EConnect handles the complete DLT registration process across all Indian operators."
         }
       }
     ]
@@ -62,19 +62,19 @@ const features = [
 const faqs = [
   {
     q: 'What is bulk SMS service and how does it work?',
-    a: 'Bulk SMS service allows businesses to send thousands of text messages simultaneously to customers. Messages are routed through direct carrier interconnects for maximum delivery rates. E-Connect\'s platform supports transactional, promotional, and OTP SMS with real-time delivery tracking.',
+    a: 'Bulk SMS service allows businesses to send thousands of text messages simultaneously to customers. Messages are routed through direct carrier interconnects for maximum delivery rates. EConnect\'s platform supports transactional, promotional, and OTP SMS with real-time delivery tracking.',
   },
   {
     q: 'Is DLT registration required for bulk SMS in India?',
-    a: 'Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs (headers), and message templates on the DLT platform. E-Connect handles the complete registration process across all Indian operators — Airtel, Jio, BSNL, and Vi.',
+    a: 'Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs (headers), and message templates on the DLT platform. EConnect handles the complete registration process across all Indian operators: Airtel, Jio, BSNL, and Vi.',
   },
   {
     q: 'What is the difference between transactional and promotional SMS?',
-    a: 'Transactional SMS (OTPs, alerts, order updates) can be sent 24/7 to all numbers. Promotional SMS (offers, campaigns) can only be sent to opted-in customers during permitted hours (9 AM–9 PM). Both require DLT registration.',
+    a: 'Transactional SMS (OTPs, alerts, order updates) can be sent 24/7 to all numbers. Promotional SMS (offers, campaigns) can only be sent to opted-in customers during permitted hours (9 AM to 9 PM). Both require DLT registration.',
   },
   {
-    q: 'What delivery rates can I expect with E-Connect bulk SMS?',
-    a: 'E-Connect delivers 99%+ delivery rates via direct carrier interconnects with no grey routes. Our intelligent routing engine selects the optimal carrier path per destination in real time, with automatic failover for maximum reliability.',
+    q: 'What delivery rates can I expect with EConnect bulk SMS?',
+    a: 'EConnect delivers 99%+ delivery rates via direct carrier interconnects with no grey routes. Our intelligent routing engine selects the optimal carrier path per destination in real time, with automatic failover for maximum reliability.',
   },
 ];
 
@@ -156,7 +156,7 @@ export default function BulkSMS() {
               Complete Bulk SMS Platform for India
             </h2>
             <p className="text-gray-500 text-sm max-w-xl mx-auto">
-              Everything your business needs to send SMS campaigns, OTPs, and transactional alerts across India — with full TRAI DLT compliance.
+              Everything your business needs to send SMS campaigns, OTPs, and transactional alerts across India, with full TRAI DLT compliance.
             </p>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -216,7 +216,7 @@ export default function BulkSMS() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">FAQ</p>
             <h2 id="sms-faq-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              Bulk SMS Service — Common Questions
+              Bulk SMS Service: Common Questions
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer} className="space-y-4">

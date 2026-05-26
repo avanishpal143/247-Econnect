@@ -1,91 +1,91 @@
 import { Link } from 'react-router-dom';
-import { Wifi, Mail, Phone, MapPin } from 'lucide-react';
-
-const footerLinks = {
-  Destinations: ['USA', 'UAE', 'Thailand', 'Europe', 'Singapore', 'UK', 'Vietnam', 'View All'],
-  Support: ['How It Works', 'Device Compatibility', 'FAQ', 'Contact Us', 'WhatsApp Support'],
-  Company: ['About E-Connect', 'Main Website', 'Services', 'Pricing', 'Blog'],
-  Legal: ['Privacy Policy', 'Terms & Conditions', 'Refund Policy'],
-};
+import { Globe, Mail, Phone, MapPin, Wifi } from 'lucide-react';
 
 export default function ESimFooter() {
-  const scrollTo = (href) => {
-    const el = document.querySelector(href);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
-    <footer className="bg-slate-900 border-t border-slate-800">
-      <div className="max-w-7xl mx-auto px-5 lg:px-8 pt-16 pb-8">
-
-        {/* Top grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mb-12">
-
-          {/* Brand */}
-          <div className="col-span-2 md:col-span-3 lg:col-span-1">
-            <div className="flex items-center gap-2.5 mb-5">
-              <Link to="/esim" className="flex items-center gap-2.5 group">
-                <img
-                  src="/logo-white.png"
-                  alt="E-Connect"
-                  className="h-8 w-auto object-contain"
-                />
-                <div className="flex flex-col leading-none border-l border-slate-700 pl-2.5 ml-1">
-                  <span className="text-indigo-400 text-[10px] font-semibold tracking-[0.15em] uppercase mt-1">eSIM</span>
-                </div>
-              </Link>
+    <footer className="bg-[#040d1a] border-t border-white/10 text-white/70 text-sm">
+      <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-10">
+        {/* Brand */}
+        <div className="space-y-4">
+          <div className="flex items-center gap-2">
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center">
+              <Wifi className="w-4 h-4 text-white" />
             </div>
-            <p className="text-slate-400 text-sm leading-relaxed mb-5 max-w-xs">
-              Telecom-grade eSIM connectivity for modern travelers. Stay connected in 180+ countries.
-            </p>
-            <div className="space-y-2">
-              <a href="tel:+917428464014" className="flex items-center gap-2 text-slate-400 hover:text-white text-xs transition-colors">
-                <Phone className="w-3.5 h-3.5 text-indigo-400" />
-                +91 7428464014
-              </a>
-              <a href="mailto:sales@24x7econnect.com" className="flex items-center gap-2 text-slate-400 hover:text-white text-xs transition-colors">
-                <Mail className="w-3.5 h-3.5 text-indigo-400" />
-                sales@24x7econnect.com
-              </a>
-              <div className="flex items-start gap-2 text-slate-400 text-xs">
-                <MapPin className="w-3.5 h-3.5 text-indigo-400 flex-shrink-0 mt-0.5" />
-                1007, Aggarwal millenium tower 1, Netaji Subhash Place, Delhi 110034
-              </div>
-            </div>
+            <span className="text-white font-bold text-lg">EConnect eSIM</span>
           </div>
-
-          {/* Link columns */}
-          {Object.entries(footerLinks).map(([title, links]) => (
-            <div key={title}>
-              <h4 className="text-slate-300 text-[10px] font-bold tracking-[0.18em] uppercase mb-4">{title}</h4>
-              <ul className="space-y-2.5">
-                {links.map((link) => (
-                  <li key={link}>
-                    <button
-                      onClick={() => {
-                        if (link === 'Main Website') { window.location.href = '/'; }
-                        else if (link === 'How It Works') scrollTo('#how-it-works');
-                        else if (link === 'FAQ') scrollTo('#faq');
-                        else if (link === 'Device Compatibility') scrollTo('#devices');
-                        else if (link === 'Contact Us') scrollTo('#cta');
-                        else if (link === 'WhatsApp Support') window.open('https://wa.me/917428464014', '_blank');
-                      }}
-                      className="text-slate-400 hover:text-white text-xs transition-colors text-left"
-                    >
-                      {link}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          <p className="text-white/50 text-sm leading-relaxed">
+            Stay connected globally with instant eSIM activation for 190+ countries. No physical SIM required.
+          </p>
         </div>
 
-        {/* Bottom bar */}
-        <div className="pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-center items-center gap-4 text-center">
-          <p className="text-slate-500 text-xs">
-            © {new Date().getFullYear()} 24x7 E-Connect Pvt. Ltd. All rights reserved.
-          </p>
+        {/* Quick Links */}
+        <div>
+          <h4 className="text-white font-semibold mb-4">Quick Links</h4>
+          <ul className="space-y-2">
+            {[
+              { label: 'How It Works', href: '#how-it-works' },
+              { label: 'Destinations', href: '#destinations' },
+              { label: 'Compatible Devices', href: '#devices' },
+              { label: 'FAQ', href: '#faq' },
+            ].map(({ label, href }) => (
+              <li key={label}>
+                <a href={href} className="hover:text-cyan-400 transition-colors">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Company */}
+        <div>
+          <h4 className="text-white font-semibold mb-4">Company</h4>
+          <ul className="space-y-2">
+            {[
+              { label: 'About Us', to: '/about' },
+              { label: 'Services', to: '/services' },
+              { label: 'Solutions', to: '/solutions' },
+              { label: 'Contact', to: '/contact' },
+            ].map(({ label, to }) => (
+              <li key={label}>
+                <Link to={to} className="hover:text-cyan-400 transition-colors">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Contact */}
+        <div>
+          <h4 className="text-white font-semibold mb-4">Contact</h4>
+          <ul className="space-y-3">
+            <li className="flex items-start gap-2">
+              <Mail className="w-4 h-4 mt-0.5 text-cyan-400 shrink-0" />
+              <span>support@econnect.in</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <Phone className="w-4 h-4 mt-0.5 text-cyan-400 shrink-0" />
+              <span>+91 98765 43210</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <MapPin className="w-4 h-4 mt-0.5 text-cyan-400 shrink-0" />
+              <span>New Delhi, India</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <Globe className="w-4 h-4 mt-0.5 text-cyan-400 shrink-0" />
+              <span>190+ Countries Covered</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      {/* Bottom bar */}
+      <div className="border-t border-white/10 py-5 px-6 max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3 text-white/40 text-xs">
+        <span>&copy; {new Date().getFullYear()} EConnect. All rights reserved.</span>
+        <div className="flex gap-4">
+          <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+          <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
         </div>
       </div>
     </footer>

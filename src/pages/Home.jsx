@@ -19,39 +19,39 @@ const homeSchema = [
         "name": "What is Bulk WhatsApp Marketing?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Bulk WhatsApp Marketing is the process of sending promotional or transactional messages to a large number of customers via WhatsApp using the official WhatsApp Business API. E-Connect provides a compliant, high-delivery bulk WhatsApp marketing platform for businesses across India."
+          "text": "Bulk WhatsApp Marketing is the process of sending promotional or transactional messages to a large number of customers via WhatsApp using the official WhatsApp Business API. EConnect provides a compliant, high-delivery bulk WhatsApp marketing platform for businesses across India."
         }
       },
       {
         "@type": "Question",
-        "name": "Does E-Connect provide WhatsApp API services in India?",
+        "name": "Does EConnect provide WhatsApp API services in India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. E-Connect is an official WhatsApp API provider in India. We offer WhatsApp Business API integration, chatbot automation, bulk messaging, and campaign management for businesses of all sizes across India."
+          "text": "Yes. EConnect is an official WhatsApp API provider in India. We offer WhatsApp Business API integration, chatbot automation, bulk messaging, and campaign management for businesses of all sizes across India."
         }
       },
       {
         "@type": "Question",
-        "name": "What bulk SMS services does E-Connect offer?",
+        "name": "What bulk SMS services does EConnect offer?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "E-Connect offers carrier-grade bulk SMS services including transactional SMS, promotional SMS, OTP delivery, and A2P messaging with direct carrier routes, TRAI DLT compliance, and real-time delivery analytics across India."
+          "text": "EConnect offers carrier-grade bulk SMS services including transactional SMS, promotional SMS, OTP delivery, and A2P messaging with direct carrier routes, TRAI DLT compliance, and real-time delivery analytics across India."
         }
       },
       {
         "@type": "Question",
-        "name": "Does E-Connect offer voice call automation services?",
+        "name": "Does EConnect offer voice call automation services?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. E-Connect provides voice call automation services including IVR systems, outbound voice broadcasting, automated call campaigns, and CLI/non-CLI voice routing for enterprises across India."
+          "text": "Yes. EConnect provides voice call automation services including IVR systems, outbound voice broadcasting, automated call campaigns, and CLI/non-CLI voice routing for enterprises across India."
         }
       },
       {
         "@type": "Question",
-        "name": "Is E-Connect available across India?",
+        "name": "Is EConnect available across India?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. E-Connect serves businesses across all major cities in India including Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Kolkata, and more. Our office is based in New Delhi and we provide services nationwide."
+          "text": "Yes. EConnect serves businesses across all major cities in India including Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Kolkata, and more. Our office is based in New Delhi and we provide services nationwide."
         }
       },
       {
@@ -59,7 +59,7 @@ const homeSchema = [
         "name": "What is the pricing for bulk SMS and WhatsApp services?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "E-Connect offers flexible, volume-based pricing starting from ₹999/month for bulk SMS and WhatsApp services. Enterprise plans with custom pricing are available for high-volume businesses. Contact our sales team for a custom quote."
+          "text": "EConnect offers flexible, volume-based pricing starting from ₹999/month for bulk SMS and WhatsApp services. Enterprise plans with custom pricing are available for high-volume businesses. Contact our sales team for a custom quote."
         }
       }
     ]
@@ -69,7 +69,7 @@ const homeSchema = [
     "@type": "WebPage",
     "@id": "https://24x7econnect.com/#webpage",
     "url": "https://24x7econnect.com",
-    "name": "E-Connect | Bulk WhatsApp Marketing & Business Communication Platform Global",
+    "name": "EConnect | Bulk WhatsApp Marketing & Business Communication Platform Global",
     "description": "Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation, and Business Communication. Serving enterprises globally.",
     "isPartOf": { "@id": "https://24x7econnect.com/#website" },
     "about": { "@id": "https://24x7econnect.com/#organization" },
@@ -82,7 +82,7 @@ export default function Home() {
     <div className="overflow-hidden">
       <SEOMeta
         title="Bulk WhatsApp Marketing & Business Communication Platform Global"
-        description="E-Connect | Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Serving enterprises globally."
+        description="EConnect | Global trusted platform for Bulk WhatsApp Marketing, WhatsApp API, Bulk SMS, Voice Call Automation & Business Communication. Serving enterprises globally."
         path="/"
         keywords="bulk WhatsApp marketing Global, WhatsApp API provider Global, bulk SMS service Global, voice call automation Global, business communication platform Global, WhatsApp marketing company"
         schema={homeSchema}

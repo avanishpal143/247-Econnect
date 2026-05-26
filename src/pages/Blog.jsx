@@ -28,7 +28,7 @@ export default function Blog() {
       {/* Hero */}
       <SEOMeta
         title="Blog | WhatsApp Marketing, Bulk SMS & Business Communication India"
-        description="Guides on Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, DLT compliance, and business communication for Indian enterprises. Written by E-Connect experts."
+        description="Guides on Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, DLT compliance, and business communication for Indian enterprises. Written by EConnect experts."
         path="/blog"
         keywords="WhatsApp marketing blog India, bulk SMS guide India, DLT compliance India, business communication blog, SMS marketing India"
       />
@@ -56,7 +56,7 @@ export default function Blog() {
             className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed"
             style={{ fontFamily: 'var(--font-body)' }}
           >
-            Technical guides on A2P messaging, OTP delivery, carrier routing, DLT compliance, and SMS infrastructure — written for engineers and operators.
+            Technical guides on A2P messaging, OTP delivery, carrier routing, DLT compliance, and SMS infrastructure, written for engineers and operators.
           </motion.p>
         </div>
       </section>
@@ -191,7 +191,7 @@ export default function Blog() {
               { title: 'OTP Solutions',        desc: 'Priority routing, retry logic, and delivery SLAs for time-sensitive authentication messages.',          link: '/solutions/otp-messaging' },
               { title: 'Voice Routing',        desc: 'CLI and non-CLI voice termination routes, call completion rates, and HD voice quality standards.',      link: '/solutions/voice-services' },
               { title: 'DLT Compliance',       desc: 'TRAI DLT mandate requirements, entity registration, and template approval for Indian operators.',       link: '/solutions/dlt-compliance' },
-              { title: 'Enterprise Messaging', desc: 'High-volume bulk SMS infrastructure for enterprises — throughput, scheduling, and delivery analytics.', link: '/solutions/bulk-messaging' },
+              { title: 'Enterprise Messaging', desc: 'High-volume bulk SMS infrastructure for enterprises, featuring throughput, scheduling, and delivery analytics.', link: '/solutions/bulk-messaging' },
               { title: 'API Connectivity',     desc: 'SMPP v3.4 and REST API integration options, TPS capacity, and sandbox testing for developers.',        link: '/solutions/smpp-api' },
             ].map((topic) => (
               <motion.div key={topic.title} variants={fadeInUp}>

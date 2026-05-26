@@ -5,10 +5,10 @@ import { Plus, Minus } from 'lucide-react';
 const faqs = [
   {
     q: 'What is an eSIM?',
-    a: 'An eSIM (embedded SIM) is a digital SIM card built into your device. Unlike a physical SIM, it can be activated remotely by scanning a QR code — no need to visit a store or wait for delivery. You can store multiple eSIM profiles on one device.',
+    a: 'An eSIM (embedded SIM) is a digital SIM card built into your device. Unlike a physical SIM, it can be activated remotely by scanning a QR code, with no need to visit a store or wait for delivery. You can store multiple eSIM profiles on one device.',
   },
   {
-    q: 'How do I activate my E-Connect eSIM?',
+    q: 'How do I activate my EConnect eSIM?',
     a: 'After purchase, you\'ll receive a QR code via email. Go to your phone\'s Settings → Mobile Data / Cellular → Add eSIM → Scan QR Code. The process takes under 2 minutes. Our support team is available 24/7 if you need help.',
   },
   {
@@ -17,22 +17,22 @@ const faqs = [
   },
   {
     q: 'Can I use multiple eSIM plans on one device?',
-    a: 'Yes. Most eSIM-compatible devices support multiple eSIM profiles. You can keep your home SIM active while using your E-Connect eSIM for data abroad — no need to remove your existing SIM.',
+    a: 'Yes. Most eSIM-compatible devices support multiple eSIM profiles. You can keep your home SIM active while using your EConnect eSIM for data abroad, with no need to remove your existing SIM.',
   },
   {
     q: 'Will I retain my existing phone number?',
-    a: 'Yes. Your E-Connect eSIM is a data-only plan. Your existing SIM and phone number remain active. You can still receive calls and SMS on your regular number while using E-Connect eSIM for data.',
+    a: 'Yes. Your EConnect eSIM is a data-only plan. Your existing SIM and phone number remain active. You can still receive calls and SMS on your regular number while using EConnect eSIM for data.',
   },
   {
     q: 'When will I receive my QR code?',
-    a: 'Your QR code is delivered instantly to your email after purchase — typically within 60 seconds. If you don\'t receive it, check your spam folder or contact our 24/7 support team via WhatsApp.',
+    a: 'Your QR code is delivered instantly to your email after purchase, typically within 60 seconds. If you don\'t receive it, check your spam folder or contact our 24/7 support team via WhatsApp.',
   },
   {
     q: 'What happens if I run out of data?',
-    a: 'You\'ll receive a notification when you\'re approaching your data limit. You can top up your plan or purchase a new plan directly through our platform. Your eSIM profile remains active — no need to re-scan.',
+    a: 'You\'ll receive a notification when you\'re approaching your data limit. You can top up your plan or purchase a new plan directly through our platform. Your eSIM profile remains active, so there is no need to re-scan.',
   },
   {
-    q: 'Is E-Connect eSIM available for business travelers?',
+    q: 'Is EConnect eSIM available for business travelers?',
     a: 'Yes. We offer corporate eSIM plans with centralized billing, multi-device management, and dedicated account support. Contact our sales team for enterprise pricing and custom packages.',
   },
 ];
@@ -61,7 +61,7 @@ export default function ESimFAQ() {
             Common Questions
           </h2>
           <p className="text-slate-600 text-base max-w-xl mx-auto">
-            Everything you need to know about E-Connect eSIM.
+            Everything you need to know about EConnect eSIM.
           </p>
         </motion.div>
 

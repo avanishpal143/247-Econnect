@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Menu, X, Wifi, ChevronDown } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const navLinks = [
   { label: 'Destinations', href: '#destinations' },
@@ -46,7 +46,7 @@ export default function ESimNavbar() {
           <Link to="/esim" className="flex items-center gap-2.5 group">
             <img
               src="/logo-black.png"
-              alt="E-Connect"
+              alt="EConnect"
               className="h-8 w-auto object-contain"
             />
             <div className="flex flex-col leading-none border-l border-slate-200 pl-2.5 ml-1">

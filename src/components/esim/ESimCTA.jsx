@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, MessageCircle, Phone, Mail } from 'lucide-react';
+import { MessageCircle, Phone, Mail } from 'lucide-react';
 
 export default function ESimCTA() {
   return (
@@ -42,7 +42,7 @@ export default function ESimCTA() {
           {/* CTA buttons */}
           <div className="flex flex-wrap justify-center gap-4 mb-14">
             <motion.a
-              href="https://wa.me/917428464014"
+              href="https://wa.me/918287936724"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.04 }}
@@ -53,7 +53,7 @@ export default function ESimCTA() {
               WhatsApp Enquiry
             </motion.a>
             <motion.a
-              href="tel:+917428464014"
+              href="tel:+918287936724"
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.98 }}
               className="inline-flex items-center gap-2.5 px-8 py-4 bg-indigo-600 text-white text-sm font-bold tracking-wide rounded-xl shadow-md hover:bg-indigo-700 hover:shadow-lg transition-all duration-300"

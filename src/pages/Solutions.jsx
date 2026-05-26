@@ -12,7 +12,7 @@ export const solutionsData = [
     icon: Smartphone,
     title: 'SMS Termination',
     tagline: 'High-delivery A2P messaging via direct carrier routes',
-    heroImg: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80',
+    heroImg: '/Photo2.png',
     accent: 'text-indigo-500',
     accentBg: 'bg-indigo-500',
     accentLight: 'bg-indigo-50',
@@ -20,7 +20,7 @@ export const solutionsData = [
     border: 'border-t-indigo-500',
     btn: 'border-indigo-600 text-indigo-700 hover:bg-indigo-600 hover:text-white',
     overview:
-      'E-Connect delivers A2P SMS traffic through direct carrier interconnects across 190+ countries. Our termination infrastructure is built on carrier-grade routes with no grey routes, no middlemen — just clean, compliant delivery paths optimized for maximum throughput and reliability.',
+      'EConnect delivers A2P SMS traffic through direct carrier interconnects across 190+ countries. Our termination infrastructure is built on carrier-grade routes with no grey routes, no middlemen, just clean, compliant delivery paths optimized for maximum throughput and reliability.',
     description: [
       'Direct carrier interconnects eliminate grey routes and ensure every message is delivered through compliant, high-quality paths with full visibility.',
       'Intelligent routing engine selects the optimal carrier path per destination in real time, maximizing delivery rates and minimizing latency.',
@@ -30,7 +30,7 @@ export const solutionsData = [
     features: [
       { title: 'Direct Carrier Routes', desc: 'No grey routes. All traffic via direct operator interconnects for compliance and quality.' },
       { title: 'Intelligent Routing', desc: 'Real-time path selection per destination for optimal delivery rates.' },
-      { title: 'Redundant Failover', desc: 'Automatic rerouting on carrier degradation — zero manual intervention.' },
+      { title: 'Redundant Failover', desc: 'Automatic rerouting on carrier degradation with zero manual intervention.' },
       { title: 'DLR Tracking', desc: 'Delivery receipt tracking with carrier-level granularity.' },
       { title: 'Real-Time Monitoring', desc: '24/7 NOC dashboards with per-carrier performance metrics.' },
       { title: 'Global Coverage', desc: '190+ countries with 800+ carrier connections.' },
@@ -55,7 +55,7 @@ export const solutionsData = [
     icon: MessageSquare,
     title: 'OTP Messaging',
     tagline: 'Low-latency OTP delivery with high success rates',
-    heroImg: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80',
+    heroImg: '/Photo3.png',
     accent: 'text-emerald-500',
     accentBg: 'bg-emerald-500',
     accentLight: 'bg-emerald-50',
@@ -63,11 +63,11 @@ export const solutionsData = [
     border: 'border-t-emerald-500',
     btn: 'border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white',
     overview:
-      'Our OTP messaging infrastructure is purpose-built for time-sensitive authentication traffic. Priority carrier lanes, sub-5-second delivery SLA, and automatic retry logic ensure your OTPs reach users before the session expires — every time.',
+      'Our OTP messaging infrastructure is purpose-built for time-sensitive authentication traffic. Priority carrier lanes, sub-5-second delivery SLA, and automatic retry logic ensure your OTPs reach users before the session expires, every time.',
     description: [
       'Priority carrier lanes dedicated to OTP traffic ensure sub-5-second delivery even during peak load, with no contention from bulk promotional traffic.',
       'Automatic retry logic with intelligent fallback routes re-attempts failed deliveries across alternate carriers within milliseconds.',
-      'Full TRAI DLT compliance built in — entity registration, header management, and template approval handled end-to-end.',
+      'Full TRAI DLT compliance built in, covering entity registration, header management, and template approval handled end-to-end.',
       'Real-time success rate dashboards with per-operator breakdown, latency tracking, and failure reason analysis.',
     ],
     features: [
@@ -98,7 +98,7 @@ export const solutionsData = [
     icon: Phone,
     title: 'Voice Services',
     tagline: 'CLI and non-CLI voice routing with global coverage',
-    heroImg: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=80',
+    heroImg: '/Photo3.png',
     accent: 'text-orange-500',
     accentBg: 'bg-orange-500',
     accentLight: 'bg-orange-50',
@@ -106,7 +106,7 @@ export const solutionsData = [
     border: 'border-t-orange-500',
     btn: 'border-orange-600 text-orange-700 hover:bg-orange-600 hover:text-white',
     overview:
-      'E-Connect provides carrier-grade voice termination with CLI and non-CLI routes across 190+ countries. Our voice infrastructure delivers HD audio quality with intelligent routing for optimal call completion rates, backed by 24/7 NOC monitoring.',
+      'EConnect provides carrier-grade voice termination with CLI and non-CLI routes across 190+ countries. Our voice infrastructure delivers HD audio quality with intelligent routing for optimal call completion rates, backed by 24/7 NOC monitoring.',
     description: [
       'CLI and non-CLI voice routes available across all major destinations, with intelligent path selection for optimal call completion rates.',
       'HD voice quality on all routes with low jitter and minimal packet loss, ensuring clear audio for enterprise and telecom operator traffic.',
@@ -141,7 +141,7 @@ export const solutionsData = [
     icon: Globe,
     title: 'Bulk Messaging',
     tagline: 'Campaign messaging with real-time analytics',
-    heroImg: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&q=80',
+    heroImg: '/Photo1.png',
     accent: 'text-sky-500',
     accentBg: 'bg-sky-500',
     accentLight: 'bg-sky-50',
@@ -154,7 +154,7 @@ export const solutionsData = [
       'High-throughput bulk SMS delivery with intelligent routing that selects the best carrier path per destination for maximum delivery rates.',
       'Campaign scheduling and contact list management with segmentation support for targeted messaging at scale.',
       'Real-time campaign analytics with delivery rates, failure reasons, carrier-wise breakdown, and click tracking.',
-      'Full DLT compliance for Indian operators — entity registration, header management, and template approval included.',
+      'Full DLT compliance for Indian operators, covering entity registration, header management, and template approval included.',
     ],
     features: [
       { title: 'High Throughput', desc: 'Millions of messages per hour with intelligent carrier routing.' },
@@ -184,7 +184,7 @@ export const solutionsData = [
     icon: Wifi,
     title: 'SMPP/API Integration',
     tagline: 'Easy integration with scalable throughput',
-    heroImg: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80',
+    heroImg: '/Photo2.png',
     accent: 'text-violet-500',
     accentBg: 'bg-violet-500',
     accentLight: 'bg-violet-50',
@@ -192,10 +192,10 @@ export const solutionsData = [
     border: 'border-t-violet-500',
     btn: 'border-violet-600 text-violet-700 hover:bg-violet-600 hover:text-white',
     overview:
-      'E-Connect supports SMPP v3.4 and REST API connectivity with high TPS capacity for enterprise-grade integration. Whether you are connecting an existing messaging platform or building a new one, our sandbox environment and comprehensive documentation get you live fast.',
+      'EConnect supports SMPP v3.4 and REST API connectivity with high TPS capacity for enterprise-grade integration. Whether you are connecting an existing messaging platform or building a new one, our sandbox environment and comprehensive documentation get you live fast.',
     description: [
       'SMPP v3.4 protocol support with configurable TPS limits, bind modes (transmitter, receiver, transceiver), and session management for enterprise-grade connectivity.',
-      'REST API with full JSON support, webhook delivery receipts, and SDKs for major languages — Node.js, Python, PHP, Java, and more.',
+      'REST API with full JSON support, webhook delivery receipts, and SDKs for major languages: Node.js, Python, PHP, Java, and more.',
       'Full sandbox environment for testing message flows, delivery receipts, and error handling before production deployment.',
       'Dedicated technical onboarding with integration support, documentation, and a sandbox account to validate your setup end-to-end.',
     ],
@@ -227,7 +227,7 @@ export const solutionsData = [
     icon: FileCheck,
     title: 'India DLT Compliance',
     tagline: 'Fully compliant messaging for Indian operators',
-    heroImg: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80',
+    heroImg: '/Photo1.png',
     accent: 'text-rose-500',
     accentBg: 'bg-rose-500',
     accentLight: 'bg-rose-50',
@@ -235,18 +235,18 @@ export const solutionsData = [
     border: 'border-t-rose-500',
     btn: 'border-rose-600 text-rose-700 hover:bg-rose-600 hover:text-white',
     overview:
-      "TRAI's DLT mandate requires all businesses sending commercial SMS in India to register their entity, headers, and message templates on the Distributed Ledger Technology platform. E-Connect handles the entire compliance process end-to-end across all major Indian telecom operators.",
+      "TRAI's DLT mandate requires all businesses sending commercial SMS in India to register their entity, headers, and message templates on the Distributed Ledger Technology platform. EConnect handles the entire compliance process end-to-end across all major Indian telecom operators.",
     description: [
-      'Complete entity registration on all major Indian telecom operators — Airtel, Jio, BSNL, and Vi — through a single point of contact with our compliance team.',
+      'Complete entity registration on all major Indian telecom operators: Airtel, Jio, BSNL, and Vi, through a single point of contact with our compliance team.',
       'Header and Sender ID registration and management so your messages always display your brand name, not a random numeric sender.',
       'Template creation and approval with expert guidance to ensure your message templates meet TRAI guidelines and pass operator review.',
-      'Ongoing compliance monitoring — we track regulatory changes and proactively update your registrations to keep your messaging uninterrupted.',
+      'Ongoing compliance monitoring: we track regulatory changes and proactively update your registrations to keep your messaging uninterrupted.',
     ],
     features: [
       { title: 'Entity Registration', desc: 'Register on all operators with a single application via our compliance team.' },
       { title: 'Header Registration', desc: 'Get your brand Sender ID approved across all Indian operators.' },
       { title: 'Template Approval', desc: 'Expert-guided template creation and fast operator approval.' },
-      { title: 'All Operators Covered', desc: 'Airtel, Jio, BSNL, Vi — all covered under one engagement.' },
+      { title: 'All Operators Covered', desc: 'Airtel, Jio, BSNL, Vi all covered under one engagement.' },
       { title: 'Consent Management', desc: 'Set up compliant consent collection workflows for promotional messaging.' },
       { title: 'Ongoing Support', desc: 'Proactive monitoring and updates as TRAI regulations evolve.' },
     ],
@@ -258,7 +258,7 @@ export const solutionsData = [
     ],
     stats: [
       { v: '100%', l: 'Compliance Rate' },
-      { v: '3–5', l: 'Days Processing' },
+      { v: '3 to 5', l: 'Days Processing' },
       { v: 'All', l: 'Operators Covered' },
     ],
   },
@@ -271,33 +271,58 @@ export default function Solutions() {
       {/* ── Hero ── */}
       <SEOMeta
         title="Communication Solutions | SMS, WhatsApp API, Voice & DLT India"
-        description="E-Connect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises."
+        description="EConnect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises."
         path="/solutions"
         keywords="SMS termination India, OTP messaging India, voice routing India, bulk messaging India, SMPP API India, DLT compliance India"
       />
-      <section className="relative pt-20 pb-20 bg-gray-900 overflow-hidden">
+      <section className="relative pt-24 pb-16 sm:py-24 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
         <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.p
-            initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}
-            className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4"
-          >
-            Solutions
-          </motion.p>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight"
-          >
-            Carrier-Grade Messaging & Voice Solutions
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed"
-          >
-            SMS termination, OTP delivery, voice routing, bulk messaging, SMPP/API connectivity, and India DLT compliance — all on one carrier-grade platform.
-          </motion.p>
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            {/* Left Column: Text */}
+            <div className="lg:col-span-6 text-left">
+              <motion.p
+                initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}
+                className="text-xs font-bold tracking-[0.2em] text-indigo-400 uppercase mb-4"
+              >
+                Solutions
+              </motion.p>
+              <motion.h1
+                initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
+                className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight mb-6 leading-tight"
+              >
+                Carrier-Grade Messaging & Voice Solutions
+              </motion.h1>
+              <motion.p
+                initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
+                className="text-gray-400 text-sm sm:text-base leading-relaxed mb-8"
+              >
+                SMS termination, OTP delivery, voice routing, bulk messaging, SMPP/API connectivity, and India DLT compliance, all on one carrier-grade platform.
+              </motion.p>
+              <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}>
+                <Link to="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 bg-indigo-600 text-white text-xs font-black tracking-widest hover:bg-indigo-700 transition-colors">
+                  REQUEST ROUTING TEST <ArrowRight className="w-4 h-4" />
+                </Link>
+              </motion.div>
+            </div>
+            {/* Right Column: Hero Graphic */}
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.95 }} 
+              animate={{ opacity: 1, scale: 1 }} 
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="lg:col-span-6 flex justify-center"
+            >
+              <div className="relative p-2 bg-white/5 border border-white/10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.4)] overflow-hidden max-w-lg lg:max-w-full">
+                <img 
+                  src="/Photo2.png" 
+                  alt="Enterprise Telecom Network Solutions" 
+                  className="w-full h-auto object-cover rounded-xl border border-white/5 shadow-inner"
+                />
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
 

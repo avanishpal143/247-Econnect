@@ -81,7 +81,7 @@ export default function Features() {
                 High-Performance Infrastructure for Critical Communications
               </h2>
               <p className="section-sub mb-3">
-                E-Connect operates carrier-grade A2P messaging and voice routing infrastructure for enterprises, aggregators, and telecom operators across 190+ countries.
+                EConnect operates carrier-grade A2P messaging and voice routing infrastructure for enterprises, aggregators, and telecom operators across 190+ countries.
               </p>
               <p className="section-sub mb-8">
                 With direct carrier interconnects, redundant failover paths, and 24/7 NOC support, our platform delivers message throughput at scale with delivery optimization on every route.

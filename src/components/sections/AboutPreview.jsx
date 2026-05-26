@@ -7,7 +7,7 @@ const capabilities = [
   {
     icon: MessageSquare,
     title: 'A2P Messaging',
-    desc: 'Direct carrier routes for application-to-person SMS — no grey routes.',
+    desc: 'Direct carrier routes for application-to-person SMS with no grey routes.',
     color: 'text-indigo-500',
     bg: 'bg-indigo-50',
   },
@@ -55,7 +55,7 @@ export default function AboutPreview() {
             viewport={{ once: true }}
             variants={fadeInUp}
           >
-            <p className="text-xs font-bold tracking-[0.25em] text-indigo-500 uppercase mb-3">About E-Connect</p>
+            <p className="text-xs font-bold tracking-[0.25em] text-indigo-500 uppercase mb-3">About EConnect</p>
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight mb-5 leading-tight">
               FOUNDED TO SIMPLIFY GLOBAL COMMUNICATION
             </h2>
@@ -66,7 +66,7 @@ export default function AboutPreview() {
             </div>
 
             <p className="text-gray-600 mb-5 leading-relaxed text-[15px]">
-              E-Connect provides high-performance SMS and voice infrastructure for enterprises and telecom operators worldwide. We operate carrier-grade A2P messaging routes with direct carrier interconnects — no grey routes, no middlemen.
+              EConnect provides high-performance SMS and voice infrastructure for enterprises and telecom operators worldwide. We operate carrier-grade A2P messaging routes with direct carrier interconnects, offering no grey routes and no middlemen.
             </p>
             <p className="text-gray-500 mb-8 leading-relaxed text-sm">
               From OTP delivery to bulk campaigns and voice routing, our redundant infrastructure handles high-volume traffic with real-time monitoring and 24/7 NOC support.
@@ -117,8 +117,8 @@ export default function AboutPreview() {
               <span className="w-2 h-2 rounded-full bg-emerald-400" />
             </div>
 
-            <div className="grid grid-cols-2 gap-4">
-              {capabilities.map((cap, i) => (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {capabilities.map((cap) => (
                 <motion.div
                   key={cap.title}
                   variants={fadeInUp}

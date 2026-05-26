@@ -26,7 +26,7 @@ const schema = [
         "name": "What is voice call automation?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Voice call automation uses pre-recorded or text-to-speech messages to automatically call customers at scale. It is used for payment reminders, appointment confirmations, promotional campaigns, and customer surveys — without requiring human agents."
+          "text": "Voice call automation uses pre-recorded or text-to-speech messages to automatically call customers at scale. It is used for payment reminders, appointment confirmations, promotional campaigns, and customer surveys without requiring human agents."
         }
       },
       {
@@ -34,7 +34,7 @@ const schema = [
         "name": "What is an IVR system?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "IVR (Interactive Voice Response) is an automated phone system that interacts with callers through voice prompts and keypad inputs. E-Connect provides multi-level IVR systems for customer support, lead qualification, and automated information delivery."
+          "text": "IVR (Interactive Voice Response) is an automated phone system that interacts with callers through voice prompts and keypad inputs. EConnect provides multi-level IVR systems for customer support, lead qualification, and automated information delivery."
         }
       }
     ]
@@ -51,7 +51,7 @@ const schema = [
 ];
 
 const features = [
-  { icon: Phone, title: 'Outbound Voice Broadcasting', desc: 'Send automated voice messages to thousands of customers simultaneously — for promotions, reminders, and alerts.', color: 'text-orange-500', bg: 'bg-orange-50' },
+  { icon: Phone, title: 'Outbound Voice Broadcasting', desc: 'Send automated voice messages to thousands of customers simultaneously for promotions, reminders, and alerts.', color: 'text-orange-500', bg: 'bg-orange-50' },
   { icon: Mic, title: 'IVR Systems', desc: 'Multi-level Interactive Voice Response for customer support, lead qualification, and automated information delivery.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
   { icon: Zap, title: 'CLI & Non-CLI Routes', desc: 'Both CLI (with caller ID) and non-CLI voice routes across India with intelligent path selection for optimal call completion.', color: 'text-amber-500', bg: 'bg-amber-50' },
   { icon: Globe, title: 'HD Voice Quality', desc: 'Crystal-clear HD audio on all routes with low jitter and minimal packet loss for professional call quality.', color: 'text-sky-500', bg: 'bg-sky-50' },
@@ -62,7 +62,7 @@ const features = [
 const faqs = [
   {
     q: 'What is voice call automation and how does it work?',
-    a: 'Voice call automation uses pre-recorded or text-to-speech messages to automatically call customers at scale. E-Connect\'s platform dials numbers from your list, plays your message, and records responses — all without human agents. It\'s used for payment reminders, appointment confirmations, surveys, and promotional campaigns.',
+    a: 'Voice call automation uses pre-recorded or text-to-speech messages to automatically call customers at scale. EConnect\'s platform dials numbers from your list, plays your message, and records responses without human agents. It\'s used for payment reminders, appointment confirmations, surveys, and promotional campaigns.',
   },
   {
     q: 'What is an IVR system and do I need one?',
@@ -70,11 +70,11 @@ const faqs = [
   },
   {
     q: 'What is the difference between CLI and non-CLI voice calls?',
-    a: 'CLI (Calling Line Identification) calls display your business number on the recipient\'s phone. Non-CLI calls do not show a caller ID. CLI calls have higher answer rates and are preferred for customer-facing campaigns. E-Connect provides both options.',
+    a: 'CLI (Calling Line Identification) calls display your business number on the recipient\'s phone. Non-CLI calls do not show a caller ID. CLI calls have higher answer rates and are preferred for customer-facing campaigns. EConnect provides both options.',
   },
   {
-    q: 'How many calls can E-Connect handle simultaneously?',
-    a: 'E-Connect\'s voice infrastructure supports thousands of concurrent calls with carrier-grade reliability. Our platform scales automatically to handle high-volume campaigns without degradation in call quality or completion rates.',
+    q: 'How many calls can EConnect handle simultaneously?',
+    a: 'EConnect\'s voice infrastructure supports thousands of concurrent calls with carrier-grade reliability. Our platform scales automatically to handle high-volume campaigns without degradation in call quality or completion rates.',
   },
 ];
 
@@ -114,7 +114,7 @@ export default function VoiceCall() {
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Automate outbound voice campaigns, build IVR systems, and deliver voice broadcasts to thousands of customers across India — with HD voice quality and 99.9% uptime.
+            Automate outbound voice campaigns, build IVR systems, and deliver voice broadcasts to thousands of customers across India with HD voice quality and 99.9% uptime.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">
@@ -184,9 +184,9 @@ export default function VoiceCall() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
             className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { title: 'Payment Reminders', desc: 'Automatically call customers with overdue payments — reducing collection costs and improving recovery rates.' },
+              { title: 'Payment Reminders', desc: 'Automatically call customers with overdue payments, reducing collection costs and improving recovery rates.' },
               { title: 'Appointment Confirmations', desc: 'Send automated voice reminders for appointments, reducing no-shows for clinics, salons, and service businesses.' },
-              { title: 'Customer Surveys', desc: 'Collect feedback via automated voice surveys with keypad responses — at scale, without human agents.' },
+              { title: 'Customer Surveys', desc: 'Collect feedback via automated voice surveys with keypad responses at scale, without human agents.' },
               { title: 'Promotional Campaigns', desc: 'Broadcast promotional offers and announcements to opted-in customers across India with personalized voice messages.' },
             ].map((uc) => (
               <motion.div key={uc.title} variants={fadeInUp}
@@ -205,7 +205,7 @@ export default function VoiceCall() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-orange-500 uppercase mb-3">FAQ</p>
             <h2 id="voice-faq-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              Voice Call Automation — Common Questions
+              Voice Call Automation: Common Questions
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer} className="space-y-4">

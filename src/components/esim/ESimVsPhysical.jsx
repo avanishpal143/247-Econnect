@@ -34,7 +34,7 @@ export default function ESimVsPhysical() {
             Why eSIM is the Future of Travel
           </h2>
           <p className="text-slate-600 text-base max-w-xl mx-auto">
-            The modern traveler's choice — instant, flexible, and hassle-free connectivity.
+            The modern traveler's choice: instant, flexible, and hassle-free connectivity.
           </p>
         </motion.div>
 
@@ -51,7 +51,7 @@ export default function ESimVsPhysical() {
             <div className="p-4 text-slate-500 text-xs font-semibold uppercase tracking-wider">Feature</div>
             <div className="p-4 text-center border-l border-slate-200">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-indigo-50 border border-indigo-200">
-                <span className="text-indigo-600 text-xs font-bold tracking-wider">E-Connect eSIM</span>
+                <span className="text-indigo-600 text-xs font-bold tracking-wider">EConnect eSIM</span>
               </div>
             </div>
             <div className="p-4 text-center border-l border-slate-200">

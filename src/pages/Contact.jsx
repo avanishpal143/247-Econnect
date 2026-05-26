@@ -19,8 +19,8 @@ const dedicatedContacts = [
     borderColor: 'border-t-indigo-500',
     badge: 'SALES',
     badgeColor: 'bg-indigo-100 text-indigo-700',
-    value: '+91-7428464014',
-    href: 'tel:+917428464014',
+    value: '+91 82879 36724',
+    href: 'tel:+918287936724',
     sub: 'Business inquiries, routing tests & custom quotes',
     response: 'Within 2 business hours',
     external: false,
@@ -40,16 +40,16 @@ const dedicatedContacts = [
     external: false,
   },
   {
-    type: 'Abuse Reporting',
+    type: 'Dispute Reporting',
     icon: AlertTriangle,
     iconBg: 'bg-amber-50',
     iconColor: 'text-amber-600',
     borderColor: 'border-t-amber-500',
-    badge: 'ABUSE',
+    badge: 'DISPUTE',
     badgeColor: 'bg-amber-100 text-amber-700',
-    value: 'abuse@24x7econnect.com',
-    href: 'mailto:abuse@24x7econnect.com',
-    sub: 'Spam, grey route reports & misuse notifications',
+    value: 'dispute@24x7econnect.com',
+    href: 'mailto:dispute@24x7econnect.com',
+    sub: 'Disputes, transaction claims & route discrepancies',
     response: 'Within 1 business day',
     external: false,
   },
@@ -62,7 +62,7 @@ const dedicatedContacts = [
     badge: 'WHATSAPP',
     badgeColor: 'bg-teal-100 text-teal-700',
     value: 'Chat with us now',
-    href: 'https://wa.me/917428464014',
+    href: 'https://wa.me/918287936724',
     sub: 'Fastest response channel for quick queries',
     response: 'Usually within minutes',
     external: true,
@@ -72,7 +72,7 @@ const dedicatedContacts = [
 const responseTimes = [
   { type: 'Sales Inquiries',    time: 'Within 2 business hours', icon: Zap,          color: 'text-indigo-500',  dot: 'bg-indigo-500' },
   { type: 'Technical Support',  time: 'Within 4 hours (24/7)',   icon: Headphones,   color: 'text-emerald-500', dot: 'bg-emerald-500' },
-  { type: 'Abuse Reports',      time: 'Within 1 business day',   icon: ShieldCheck,  color: 'text-amber-500',   dot: 'bg-amber-500' },
+  { type: 'Dispute Reports',    time: 'Within 1 business day',   icon: ShieldCheck,  color: 'text-amber-500',   dot: 'bg-amber-500' },
   { type: 'General Inquiries',  time: 'Within 1 business day',   icon: Mail,         color: 'text-gray-400',    dot: 'bg-gray-400' },
 ];
 
@@ -88,9 +88,9 @@ const services = [
 
 const trafficRanges = [
   'Under 1M messages/month',
-  '1M – 10M messages/month',
-  '10M – 50M messages/month',
-  '50M – 100M messages/month',
+  '1M to 10M messages/month',
+  '10M to 50M messages/month',
+  '50M to 100M messages/month',
   '100M+ messages/month',
 ];
 
@@ -145,9 +145,9 @@ export default function Contact() {
     <div className="overflow-hidden">
       <SEOMeta
         title="Contact Us | Bulk WhatsApp, SMS & Voice Services India"
-        description="Contact E-Connect for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Sales: +91-7428464014. Serving businesses across India."
+        description="Contact EConnect for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Sales: +91 82879 36724. Serving businesses across India."
         path="/contact"
-        keywords="contact E-Connect India, WhatsApp marketing contact Delhi, bulk SMS provider contact India, voice call service contact India"
+        keywords="contact EConnect India, WhatsApp marketing contact Delhi, bulk SMS provider contact India, voice call service contact India"
       />
 
       {/* ── Hero ── */}
@@ -306,7 +306,7 @@ export default function Contact() {
                 <p className="text-xs font-black tracking-[0.2em] text-gray-400 uppercase mb-4">Quick Actions</p>
                 <div className="space-y-2.5">
                   <a
-                    href="tel:+917428464014"
+                    href="tel:+918287936724"
                     className="flex items-center justify-between w-full px-4 py-3 bg-white/5 border border-white/10 text-white text-xs font-semibold hover:bg-white/10 transition-colors group"
                   >
                     <span className="flex items-center gap-2">
@@ -315,7 +315,7 @@ export default function Contact() {
                     <ArrowRight className="w-3.5 h-3.5 text-white/40 group-hover:text-white transition-colors" />
                   </a>
                   <a
-                    href="https://wa.me/917428464014"
+                    href="https://wa.me/918287936724"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-between w-full px-4 py-3 bg-white/5 border border-white/10 text-white text-xs font-semibold hover:bg-white/10 transition-colors group"
@@ -335,11 +335,11 @@ export default function Contact() {
                     <ArrowRight className="w-3.5 h-3.5 text-white/40 group-hover:text-white transition-colors" />
                   </a>
                   <a
-                    href="mailto:abuse@24x7econnect.com"
+                    href="mailto:dispute@24x7econnect.com"
                     className="flex items-center justify-between w-full px-4 py-3 bg-white/5 border border-white/10 text-white text-xs font-semibold hover:bg-white/10 transition-colors group"
                   >
                     <span className="flex items-center gap-2">
-                      <AlertTriangle className="w-3.5 h-3.5 text-amber-400" /> Report Abuse
+                      <AlertTriangle className="w-3.5 h-3.5 text-amber-400" /> Dispute Report
                     </span>
                     <ArrowRight className="w-3.5 h-3.5 text-white/40 group-hover:text-white transition-colors" />
                   </a>
@@ -523,7 +523,7 @@ export default function Contact() {
                         <textarea
                           name="message" value={form.message} onChange={handleChange}
                           rows={4}
-                          placeholder="Tell us about your requirements — traffic volumes, destinations, current provider, or any specific routing needs…"
+                          placeholder="Tell us about your requirements, such as traffic volumes, destinations, current provider, or any specific routing needs…"
                           className={`${inputClass} resize-none`}
                         />
                       </div>

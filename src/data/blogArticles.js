@@ -6,7 +6,7 @@ export const articles = [
     tagBg: 'bg-indigo-50',
     border: 'border-t-brand-600',
     title: 'What is A2P SMS?',
-    excerpt: 'A2P (Application-to-Person) SMS is messaging sent from a software application to a mobile subscriber. Unlike P2P (person-to-person) messaging, A2P traffic is generated programmatically — OTPs, transaction alerts, appointment reminders, and bulk campaigns all fall under A2P.',
+    excerpt: 'A2P (Application-to-Person) SMS is messaging sent from a software application to a mobile subscriber. Unlike P2P (person-to-person) messaging, A2P traffic is generated programmatically, including OTPs, transaction alerts, appointment reminders, and bulk campaigns which all fall under A2P.',
     readTime: '5 min read',
     date: 'May 2025',
     img: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80',
@@ -62,7 +62,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'An A2P SMS travels through multiple logical layers before appearing on a user\'s handset. First, an enterprise application generates a payload and triggers a request to an API (such as E-Connect\'s REST or SMPP endpoint). The API processes the request, performs scrubbing and DLT checks (in India), and routes the packet through an SMS Gateway.'
+        text: 'An A2P SMS travels through multiple logical layers before appearing on a user\'s handset. First, an enterprise application generates a payload and triggers a request to an API (such as EConnect\'s REST or SMPP endpoint). The API processes the request, performs scrubbing and DLT checks (in India), and routes the packet through an SMS Gateway.'
       },
       {
         type: 'paragraph',
@@ -75,7 +75,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'For businesses, selecting a provider with carrier-grade infrastructure is paramount. Low-quality providers often utilize "grey routes" (indirect pathways designed to bypass local operator fees) which lead to delayed deliveries, compromised security, and immediate carrier blocking. Partnering with a licensed BSP like E-Connect ensures that messages are delivered strictly via authorized direct routes, guaranteeing maximum throughput, security compliance, and robust delivery rates.'
+        text: 'For businesses, selecting a provider with carrier-grade infrastructure is paramount. Low-quality providers often utilize "grey routes" (indirect pathways designed to bypass local operator fees) which lead to delayed deliveries, compromised security, and immediate carrier blocking. Partnering with a licensed BSP like EConnect ensures that messages are delivered strictly via authorized direct routes, guaranteeing maximum throughput, security compliance, and robust delivery rates.'
       }
     ]
   },
@@ -86,7 +86,7 @@ export const articles = [
     tagBg: 'bg-emerald-50',
     border: 'border-t-emerald-600',
     title: 'How OTP Delivery Works',
-    excerpt: 'OTP delivery depends on low-latency carrier routing, priority message queues, and redundant failover paths. This article explains the full delivery chain — from API call to handset — and what determines whether an OTP arrives in 2 seconds or 20.',
+    excerpt: 'OTP delivery depends on low-latency carrier routing, priority message queues, and redundant failover paths. This article explains the full delivery chain (from API call to handset) and what determines whether an OTP arrives in 2 seconds or 20.',
     readTime: '6 min read',
     date: 'May 2025',
     img: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=80',
@@ -109,9 +109,9 @@ export const articles = [
         type: 'list',
         items: [
           '**Trigger:** The user requests an OTP on a website or mobile application.',
-          '**API Request:** The enterprise server generates a secure random code and passes it to E-Connect\'s low-latency SMS API using REST or SMPP protocols.',
+          '**API Request:** The enterprise server generates a secure random code and passes it to EConnect\'s low-latency SMS API using REST or SMPP protocols.',
           '**DLT Template Validation:** In India, the message is instantly validated against registered TRAI DLT template structures to prevent carrier blocking.',
-          '**Queueing & Routing:** The OTP is pushed into a dedicated high-priority queue. E-Connect\'s intelligent router evaluates carrier quality in real-time and routes the traffic through the operator with the highest throughput.',
+          '**Queueing & Routing:** The OTP is pushed into a dedicated high-priority queue. EConnect\'s intelligent router evaluates carrier quality in real-time and routes the traffic through the operator with the highest throughput.',
           '**Operator SMSC Dispatch:** The carrier\'s SMSC dispatches the message directly to the recipient\'s active cell tower.',
           '**Handset Reception:** The message is delivered, and the handset returns a delivery receipt (DLR) to verify completion.'
         ]
@@ -141,11 +141,11 @@ export const articles = [
       {
         type: 'heading',
         level: 2,
-        text: 'E-Connect\'s Speed Optimizations'
+        text: 'EConnect\'s Speed Optimizations'
       },
       {
         type: 'paragraph',
-        text: 'To guarantee sub-5-second delivery SLAs, E-Connect implements specialized optimizations. First, we run dedicated OTP priority queues separate from marketing messages. Second, we establish direct binds (SMPP connections) to major telecom operators (Airtel, Jio, Vi, BSNL). Finally, we utilize dynamic failover algorithms — if a carrier route drops in delivery speed by even a fraction, our system automatically redirects the traffic to a hot-standby carrier route in under 500 milliseconds.'
+        text: 'To guarantee sub-5-second delivery SLAs, EConnect implements specialized optimizations. First, we run dedicated OTP priority queues separate from marketing messages. Second, we establish direct binds (SMPP connections) to major telecom operators (Airtel, Jio, Vi, BSNL). Finally, we utilize dynamic failover algorithms: if a carrier route drops in delivery speed by even a fraction, our system automatically redirects the traffic to a hot-standby carrier route in under 500 milliseconds.'
       }
     ]
   },
@@ -194,11 +194,11 @@ export const articles = [
       },
       {
         type: 'quote',
-        text: 'Registered Template: "Dear Customer, your OTP for login is {#var#}. Valid for 5 mins. Please do not share it. - E-Connect Pvt. Ltd."'
+        text: 'Registered Template: "Dear Customer, your OTP for login is {#var#}. Valid for 5 mins. Please do not share it. - EConnect Pvt. Ltd."'
       },
       {
         type: 'paragraph',
-        text: 'If the outbound SMS is sent as "Dear Customer, your OTP for login is 123456. Valid for 5 mins. Please do not share it. - E-Connect", it will fail validation and be blocked because the suffix "Pvt. Ltd." was omitted, violating the exact match rule.'
+        text: 'If the outbound SMS is sent as "Dear Customer, your OTP for login is 123456. Valid for 5 mins. Please do not share it. - EConnect", it will fail validation and be blocked because the suffix "Pvt. Ltd." was omitted, violating the exact match rule.'
       },
       {
         type: 'heading',
@@ -211,7 +211,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'E-Connect provides dedicated compliance support. Our onboarding managers assist you with business documentation, template authoring, header acquisition, and operator configurations on DLT platforms (such as Jio, Airtel, Vodafone Idea, and BSNL) to ensure seamless, compliant SMS delivery from day one.'
+        text: 'EConnect provides dedicated compliance support. Our onboarding managers assist you with business documentation, template authoring, header acquisition, and operator configurations on DLT platforms (such as Jio, Airtel, Vodafone Idea, and BSNL) to ensure seamless, compliant SMS delivery from day one.'
       }
     ]
   },
@@ -260,7 +260,7 @@ export const articles = [
       },
       {
         type: 'quote',
-        text: 'E-Connect operates exclusively over authorized White Routes and Tier-1 carrier connections, ensuring that high-priority transactional SMS traffic never compromises on speed or security.'
+        text: 'EConnect operates exclusively over authorized White Routes and Tier-1 carrier connections, ensuring that high-priority transactional SMS traffic never compromises on speed or security.'
       },
       {
         type: 'heading',
@@ -275,12 +275,12 @@ export const articles = [
         type: 'list',
         items: [
           '**Least-Cost Routing (LCR):** The router automatically selects the cheapest available path. While cost-efficient, LCR often routes traffic through congested or low-quality paths, causing high latency and delivery drops.',
-          '**Quality-Based Routing (QBR):** The router dynamically monitors delivery metrics (delivery rates, latency, DLR return times) and prioritizes paths that perform best. E-Connect utilizes QBR to ensure that transactional alerts and OTPs are delivered on the fastest, most reliable paths, regardless of minor cost differences.'
+          '**Quality-Based Routing (QBR):** The router dynamically monitors delivery metrics (delivery rates, latency, DLR return times) and prioritizes paths that perform best. EConnect utilizes QBR to ensure that transactional alerts and OTPs are delivered on the fastest, most reliable paths, regardless of minor cost differences.'
         ]
       },
       {
         type: 'paragraph',
-        text: 'By implementing Quality-Based Routing and maintaining direct connections to telecom partners, E-Connect minimizes routing hops, offering enterprises carrier-grade stability and real-time delivery reporting.'
+        text: 'By implementing Quality-Based Routing and maintaining direct connections to telecom partners, EConnect minimizes routing hops, offering enterprises carrier-grade stability and real-time delivery reporting.'
       }
     ]
   },
@@ -290,7 +290,7 @@ export const articles = [
     tagColor: 'text-blue-700',
     tagBg: 'bg-blue-50',
     border: 'border-t-blue-500',
-    title: 'Exciting New Global Updates for E-Connect',
+    title: 'Exciting New Global Updates for EConnect',
     excerpt: 'We are thrilled to announce several global platform updates, including international carrier bindings, expanded WhatsApp Cloud API integrations, and global eSIM solutions designed for modern enterprise travelers.',
     readTime: '4 min read',
     date: 'May 2026',
@@ -299,7 +299,7 @@ export const articles = [
     content: [
       {
         type: 'paragraph',
-        text: 'As businesses expand globally, the demand for unified, cross-border communication systems continues to rise. At E-Connect, our mission is to build robust, scalable infrastructure that bridges the gap between enterprises and their customers. Today, we are thrilled to announce major global updates to our platform, designed to expand our geographic reach, enhance API performance, and introduce new telecom services.'
+        text: 'As businesses expand globally, the demand for unified, cross-border communication systems continues to rise. At EConnect, our mission is to build robust, scalable infrastructure that bridges the gap between enterprises and their customers. Today, we are thrilled to announce major global updates to our platform, designed to expand our geographic reach, enhance API performance, and introduce new telecom services.'
       },
       {
         type: 'heading',
@@ -317,7 +317,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'Our WhatsApp Business API integration has been upgraded to utilize Meta\'s latest Cloud API endpoints. This upgrade delivers up to 100 messages per second (MPS) per binding, reducing campaign delivery times. Additionally, we have introduced native template synchronization, enabling teams to submit, edit, and track Meta template approvals directly from the E-Connect dashboard.'
+        text: 'Our WhatsApp Business API integration has been upgraded to utilize Meta\'s latest Cloud API endpoints. This upgrade delivers up to 100 messages per second (MPS) per binding, reducing campaign delivery times. Additionally, we have introduced native template synchronization, enabling teams to submit, edit, and track Meta template approvals directly from the EConnect dashboard.'
       },
       {
         type: 'quote',
@@ -330,7 +330,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'For enterprise employees traveling internationally, connectivity can be expensive and complex. E-Connect is proud to introduce our global eSIM services, offering flexible, local data connectivity across 190+ destinations. Managed programmatically, companies can purchase, allocate, and monitor cellular data profiles for staff, bypassing high roaming fees.'
+        text: 'For enterprise employees traveling internationally, connectivity can be expensive and complex. EConnect is proud to introduce our global eSIM services, offering flexible, local data connectivity across 190+ destinations. Managed programmatically, companies can purchase, allocate, and monitor cellular data profiles for staff, bypassing high roaming fees.'
       },
       {
         type: 'heading',
@@ -343,7 +343,7 @@ export const articles = [
       },
       {
         type: 'paragraph',
-        text: 'These updates are live today. Existing E-Connect clients can access these new global endpoints directly through their current account setup, while new users can get started by registering a sandbox account.'
+        text: 'These updates are live today. Existing EConnect clients can access these new global endpoints directly through their current account setup, while new users can get started by registering a sandbox account.'
       }
     ]
   }

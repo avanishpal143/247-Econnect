@@ -9,7 +9,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'By accessing our website at 24x7econnect.com or using any services provided by 24x7 E-Connect Pvt. Ltd. ("E-Connect", "we", "us", or "our"), you agree to be bound by these Terms & Conditions. If you are entering into these terms on behalf of a company or other legal entity, you represent that you have the authority to bind that entity. If you do not agree to these terms, you must not use our services.',
+        text: 'By accessing our website at 24x7econnect.com or using any services provided by 24x7 EConnect Pvt. Ltd. ("EConnect", "we", "us", or "our"), you agree to be bound by these Terms & Conditions. If you are entering into these terms on behalf of a company or other legal entity, you represent that you have the authority to bind that entity. If you do not agree to these terms, you must not use our services.',
       },
     ],
   },
@@ -18,7 +18,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'E-Connect provides carrier-grade telecommunications infrastructure services including A2P SMS termination, OTP messaging, voice routing (CLI and non-CLI), bulk messaging, SMPP/API connectivity, and India DLT compliance management. Services are provided to enterprises, aggregators, and telecom operators on a B2B basis. All services are subject to availability, applicable laws, and the terms set forth herein.',
+        text: 'EConnect provides carrier-grade telecommunications infrastructure services including A2P SMS termination, OTP messaging, voice routing (CLI and non-CLI), bulk messaging, SMPP/API connectivity, and India DLT compliance management. Services are provided to enterprises, aggregators, and telecom operators on a B2B basis. All services are subject to availability, applicable laws, and the terms set forth herein.',
       },
     ],
   },
@@ -31,7 +31,7 @@ const sections = [
       },
       {
         subtitle: '3.2 Account Accuracy',
-        text: 'You agree to provide accurate, current, and complete information during registration and to keep your account information updated. E-Connect reserves the right to suspend or terminate accounts where false or misleading information has been provided.',
+        text: 'You agree to provide accurate, current, and complete information during registration and to keep your account information updated. EConnect reserves the right to suspend or terminate accounts where false or misleading information has been provided.',
       },
       {
         subtitle: '3.3 Account Security',
@@ -52,7 +52,7 @@ const sections = [
       },
       {
         subtitle: '4.3 Content Responsibility',
-        text: 'You are solely responsible for all message content, sender IDs, and templates transmitted through our platform. E-Connect acts as a conduit and is not responsible for the content of messages sent by customers.',
+        text: 'You are solely responsible for all message content, sender IDs, and templates transmitted through our platform. EConnect acts as a conduit and is not responsible for the content of messages sent by customers.',
       },
     ],
   },
@@ -61,7 +61,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'For messaging traffic destined to Indian mobile subscribers, you are required to comply with TRAI\'s Distributed Ledger Technology (DLT) regulations. This includes registering your entity, headers (Sender IDs), and message templates on the DLT platform before sending any commercial SMS. E-Connect provides DLT compliance assistance as a service, but ultimate responsibility for compliance rests with you as the principal entity. Messages sent without valid DLT registration may be blocked by Indian telecom operators, and E-Connect shall not be liable for such blocking.',
+        text: 'For messaging traffic destined to Indian mobile subscribers, you are required to comply with TRAI\'s Distributed Ledger Technology (DLT) regulations. This includes registering your entity, headers (Sender IDs), and message templates on the DLT platform before sending any commercial SMS. EConnect provides DLT compliance assistance as a service, but ultimate responsibility for compliance rests with you as the principal entity. Messages sent without valid DLT registration may be blocked by Indian telecom operators, and EConnect shall not be liable for such blocking.',
       },
     ],
   },
@@ -74,7 +74,7 @@ const sections = [
       },
       {
         subtitle: '6.2 Payment Terms',
-        text: 'Unless otherwise agreed, invoices are due within 15 days of the invoice date. Prepaid accounts must maintain a positive balance for uninterrupted service. E-Connect reserves the right to suspend services for accounts with overdue payments.',
+        text: 'Unless otherwise agreed, invoices are due within 15 days of the invoice date. Prepaid accounts must maintain a positive balance for uninterrupted service. EConnect reserves the right to suspend services for accounts with overdue payments.',
       },
       {
         subtitle: '6.3 Disputed Charges',
@@ -91,7 +91,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'E-Connect targets the uptime SLAs specified in your service agreement (99.9% for standard plans, 99.99% for enterprise plans). Scheduled maintenance windows will be communicated in advance. SLA credits, where applicable, are the sole remedy for service unavailability and are subject to the terms of your service agreement. E-Connect is not liable for outages caused by third-party carrier failures, force majeure events, or issues outside our reasonable control.',
+        text: 'EConnect targets the uptime SLAs specified in your service agreement (99.9% for standard plans, 99.99% for enterprise plans). Scheduled maintenance windows will be communicated in advance. SLA credits, where applicable, are the sole remedy for service unavailability and are subject to the terms of your service agreement. EConnect is not liable for outages caused by third-party carrier failures, force majeure events, or issues outside our reasonable control.',
       },
     ],
   },
@@ -100,7 +100,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'All intellectual property rights in our platform, software, APIs, documentation, and website content are owned by or licensed to E-Connect. You are granted a limited, non-exclusive, non-transferable license to use our services and documentation solely for your internal business purposes. You must not copy, modify, reverse engineer, decompile, or create derivative works from any part of our platform without prior written consent.',
+        text: 'All intellectual property rights in our platform, software, APIs, documentation, and website content are owned by or licensed to EConnect. You are granted a limited, non-exclusive, non-transferable license to use our services and documentation solely for your internal business purposes. You must not copy, modify, reverse engineer, decompile, or create derivative works from any part of our platform without prior written consent.',
       },
     ],
   },
@@ -118,7 +118,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'To the maximum extent permitted by applicable law, E-Connect\'s total liability to you for any claims arising out of or related to these terms or our services shall not exceed the total fees paid by you in the 3 months preceding the claim. E-Connect shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, revenue, data, or business opportunities, even if advised of the possibility of such damages. Some jurisdictions do not allow the exclusion of certain warranties or limitation of liability, so some of the above limitations may not apply to you.',
+        text: 'To the maximum extent permitted by applicable law, EConnect\'s total liability to you for any claims arising out of or related to these terms or our services shall not exceed the total fees paid by you in the 3 months preceding the claim. EConnect shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, revenue, data, or business opportunities, even if advised of the possibility of such damages. Some jurisdictions do not allow the exclusion of certain warranties or limitation of liability, so some of the above limitations may not apply to you.',
       },
     ],
   },
@@ -127,7 +127,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'You agree to indemnify, defend, and hold harmless E-Connect, its directors, officers, employees, and agents from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or related to: (a) your use of our services in violation of these terms; (b) your violation of any applicable law or regulation; (c) the content of messages transmitted through our platform; (d) your infringement of any third-party rights; or (e) any DLT non-compliance on your part.',
+        text: 'You agree to indemnify, defend, and hold harmless EConnect, its directors, officers, employees, and agents from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or related to: (a) your use of our services in violation of these terms; (b) your violation of any applicable law or regulation; (c) the content of messages transmitted through our platform; (d) your infringement of any third-party rights; or (e) any DLT non-compliance on your part.',
       },
     ],
   },
@@ -139,8 +139,8 @@ const sections = [
         text: 'You may terminate your account at any time by providing 30 days\' written notice to sales@24x7econnect.com. You remain liable for all charges incurred up to the termination date.',
       },
       {
-        subtitle: '12.2 Termination by E-Connect',
-        text: 'E-Connect may suspend or terminate your account immediately without notice if you breach these terms, engage in prohibited activities, fail to pay outstanding invoices, or if required by law or regulatory authority. We may also terminate with 30 days\' notice for any other reason.',
+        subtitle: '12.2 Termination by EConnect',
+        text: 'EConnect may suspend or terminate your account immediately without notice if you breach these terms, engage in prohibited activities, fail to pay outstanding invoices, or if required by law or regulatory authority. We may also terminate with 30 days\' notice for any other reason.',
       },
       {
         subtitle: '12.3 Effect of Termination',
@@ -162,7 +162,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'E-Connect reserves the right to modify these Terms & Conditions at any time. Material changes will be communicated via email or a prominent notice on our website at least 15 days before taking effect. Your continued use of our services after the effective date of changes constitutes acceptance of the updated terms.',
+        text: 'EConnect reserves the right to modify these Terms & Conditions at any time. Material changes will be communicated via email or a prominent notice on our website at least 15 days before taking effect. Your continued use of our services after the effective date of changes constitutes acceptance of the updated terms.',
       },
     ],
   },
@@ -171,7 +171,7 @@ const sections = [
     content: [
       {
         subtitle: '',
-        text: 'For any questions regarding these Terms & Conditions, please contact: 24x7 E-Connect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 7428464014',
+        text: 'For any questions regarding these Terms & Conditions, please contact: 24x7 EConnect Pvt. Ltd., Majlis Park, New Delhi 110033, India. Email: sales@24x7econnect.com | Phone: +91 82879 36724',
       },
     ],
   },
@@ -181,8 +181,8 @@ export default function Terms() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Terms & Conditions | 24x7 E-Connect"
-        description="Terms and Conditions for using 24x7 E-Connect's SMS termination, OTP messaging, voice routing, and SMPP/API connectivity services."
+        title="Terms & Conditions | 24x7 EConnect"
+        description="Terms and Conditions for using 24x7 EConnect's SMS termination, OTP messaging, voice routing, and SMPP/API connectivity services."
         path="/terms"
       />
 
@@ -234,7 +234,7 @@ export default function Terms() {
             className="mb-10 p-6 bg-amber-50 border-l-4 border-amber-500"
           >
             <p className="text-sm text-amber-900 leading-relaxed">
-              These Terms & Conditions ("Terms") constitute a legally binding agreement between you and <strong>24x7 E-Connect Pvt. Ltd.</strong> governing your access to and use of our website and services. By using our services, you confirm that you have read, understood, and agree to be bound by these Terms.
+              These Terms & Conditions ("Terms") constitute a legally binding agreement between you and <strong>24x7 EConnect Pvt. Ltd.</strong> governing your access to and use of our website and services. By using our services, you confirm that you have read, understood, and agree to be bound by these Terms.
             </p>
           </motion.div>
 

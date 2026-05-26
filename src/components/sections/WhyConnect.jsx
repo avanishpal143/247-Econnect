@@ -68,7 +68,7 @@ const groups = [
         title: 'India DLT Compliance',
         category: 'Compliance',
         categoryColor: 'text-rose-500',
-        desc: 'Fully compliant messaging for Indian operators — end-to-end TRAI DLT registration, header management, and template approval.',
+        desc: 'Fully compliant messaging for Indian operators, with end-to-end TRAI DLT registration, header management, and template approval.',
         link: '/solutions/dlt-compliance',
         img: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&q=80',
         side: 'right',
@@ -142,14 +142,14 @@ export default function WhyConnect() {
                       flex-col
                     `}
                   >
-                    <div className={`w-full sm:w-[calc(50%-2rem)] bg-white border border-gray-100 hover:shadow-md transition-shadow duration-300 flex
+                    <div className={`w-full sm:w-[calc(50%-2rem)] bg-white border border-gray-100 hover:shadow-md transition-shadow duration-300 flex flex-col sm:flex-row
                       ${item.side === 'right' ? 'sm:ml-auto' : ''}
                     `}>
-                      <div className="w-28 sm:w-32 flex-shrink-0 overflow-hidden">
+                      <div className="w-full sm:w-32 h-40 sm:h-auto flex-shrink-0 overflow-hidden">
                         <img
                           src={item.img}
                           alt={item.title}
-                          className="w-full h-full object-cover min-h-[120px]"
+                          className="w-full h-full object-cover"
                         />
                       </div>
                       <div className="p-4 flex flex-col justify-between flex-1">
