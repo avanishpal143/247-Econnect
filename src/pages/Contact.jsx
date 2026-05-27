@@ -82,7 +82,7 @@ const services = [
   'Voice Services',
   'Bulk Messaging',
   'SMPP/API Integration',
-  'India DLT Compliance',
+  'TRAI DLT Compliance (India)',
   'Other / General Inquiry',
 ];
 
@@ -144,10 +144,10 @@ export default function Contact() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Contact Us | Bulk WhatsApp, SMS & Voice Services India"
-        description="Contact EConnect for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services. Delhi NCR office. Sales: +91 82879 36724. Serving businesses across India."
+        title="Contact Us | Global Bulk WhatsApp, SMS & Voice Services"
+        description="Contact EConnect for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services globally. Head office in New Delhi. Sales: +91 82879 36724. Serving businesses worldwide."
         path="/contact"
-        keywords="contact EConnect India, WhatsApp marketing contact Delhi, bulk SMS provider contact India, voice call service contact India"
+        keywords="contact EConnect, global WhatsApp marketing, bulk SMS provider, voice call service, international communications"
       />
 
       {/* ── Hero ── */}

@@ -5,7 +5,7 @@ const features = [
   {
     icon: Server,
     title: 'Telecom-Backed Infrastructure',
-    desc: 'Powered by 24x7 EConnect\'s carrier-grade network, which is the same infrastructure trusted by 1,000+ enterprises across India.',
+    desc: 'Powered by 24x7 EConnect\'s carrier-grade network, which is the same infrastructure trusted by 1,000+ enterprises worldwide.',
     color: 'text-indigo-600',
     bg: 'bg-indigo-50',
     border: 'border-indigo-100',
@@ -37,7 +37,7 @@ const features = [
   {
     icon: Headphones,
     title: '24×7 Assistance',
-    desc: 'Our support team is available around the clock via WhatsApp, email, and phone, available in English and Hindi.',
+    desc: 'Our support team is available around the clock via WhatsApp, email, and phone, available in English and multiple other languages.',
     color: 'text-emerald-600',
     bg: 'bg-emerald-50',
     border: 'border-emerald-100',
@@ -84,7 +84,7 @@ export default function ESimWhyChooseUs() {
             Enterprise-Grade eSIM for Everyone
           </h2>
           <p className="text-slate-600 text-base max-w-xl mx-auto">
-            Built on the same telecom infrastructure that powers India's largest enterprises, now available for every traveler.
+            Built on the same telecom infrastructure that powers leading global enterprises, now available for every traveler.
           </p>
         </motion.div>
 

@@ -10,11 +10,11 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": "https://24x7econnect.com/services/bulk-sms#service",
-    "name": "Bulk SMS Service India",
+    "name": "Bulk SMS Service Global",
     "serviceType": "Bulk SMS Service",
     "provider": { "@id": "https://24x7econnect.com/#organization" },
-    "areaServed": { "@type": "Country", "name": "India" },
-    "description": "Carrier-grade bulk SMS service for Indian businesses. Send transactional SMS, promotional SMS, and OTP messages with TRAI DLT compliance and 99%+ delivery rates.",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Worldwide" },
+    "description": "Carrier-grade bulk SMS service for global businesses. Send transactional SMS, promotional SMS, and OTP messages with global compliance and 99%+ delivery rates.",
     "url": "https://24x7econnect.com/services/bulk-sms"
   },
   {
@@ -26,15 +26,15 @@ const schema = [
         "name": "What is bulk SMS service?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Bulk SMS service allows businesses to send large volumes of text messages to customers simultaneously. It is used for promotional campaigns, transactional alerts, OTP delivery, and customer notifications. EConnect provides carrier-grade bulk SMS with direct operator routes across India."
+          "text": "Bulk SMS service allows businesses to send large volumes of text messages to customers simultaneously. It is used for promotional campaigns, transactional alerts, OTP delivery, and customer notifications. EConnect provides carrier-grade bulk SMS with direct operator routes worldwide."
         }
       },
       {
         "@type": "Question",
-        "name": "Is DLT registration required for bulk SMS in India?",
+        "name": "Is registration required for bulk SMS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs, and message templates. EConnect handles the complete DLT registration process across all Indian operators."
+          "text": "Yes, depending on the destination. For example, TRAI mandates DLT registration in India, and 10DLC is required in the US. EConnect handles compliance setups globally across operators."
         }
       }
     ]
@@ -51,11 +51,11 @@ const schema = [
 ];
 
 const features = [
-  { icon: Smartphone, title: 'Transactional SMS', desc: 'Send OTPs, alerts, and notifications instantly via direct carrier routes with 99%+ delivery rates across all Indian operators.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
-  { icon: Globe, title: 'Promotional SMS', desc: 'Run bulk promotional campaigns to opted-in customers with DLT-compliant sender IDs and approved templates.', color: 'text-sky-500', bg: 'bg-sky-50' },
+  { icon: Smartphone, title: 'Transactional SMS', desc: 'Send OTPs, alerts, and notifications instantly via direct carrier routes with 99%+ delivery rates across all global operators.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
+  { icon: Globe, title: 'Promotional SMS', desc: 'Run bulk promotional campaigns to opted-in customers with compliant sender IDs and approved templates.', color: 'text-sky-500', bg: 'bg-sky-50' },
   { icon: Zap, title: 'OTP Delivery', desc: 'Sub-5-second OTP delivery via priority carrier lanes with automatic retry logic for critical authentication flows.', color: 'text-amber-500', bg: 'bg-amber-50' },
   { icon: BarChart3, title: 'Real-Time Analytics', desc: 'Live delivery dashboards with per-operator breakdown, DLR tracking, failure reasons, and campaign performance metrics.', color: 'text-emerald-500', bg: 'bg-emerald-50' },
-  { icon: Shield, title: 'TRAI DLT Compliant', desc: 'Full DLT compliance with entity registration, header management, and template approval across Airtel, Jio, BSNL, and Vi.', color: 'text-rose-500', bg: 'bg-rose-50' },
+  { icon: Shield, title: 'Global Compliance', desc: 'Full compliance with entity registration, header management, and template approval across regional and global telecom operators.', color: 'text-rose-500', bg: 'bg-rose-50' },
   { icon: Headphones, title: '24/7 NOC Support', desc: 'Round-the-clock Network Operations Center with dedicated support engineers for uninterrupted message delivery.', color: 'text-violet-500', bg: 'bg-violet-50' },
 ];
 
@@ -65,8 +65,8 @@ const faqs = [
     a: 'Bulk SMS service allows businesses to send thousands of text messages simultaneously to customers. Messages are routed through direct carrier interconnects for maximum delivery rates. EConnect\'s platform supports transactional, promotional, and OTP SMS with real-time delivery tracking.',
   },
   {
-    q: 'Is DLT registration required for bulk SMS in India?',
-    a: 'Yes. TRAI mandates DLT registration for all commercial SMS senders in India. You must register your entity, sender IDs (headers), and message templates on the DLT platform. EConnect handles the complete registration process across all Indian operators: Airtel, Jio, BSNL, and Vi.',
+    q: 'Is registration required for bulk SMS?',
+    a: 'Yes. Depending on the country, registration is required (like DLT in India or 10DLC in the US). EConnect handles the complete compliance process across major global and regional operators.',
   },
   {
     q: 'What is the difference between transactional and promotional SMS?',
@@ -82,10 +82,10 @@ export default function BulkSMS() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Bulk SMS Service India | Transactional, Promotional & OTP SMS"
-        description="India's carrier-grade Bulk SMS service. Send transactional SMS, promotional campaigns, and OTP messages with TRAI DLT compliance and 99%+ delivery rates. Serving businesses across India."
+        title="Bulk SMS Service | Transactional, Promotional & OTP SMS"
+        description="Carrier-grade Bulk SMS service. Send transactional SMS, promotional campaigns, and OTP messages with global compliance and 99%+ delivery rates. Serving businesses worldwide."
         path="/services/bulk-sms"
-        keywords="bulk SMS service India, bulk SMS provider India, transactional SMS India, promotional SMS India, OTP SMS service India, bulk SMS Delhi NCR, TRAI DLT compliant SMS, A2P SMS India"
+        keywords="bulk SMS service, bulk SMS provider, transactional SMS, promotional SMS, OTP SMS service, global A2P SMS"
         schema={schema}
       />
 
@@ -110,11 +110,11 @@ export default function BulkSMS() {
           </motion.p>
           <motion.h1 id="sms-hero-heading" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Bulk SMS Service for Indian Businesses
+            Bulk SMS Service for Global Businesses
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Send transactional SMS, promotional campaigns, and OTPs with carrier-grade reliability, TRAI DLT compliance, and 99%+ delivery rates across all Indian operators.
+            Send transactional SMS, promotional campaigns, and OTPs with carrier-grade reliability, global compliance, and 99%+ delivery rates across all global operators.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">
@@ -136,7 +136,7 @@ export default function BulkSMS() {
               { v: '120M+', l: 'SMS Delivered/Month' },
               { v: '99%+', l: 'Delivery Rate' },
               { v: '<5s', l: 'OTP Delivery SLA' },
-              { v: 'All', l: 'Indian Operators' },
+              { v: '800+', l: 'Global Operators' },
             ].map((m) => (
               <div key={m.l} className="py-5 px-6 text-center">
                 <div className="text-2xl font-extrabold text-white tracking-tight">{m.v}</div>
@@ -153,10 +153,10 @@ export default function BulkSMS() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-12">
             <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">Features</p>
             <h2 id="sms-features-heading" className="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight mb-3">
-              Complete Bulk SMS Platform for India
+              Complete Bulk SMS Platform for Global Outreach
             </h2>
             <p className="text-gray-500 text-sm max-w-xl mx-auto">
-              Everything your business needs to send SMS campaigns, OTPs, and transactional alerts across India, with full TRAI DLT compliance.
+              Everything your business needs to send SMS campaigns, OTPs, and transactional alerts worldwide, with full compliance support.
             </p>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -181,7 +181,7 @@ export default function BulkSMS() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-indigo-500 uppercase mb-3">Industries</p>
             <h2 id="sms-industries-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              Who Uses Our Bulk SMS Service in India
+              Who Uses Our Bulk SMS Service Worldwide
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}

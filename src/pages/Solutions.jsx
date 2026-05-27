@@ -149,12 +149,12 @@ export const solutionsData = [
     border: 'border-t-sky-500',
     btn: 'border-sky-600 text-sky-700 hover:bg-sky-600 hover:text-white',
     overview:
-      'Our bulk messaging platform handles high-volume promotional and transactional campaigns with intelligent routing and delivery optimization. Send millions of messages with real-time analytics, sender ID management, and full DLT compliance for Indian operators.',
+      'Our bulk messaging platform handles high-volume promotional and transactional campaigns with intelligent routing and delivery optimization. Send millions of messages with real-time analytics, sender ID management, and compliance support for global operator networks.',
     description: [
       'High-throughput bulk SMS delivery with intelligent routing that selects the best carrier path per destination for maximum delivery rates.',
       'Campaign scheduling and contact list management with segmentation support for targeted messaging at scale.',
       'Real-time campaign analytics with delivery rates, failure reasons, carrier-wise breakdown, and click tracking.',
-      'Full DLT compliance for Indian operators, covering entity registration, header management, and template approval included.',
+      'Full compliance support, covering entity registration, header management, and template approval globally.',
     ],
     features: [
       { title: 'High Throughput', desc: 'Millions of messages per hour with intelligent carrier routing.' },
@@ -162,7 +162,7 @@ export const solutionsData = [
       { title: 'Sender ID Management', desc: 'Manage multiple sender IDs with DLT-compliant headers.' },
       { title: 'Real-Time Analytics', desc: 'Live delivery rates, failure reasons, and carrier breakdown.' },
       { title: 'Contact Segmentation', desc: 'Target specific audience segments for relevant messaging.' },
-      { title: 'DLT Compliant', desc: 'Fully TRAI-compliant bulk messaging for Indian operators.' },
+      { title: 'Regulatory Compliant', desc: 'Fully compliant messaging for international operators.' },
     ],
     useCases: [
       'Promotional campaigns',
@@ -270,10 +270,10 @@ export default function Solutions() {
 
       {/* ── Hero ── */}
       <SEOMeta
-        title="Communication Solutions | SMS, WhatsApp API, Voice & DLT India"
-        description="EConnect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and India DLT compliance for enterprises."
+        title="Communication Solutions | SMS, WhatsApp API, Voice & DLT Compliance"
+        description="EConnect's carrier-grade communication solutions: SMS termination, OTP messaging, voice routing, bulk messaging, SMPP/API integration, and compliance support for enterprises."
         path="/solutions"
-        keywords="SMS termination India, OTP messaging India, voice routing India, bulk messaging India, SMPP API India, DLT compliance India"
+        keywords="SMS termination, OTP messaging, voice routing, bulk messaging, SMPP API, DLT compliance"
       />
       <section className="relative pt-24 pb-16 sm:py-24 bg-gray-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
@@ -299,7 +299,7 @@ export default function Solutions() {
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
                 className="text-gray-400 text-sm sm:text-base leading-relaxed mb-8"
               >
-                SMS termination, OTP delivery, voice routing, bulk messaging, SMPP/API connectivity, and India DLT compliance, all on one carrier-grade platform.
+                SMS termination, OTP delivery, voice routing, bulk messaging, SMPP/API connectivity, and compliance support, all on one carrier-grade platform.
               </motion.p>
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}>
                 <Link to="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 bg-indigo-600 text-white text-xs font-black tracking-widest hover:bg-indigo-700 transition-colors">

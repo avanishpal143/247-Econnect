@@ -10,11 +10,11 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": "https://24x7econnect.com/services/voice-call#service",
-    "name": "Voice Call Automation India",
+    "name": "Voice Call Automation Global",
     "serviceType": "Voice Call Automation",
     "provider": { "@id": "https://24x7econnect.com/#organization" },
-    "areaServed": { "@type": "Country", "name": "India" },
-    "description": "Carrier-grade voice call automation services for Indian businesses. IVR systems, outbound voice broadcasting, automated call campaigns, and CLI/non-CLI routing with HD voice quality.",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Worldwide" },
+    "description": "Carrier-grade voice call automation services for global businesses. IVR systems, outbound voice broadcasting, automated call campaigns, and CLI/non-CLI routing with HD voice quality.",
     "url": "https://24x7econnect.com/services/voice-call"
   },
   {
@@ -53,7 +53,7 @@ const schema = [
 const features = [
   { icon: Phone, title: 'Outbound Voice Broadcasting', desc: 'Send automated voice messages to thousands of customers simultaneously for promotions, reminders, and alerts.', color: 'text-orange-500', bg: 'bg-orange-50' },
   { icon: Mic, title: 'IVR Systems', desc: 'Multi-level Interactive Voice Response for customer support, lead qualification, and automated information delivery.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
-  { icon: Zap, title: 'CLI & Non-CLI Routes', desc: 'Both CLI (with caller ID) and non-CLI voice routes across India with intelligent path selection for optimal call completion.', color: 'text-amber-500', bg: 'bg-amber-50' },
+  { icon: Zap, title: 'CLI & Non-CLI Routes', desc: 'Both CLI (with caller ID) and non-CLI voice routes globally with intelligent path selection for optimal call completion.', color: 'text-amber-500', bg: 'bg-amber-50' },
   { icon: Globe, title: 'HD Voice Quality', desc: 'Crystal-clear HD audio on all routes with low jitter and minimal packet loss for professional call quality.', color: 'text-sky-500', bg: 'bg-sky-50' },
   { icon: BarChart3, title: 'Call Analytics', desc: 'Real-time call analytics including ASR, ACD, call duration, answer rates, and per-carrier quality metrics.', color: 'text-emerald-500', bg: 'bg-emerald-50' },
   { icon: Shield, title: '99.9% Call Uptime', desc: 'Redundant voice infrastructure with automatic failover ensures your calls are always connected when it matters.', color: 'text-violet-500', bg: 'bg-violet-50' },
@@ -82,10 +82,10 @@ export default function VoiceCall() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="Voice Call Automation India | IVR, Outbound Calling & Voice Broadcasting"
-        description="India's carrier-grade Voice Call Automation service. IVR systems, outbound voice broadcasting, automated call campaigns with HD voice quality and 99.9% uptime. Serving businesses across India."
+        title="Voice Call Automation | IVR, Outbound Calling & Voice Broadcasting"
+        description="Carrier-grade Voice Call Automation service. IVR systems, outbound voice broadcasting, automated call campaigns with HD voice quality and 99.9% uptime. Serving businesses worldwide."
         path="/services/voice-call"
-        keywords="voice call automation India, IVR service India, outbound voice broadcasting India, automated call service India, voice call service Delhi NCR, bulk voice call India, IVR system India"
+        keywords="voice call automation, IVR service, outbound voice broadcasting, automated call service, bulk voice call"
         schema={schema}
       />
 
@@ -110,11 +110,11 @@ export default function VoiceCall() {
           </motion.p>
           <motion.h1 id="voice-hero-heading" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Voice Call Automation & IVR Services for Indian Businesses
+            Voice Call Automation & IVR Services for Global Businesses
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Automate outbound voice campaigns, build IVR systems, and deliver voice broadcasts to thousands of customers across India with HD voice quality and 99.9% uptime.
+            Automate outbound voice campaigns, build IVR systems, and deliver voice broadcasts to thousands of customers worldwide with HD voice quality and 99.9% uptime.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">
@@ -153,7 +153,7 @@ export default function VoiceCall() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-12">
             <p className="text-xs font-bold tracking-[0.2em] text-orange-500 uppercase mb-3">Features</p>
             <h2 id="voice-features-heading" className="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight mb-3">
-              Complete Voice Automation Platform for India
+              Complete Voice Automation Platform for Global Reach
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -178,7 +178,7 @@ export default function VoiceCall() {
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeInUp} className="text-center mb-10">
             <p className="text-xs font-bold tracking-[0.2em] text-orange-500 uppercase mb-3">Use Cases</p>
             <h2 id="voice-usecases-heading" className="text-3xl font-black text-gray-900 tracking-tight">
-              How Businesses Use Voice Call Automation in India
+              How Businesses Use Voice Call Automation Worldwide
             </h2>
           </motion.div>
           <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={staggerContainer}
@@ -187,7 +187,7 @@ export default function VoiceCall() {
               { title: 'Payment Reminders', desc: 'Automatically call customers with overdue payments, reducing collection costs and improving recovery rates.' },
               { title: 'Appointment Confirmations', desc: 'Send automated voice reminders for appointments, reducing no-shows for clinics, salons, and service businesses.' },
               { title: 'Customer Surveys', desc: 'Collect feedback via automated voice surveys with keypad responses at scale, without human agents.' },
-              { title: 'Promotional Campaigns', desc: 'Broadcast promotional offers and announcements to opted-in customers across India with personalized voice messages.' },
+              { title: 'Promotional Campaigns', desc: 'Broadcast promotional offers and announcements to opted-in customers worldwide with personalized voice messages.' },
             ].map((uc) => (
               <motion.div key={uc.title} variants={fadeInUp}
                 className="bg-white border border-gray-100 p-6 hover:shadow-sm transition-all duration-300">

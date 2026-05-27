@@ -17,7 +17,7 @@ const features = [
   {
     Icon: ShieldCheck,
     title: 'Secure Infrastructure',
-    description: 'Fully TRAI DLT compliant platform with end-to-end encryption, proactive fraud filtering, and strict data protection.',
+    description: 'Fully compliant platform with end-to-end encryption, proactive fraud filtering, and strict data protection.',
     color: 'text-rose-500',
   },
   {

@@ -10,11 +10,11 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": "https://24x7econnect.com/services/whatsapp-api#service",
-    "name": "WhatsApp API Provider India",
+    "name": "WhatsApp API Provider Global",
     "serviceType": "WhatsApp Business API",
     "provider": { "@id": "https://24x7econnect.com/#organization" },
-    "areaServed": { "@type": "Country", "name": "India" },
-    "description": "Official WhatsApp Business API provider for Indian businesses. Integrate WhatsApp messaging, chatbots, and automation into your business applications with EConnect's API platform.",
+    "areaServed": { "@type": "AdministrativeArea", "name": "Worldwide" },
+    "description": "Official WhatsApp Business API provider for global businesses. Integrate WhatsApp messaging, chatbots, and automation into your business applications with EConnect's API platform.",
     "url": "https://24x7econnect.com/services/whatsapp-api"
   },
   {
@@ -31,10 +31,10 @@ const schema = [
       },
       {
         "@type": "Question",
-        "name": "How do I get WhatsApp API access in India?",
+        "name": "How do I get WhatsApp API access globally?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "To get WhatsApp API access in India, you need to apply through an official WhatsApp Business Solution Provider (BSP) like EConnect. We handle the Meta verification process, phone number registration, and API setup to get you live within 24 to 48 hours."
+          "text": "To get WhatsApp API access globally, you need to apply through an official WhatsApp Business Solution Provider (BSP) like EConnect. We handle the Meta verification process, phone number registration, and API setup to get you live within 24 to 48 hours."
         }
       }
     ]
@@ -51,7 +51,7 @@ const schema = [
 ];
 
 const features = [
-  { icon: Wifi, title: 'Official WhatsApp Business API', desc: 'Access Meta\'s official WhatsApp Business API through EConnect, a verified Business Solution Provider for India.', color: 'text-green-500', bg: 'bg-green-50' },
+  { icon: Wifi, title: 'Official WhatsApp Business API', desc: 'Access Meta\'s official WhatsApp Business API through EConnect, a verified Business Solution Provider globally.', color: 'text-green-500', bg: 'bg-green-50' },
   { icon: MessageSquare, title: 'Two-Way Messaging', desc: 'Send and receive WhatsApp messages programmatically. Build conversational flows, support bots, and customer engagement systems.', color: 'text-indigo-500', bg: 'bg-indigo-50' },
   { icon: Code, title: 'REST API & Webhooks', desc: 'Simple REST API with webhook delivery for incoming messages. SDKs available for Node.js, Python, PHP, and Java.', color: 'text-violet-500', bg: 'bg-violet-50' },
   { icon: Zap, title: 'Chatbot Integration', desc: 'Build intelligent WhatsApp chatbots for customer support, lead qualification, order tracking, and automated FAQs.', color: 'text-amber-500', bg: 'bg-amber-50' },
@@ -65,7 +65,7 @@ const faqs = [
     a: 'WhatsApp Business API is Meta\'s enterprise-grade API for high-volume messaging. Unlike the WhatsApp Business App (limited to 1 device, manual messaging), the API supports unlimited messages, multiple agents, chatbot integration, CRM connectivity, and programmatic automation, ideal for businesses sending thousands of messages daily.',
   },
   {
-    q: 'How do I get WhatsApp API access in India?',
+    q: 'How do I get WhatsApp API access globally?',
     a: 'You need to apply through an official WhatsApp Business Solution Provider (BSP) like EConnect. We handle the Meta business verification, phone number registration, and API setup. The process typically takes 24 to 48 hours. Contact our team to get started.',
   },
   {
@@ -82,10 +82,10 @@ export default function WhatsAppAPI() {
   return (
     <div className="overflow-hidden">
       <SEOMeta
-        title="WhatsApp API Provider India | Official WhatsApp Business API Integration"
-        description="India's official WhatsApp Business API provider. Integrate WhatsApp messaging, chatbots, and automation into your business. REST API, webhooks, and full technical support. Serving businesses across India."
+        title="WhatsApp API Provider | Official WhatsApp Business API Integration"
+        description="Official WhatsApp Business API provider. Integrate WhatsApp messaging, chatbots, and automation into your business. REST API, webhooks, and full technical support. Serving businesses worldwide."
         path="/services/whatsapp-api"
-        keywords="WhatsApp API provider India, WhatsApp Business API India, WhatsApp API integration India, WhatsApp chatbot India, WhatsApp API Delhi, official WhatsApp API India, WhatsApp BSP India"
+        keywords="WhatsApp API provider, WhatsApp Business API, WhatsApp API integration, WhatsApp chatbot, official WhatsApp API, WhatsApp BSP"
         schema={schema}
       />
 
@@ -110,11 +110,11 @@ export default function WhatsAppAPI() {
           </motion.p>
           <motion.h1 id="wapi-hero-heading" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight mb-6 leading-tight">
-            Official WhatsApp API Provider for Indian Businesses
+            Official WhatsApp API Provider for Global Businesses
           </motion.h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.2 }}
             className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Integrate WhatsApp Business API into your applications, automate customer communication, and build intelligent chatbots, with EConnect as your official WhatsApp BSP in India.
+            Integrate WhatsApp Business API into your applications, automate customer communication, and build intelligent chatbots, with EConnect as your official WhatsApp BSP globally.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }}
             className="flex flex-wrap justify-center gap-4">

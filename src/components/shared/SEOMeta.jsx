@@ -51,12 +51,6 @@ export default function SEOMeta({
         : <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
       }
 
-      {/* ── Geo / Local SEO ── */}
-      <meta name="geo.region"      content="IN-DL" />
-      <meta name="geo.placename"   content="New Delhi, Delhi NCR, India" />
-      <meta name="geo.position"    content="28.7041;77.1025" />
-      <meta name="ICBM"            content="28.7041, 77.1025" />
-
       {/* ── OpenGraph ── */}
       <meta property="og:title"       content={fullTitle} />
       {description && <meta property="og:description" content={description} />}

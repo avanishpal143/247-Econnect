@@ -27,10 +27,10 @@ export default function Blog() {
 
       {/* Hero */}
       <SEOMeta
-        title="Blog | WhatsApp Marketing, Bulk SMS & Business Communication India"
-        description="Guides on Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, DLT compliance, and business communication for Indian enterprises. Written by EConnect experts."
+        title="Blog | WhatsApp Marketing, Bulk SMS & Business Communication"
+        description="Guides on Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, DLT compliance, and business communication for global enterprises. Written by EConnect experts."
         path="/blog"
-        keywords="WhatsApp marketing blog India, bulk SMS guide India, DLT compliance India, business communication blog, SMS marketing India"
+        keywords="WhatsApp marketing blog, bulk SMS guide, DLT compliance, business communication blog, SMS marketing"
       />
       <section className="relative pt-20 pb-20 bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />
@@ -190,7 +190,7 @@ export default function Blog() {
               { title: 'SMS Termination',     desc: 'How A2P SMS traffic is routed from aggregators to end-user handsets via carrier interconnects.',       link: '/solutions/sms-termination' },
               { title: 'OTP Solutions',        desc: 'Priority routing, retry logic, and delivery SLAs for time-sensitive authentication messages.',          link: '/solutions/otp-messaging' },
               { title: 'Voice Routing',        desc: 'CLI and non-CLI voice termination routes, call completion rates, and HD voice quality standards.',      link: '/solutions/voice-services' },
-              { title: 'DLT Compliance',       desc: 'TRAI DLT mandate requirements, entity registration, and template approval for Indian operators.',       link: '/solutions/dlt-compliance' },
+              { title: 'DLT Compliance',       desc: 'TRAI DLT mandate requirements, entity registration, and template approval for Indian telecom operators.',       link: '/solutions/dlt-compliance' },
               { title: 'Enterprise Messaging', desc: 'High-volume bulk SMS infrastructure for enterprises, featuring throughput, scheduling, and delivery analytics.', link: '/solutions/bulk-messaging' },
               { title: 'API Connectivity',     desc: 'SMPP v3.4 and REST API integration options, TPS capacity, and sandbox testing for developers.',        link: '/solutions/smpp-api' },
             ].map((topic) => (

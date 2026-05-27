@@ -10,7 +10,7 @@ const plans = [
     name: 'STARTER',
     price: '₹999',
     period: '',
-    desc: 'For businesses starting with A2P messaging, including OTP delivery, transactional alerts, and DLT compliance.',
+    desc: 'For businesses starting with A2P messaging, including OTP delivery, and compliance support.',
     topBar: 'bg-indigo-600',
     featured: false,
     cardClass: 'bg-white border border-slate-200',
@@ -23,7 +23,7 @@ const plans = [
       'OTP & transactional messaging',
       'Basic delivery analytics',
       'Email support',
-      'DLT registration assistance',
+      'DLT & compliance assistance',
       '99.9% uptime SLA',
     ],
     cta: 'GET STARTED',
@@ -75,7 +75,7 @@ const plans = [
       'Dedicated infrastructure',
       'SLA-backed NOC support',
       'On-premise deployment option',
-      'Custom DLT & compliance',
+      'Custom compliance & routing',
     ],
     cta: 'CONTACT SALES',
     ctaClass: 'border border-emerald-600 text-emerald-700 hover:bg-emerald-600 hover:text-white',
@@ -105,8 +105,8 @@ const faqs = [
     a: 'Starter plans carry a 99.9% uptime SLA. Growth and Enterprise plans carry 99.99%, backed by redundant carrier infrastructure.',
   },
   {
-    q: 'Is India DLT compliance included?',
-    a: 'DLT registration assistance is included in all plans. Our compliance team handles entity registration, header approval, and template management.',
+    q: 'Is regulatory compliance (like TRAI DLT or 10DLC) included?',
+    a: 'Compliance assistance is included in all plans. Our compliance team handles TRAI DLT registration, 10DLC campaign setups, and other regional compliance requirements.',
   },
 ];
 
@@ -116,10 +116,10 @@ export default function Pricing() {
 
       {/* Hero */}
       <SEOMeta
-        title="Pricing | Bulk WhatsApp, SMS & Voice Plans India"
-        description="Transparent pricing for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services in India. Plans from ₹999/month. No lock-in contracts."
+        title="Pricing | Bulk WhatsApp, SMS & Voice Plans"
+        description="Transparent pricing for Bulk WhatsApp Marketing, SMS campaigns, Voice Call Automation, and WhatsApp API services globally. Plans from ₹999/month (~$12 USD). No lock-in contracts."
         path="/pricing"
-        keywords="bulk WhatsApp pricing India, bulk SMS pricing India, voice call service pricing India, WhatsApp API pricing India, business communication plans India"
+        keywords="bulk WhatsApp pricing, bulk SMS pricing, voice call service pricing, WhatsApp API pricing, business communication plans"
       />
       <section className="relative pt-24 pb-16 sm:py-24 bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.04]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '48px 48px' }} />

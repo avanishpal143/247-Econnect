@@ -22,7 +22,7 @@ export default function SolutionDetail() {
         title={`${sol.title} | Telecom Solutions`}
         description={`${sol.title} solution from EConnect. ${sol.tagline}`}
         path={`/solutions/${sol.slug}`}
-        keywords={`${sol.title}, enterprise communications, telecom solutions India, SMS routing`}
+        keywords={`${sol.title}, enterprise communications, telecom solutions, SMS routing`}
       />
 
       {/* ── Hero — full-width image with dark overlay ── */}

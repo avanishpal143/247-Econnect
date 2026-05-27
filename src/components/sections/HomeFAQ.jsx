@@ -5,31 +5,31 @@ import { Plus, Minus } from 'lucide-react';
 const faqs = [
   {
     q: 'What is Bulk WhatsApp Marketing and how does it work?',
-    a: 'Bulk WhatsApp Marketing lets businesses send promotional, transactional, or informational messages to thousands of customers at once via the official WhatsApp Business API. EConnect\'s platform handles message delivery, template management, and real-time analytics so your campaigns reach customers on India\'s most-used messaging app.',
+    a: 'Bulk WhatsApp Marketing lets businesses send promotional, transactional, or informational messages to thousands of customers at once via the official WhatsApp Business API. EConnect\'s platform handles message delivery, template management, and real-time analytics so your campaigns reach customers on the world\'s most-used messaging app.',
   },
   {
-    q: 'Is EConnect an official WhatsApp API provider in India?',
-    a: 'Yes. EConnect provides WhatsApp Business API integration for businesses across India. We support chatbot automation, bulk messaging, two-way conversations, and campaign management, all through Meta\'s official API with full compliance.',
+    q: 'Is EConnect an official WhatsApp API provider globally?',
+    a: 'Yes. EConnect provides WhatsApp Business API integration for businesses globally. We support chatbot automation, bulk messaging, two-way conversations, and campaign management, all through Meta\'s official API with full compliance.',
   },
   {
-    q: 'What bulk SMS services does EConnect offer for Indian businesses?',
-    a: 'We offer carrier-grade bulk SMS including transactional SMS, promotional SMS, OTP delivery, and A2P messaging. All routes are TRAI DLT compliant with direct carrier interconnects, real-time delivery reports, and 99%+ delivery rates across all Indian operators: Airtel, Jio, BSNL, and Vi.',
+    q: 'What bulk SMS services does EConnect offer for global businesses?',
+    a: 'We offer carrier-grade bulk SMS including transactional SMS, promotional SMS, OTP delivery, and A2P messaging. All routes are fully compliant with direct carrier interconnects, real-time delivery reports, and 99%+ delivery rates across global operators.',
   },
   {
     q: 'Does EConnect provide voice call automation services?',
-    a: 'Yes. Our voice call automation services include IVR systems, outbound voice broadcasting, automated call campaigns, payment reminders, and appointment notifications. We support both CLI and non-CLI routes with HD voice quality across India.',
+    a: 'Yes. Our voice call automation services include IVR systems, outbound voice broadcasting, automated call campaigns, payment reminders, and appointment notifications. We support both CLI and non-CLI routes with HD voice quality across the world.',
   },
   {
-    q: 'Which cities and regions in India does EConnect serve?',
-    a: 'EConnect serves businesses across all of India, including Delhi NCR, Mumbai, Bangalore, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Jaipur, and every other city. Our office is based in New Delhi, providing nationwide service with 24/7 support.',
+    q: 'Which regions and countries does EConnect serve?',
+    a: 'EConnect serves businesses across the globe, including North America, Europe, Asia, the Middle East, and Africa. While our operations are headquartered in New Delhi, we provide international service with 24/7 support.',
   },
   {
     q: 'What is the pricing for bulk SMS and WhatsApp marketing services?',
     a: 'Our plans start from ₹999/month for bulk SMS and WhatsApp services. We offer flexible, volume-based pricing with no lock-in contracts. Enterprise plans with custom pricing and dedicated infrastructure are available for high-volume businesses. Contact our sales team for a tailored quote.',
   },
   {
-    q: 'Is TRAI DLT compliance required for bulk SMS in India?',
-    a: 'Yes. TRAI\'s DLT mandate requires all businesses sending commercial SMS in India to register their entity, sender IDs, and message templates. EConnect handles the entire DLT registration process across all major Indian operators (Airtel, Jio, BSNL, and Vi) so your messages are never blocked.',
+    q: 'Is regulatory compliance required for sending bulk SMS?',
+    a: 'Yes. Regulatory compliance (like TRAI DLT in India, 10DLC in the US, and local regulations in other countries) requires businesses to register their entities and message templates. EConnect handles the entire compliance and registration process globally so your messages are delivered without delay.',
   },
   {
     q: 'How quickly can I get started with EConnect?',
@@ -51,7 +51,7 @@ export default function HomeFAQ() {
             Frequently Asked Questions
           </h2>
           <p className="text-gray-500 text-sm max-w-xl mx-auto">
-            Everything you need to know about our Bulk WhatsApp Marketing, SMS, Voice Call, and Business Communication services in India.
+            Everything you need to know about our Bulk WhatsApp Marketing, SMS, Voice Call, and Business Communication services worldwide.
           </p>
           <div className="flex justify-center gap-1.5 mt-5">
             <span className="w-2 h-2 rounded-full bg-amber-400 inline-block" />

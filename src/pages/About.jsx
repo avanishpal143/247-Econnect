@@ -11,7 +11,7 @@ import SEOMeta from '../components/shared/SEOMeta';
 const milestones = [
   { year: '2018', title: 'Company Founded', desc: 'EConnect was established in New Delhi, India, with a vision to simplify global messaging and telecom access for enterprises.' },
   { year: '2019', title: 'Carrier Routing Platform', desc: 'Launched our proprietary SMS gateway with direct operator integrations, ensuring high success rates for A2P traffic.' },
-  { year: '2021', title: 'Global Interconnect Hub', desc: 'Expanded carrier connections beyond India, establishing routing nodes across Europe, the Middle East, and Southeast Asia.' },
+  { year: '2021', title: 'Global Interconnect Hub', desc: 'Expanded carrier connections globally, establishing routing nodes across Europe, the Middle East, and Southeast Asia.' },
   { year: '2023', title: 'WhatsApp Business API & Voice Routing', desc: 'Became an official WhatsApp BSP partner and rolled out CLI and non-CLI automated voice broadcasting systems.' },
   { year: '2025', title: 'Enterprise scale & Compliance', desc: 'Achieved ISO 27001 security standards, processing over 120M messages monthly with full TRAI DLT compliance.' },
 ];
@@ -57,7 +57,7 @@ export default function About() {
         title="About Us | Enterprise Telecom & Business Messaging Infrastructure"
         description="EConnect is a carrier-grade business communication provider. Learn about our global vision, mission, infrastructure strength, and why enterprises choose us."
         path="/about"
-        keywords="about EConnect, messaging infrastructure, A2P SMS provider, telecom carrier routing, business messaging India"
+        keywords="about EConnect, messaging infrastructure, A2P SMS provider, telecom carrier routing, business messaging global"
       />
 
       {/* ── Hero ── */}
